@@ -2232,6 +2232,10 @@
     ],
     "pageperlocatoin": true
   },
+  "places": {
+    "autodiscover": "",
+    "places": []
+  },
   "theme": {
     "accentColor": "#6d783e",
     "accentHue": 213,

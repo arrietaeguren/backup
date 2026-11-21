@@ -1049,7 +1049,36 @@
       {
         "id": "f33652b5-67da-4fd2-a869-391d581291e6",
         "image": "",
-        "sections": [],
+        "sections": [
+          {
+            "html": "Pero esto mola mazo no?",
+            "id": "27b3ae7e-68ce-41c3-b926-f72a8dfd0616",
+            "tags": [],
+            "title": "",
+            "type": "text"
+          },
+          {
+            "id": "81e36790-07ad-4afb-a559-1c5f4f09c257",
+            "readings": false,
+            "tags": [],
+            "title": "Evangelio de hoy",
+            "type": "gospel"
+          },
+          {
+            "html": "&nbsp;\n\nPuedo ir poniendo cosas y se van actualizando poco a poco.\n\n\n\n&nbsp;",
+            "id": "f76a558f-1138-4c26-84a0-d4b69f718181",
+            "tags": [],
+            "title": "",
+            "type": "text"
+          },
+          {
+            "filters": [],
+            "id": "afc6f893-5abb-4220-8f0c-7c4b58287c14",
+            "tags": [],
+            "title": "Nuestros pueblos",
+            "type": "town"
+          }
+        ],
         "title": ""
       }
     ],
