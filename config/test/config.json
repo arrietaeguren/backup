@@ -235,6 +235,7 @@
           "type": "mass"
         },
         {
+          "createPage": true,
           "date": "",
           "description": "Que guay!",
           "duration": null,
@@ -244,6 +245,30 @@
             "Roma"
           ],
           "rrule": "",
+          "sections": [
+            {
+              "html": "Y aquí yo puedo añadir contenido...\n\n\n\n1. mostrar el evento en modo super pro\n2. cambiar cosas\n3. pero esto es una pasada\n\n\n\n# esto es un titulo h1\n\n\n\nque pasote no??\n\n\n\n&nbsp;",
+              "id": "16e5065a-a61b-43ed-8710-bdad30612b8b",
+              "tags": [],
+              "title": "",
+              "type": "text"
+            },
+            {
+              "id": "b2a815e0-c1bf-4004-a770-1a00fa903ab7",
+              "images": [
+                "https://data.parroquia.app/test/media-1000002833-3dacc1ee.webp",
+                "https://images.pexels.com/photos/5036960/pexels-photo-5036960.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940&photographer=KATRIN++BOLOVTSOVA&url=https%3A%2F%2Fwww.pexels.com%2Fphoto%2Fkids-with-marshmallows-in-forest-5036960%2F",
+                "https://images.pexels.com/photos/18650023/pexels-photo-18650023.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940&photographer=Weavehall+Collective&url=https%3A%2F%2Fwww.pexels.com%2Fphoto%2Fkids-sitting-together-by-tree-in-park-18650023%2F",
+                "https://images.unsplash.com/photo-1758272960336-e304478e50de?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8Nnx8c3VtbWVyJTIwY2FtcHxlbnwwfHx8fDE3OTUzMzk4MDZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Vitaly%20Gariev",
+                "https://images.unsplash.com/photo-1439066290691-510066268af5?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8OHx8c3VtbWVyJTIwY2FtcHxlbnwwfHx8fDE3OTUzMzk4MDZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Aaron%20Burden",
+                "https://images.unsplash.com/photo-1590256447194-cea1213796cd?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MTB8fHN1bW1lciUyMGNhbXB8ZW58MHx8fHwxNzk1MzM5ODA2fDA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=LK%20V",
+                "https://images.unsplash.com/photo-1504851149312-7a075b496cc7?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8NXx8c3VtbWVyJTIwY2FtcHxlbnwwfHx8fDE3OTUzMzk4MDZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Jonathan%20Forage"
+              ],
+              "tags": [],
+              "title": "",
+              "type": "gallery"
+            }
+          ],
           "times": "",
           "title": "",
           "type": "catechism"
@@ -1048,7 +1073,7 @@
       },
       {
         "id": "f33652b5-67da-4fd2-a869-391d581291e6",
-        "image": "",
+        "image": "https://images.unsplash.com/photo-1758272960336-e304478e50de?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8Nnx8c3VtbWVyJTIwY2FtcHxlbnwwfHx8fDE3OTUzMzk4MDZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Vitaly%20Gariev",
         "sections": [
           {
             "html": "Pero esto mola mazo no?",
@@ -1058,28 +1083,57 @@
             "type": "text"
           },
           {
-            "id": "81e36790-07ad-4afb-a559-1c5f4f09c257",
-            "readings": false,
+            "filters": [],
+            "id": "d7b5aef1-f724-4012-b04a-73a607f13979",
             "tags": [],
-            "title": "Evangelio de hoy",
-            "type": "gospel"
+            "title": "Nuestras parroquias",
+            "type": "town"
           },
           {
-            "html": "&nbsp;\n\nPuedo ir poniendo cosas y se van actualizando poco a poco.\n\n\n\n&nbsp;",
-            "id": "f76a558f-1138-4c26-84a0-d4b69f718181",
+            "html": "un poco de texto por aqui",
+            "id": "e42243c8-a466-4220-b52d-e0b279e9376d",
             "tags": [],
             "title": "",
             "type": "text"
           },
           {
+            "html": "con su texto por alla",
+            "id": "7bcca9e3-8e2e-4ad3-804d-0e9cba969aab",
+            "tags": [
+              "dark",
+              "twocols"
+            ],
+            "title": "Una sección nueva",
+            "type": "text"
+          },
+          {
+            "filter": "mass",
+            "id": "84c2f5e5-f64a-4237-8875-e656db09a0b3",
+            "ordering": "",
+            "tags": [],
+            "title": "Nuestros eventos",
+            "type": "calendar"
+          },
+          {
+            "id": "81e36790-07ad-4afb-a559-1c5f4f09c257",
+            "readings": false,
+            "tags": [
+              "dark"
+            ],
+            "title": "Evangelio de hoy",
+            "type": "gospel"
+          },
+          {
             "filters": [],
             "id": "afc6f893-5abb-4220-8f0c-7c4b58287c14",
-            "tags": [],
+            "tags": [
+              "3d"
+            ],
             "title": "Nuestros pueblos",
             "type": "town"
           }
         ],
-        "title": ""
+        "title": "Probando"
       }
     ],
     "nav": [],

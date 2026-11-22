@@ -1565,7 +1565,14 @@
         "image": "",
         "images": "",
         "name": "Miguel Arrieta ",
-        "phonenumber": "",
+        "phonenumber": "635250148",
+        "social": []
+      },
+      {
+        "id": "67e0002c-2415-4e1f-98e2-4e5173ebd2b7",
+        "image": "",
+        "name": "Parrokia",
+        "phonenumber": "621208210",
         "social": []
       }
     ],
@@ -2044,11 +2051,10 @@
       }
     ],
     "social": [
-      "621208210",
       "https://youtube.com/@BidasokoParrokiak",
       "bidasoa.parrokia@gmail.com"
     ],
-    "title": "Bidasoa"
+    "title": "Bidasoko Parrokiak"
   },
   "nerdy": {
     "rawJson": ""
