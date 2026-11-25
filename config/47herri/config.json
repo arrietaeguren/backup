@@ -2306,6 +2306,22 @@
           "times": "17:00",
           "title": "Emilio Lakunza Lizaso ",
           "type": "funeral"
+        },
+        {
+          "date": [
+            "2026-11-26"
+          ],
+          "description": "",
+          "id": "evt-6d3a74a0-4688-41c6-8673-da3ca9b329e4",
+          "images": "",
+          "location": [
+            "6914c0d4-1751-4afc-beb1-530b85b4d03b"
+          ],
+          "rrule": "",
+          "sections": [],
+          "times": "17:00",
+          "title": "José Miguel Arraras Baraibar ",
+          "type": "funeral"
         }
       ],
       "urls": [
