@@ -2322,6 +2322,23 @@
           "times": "17:00",
           "title": "José Miguel Arraras Baraibar ",
           "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-11-28"
+          ],
+          "description": "",
+          "id": "evt-0d2b22db-de1b-4c2a-85b9-09aa8c658fa8",
+          "images": "",
+          "location": [
+            "7cf60c35-775a-423e-950d-41f2a9a40e8f"
+          ],
+          "rrule": "",
+          "sections": [],
+          "times": "17:00",
+          "title": "Bautista Auza Aguirre ",
+          "type": "funeral"
         }
       ],
       "urls": [
@@ -2344,6 +2361,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "Beti-betiko zoriona gure hileri emon, Jauna; betiko argi zabalean zure argiak argi daizan.",
           "duration": 45,
@@ -2374,6 +2392,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
@@ -2402,6 +2421,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
@@ -2428,6 +2448,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 60,
@@ -2453,6 +2474,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "images": [
@@ -2477,6 +2499,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-01-06",
           "description": "",
           "images": [
@@ -2501,6 +2524,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-02-18",
           "description": "",
           "images": [
@@ -2525,6 +2549,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-04-02",
           "description": "Última Cena",
           "images": [
@@ -2549,6 +2574,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-04-03",
           "description": "Crucifixión y muerte del Señor",
           "images": [
@@ -2573,6 +2599,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-04-04",
           "description": "",
           "images": [
@@ -2597,6 +2624,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "images": [
@@ -2621,6 +2649,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-08-15",
           "description": "",
           "images": [],
@@ -2643,6 +2672,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-01-01",
           "description": "",
           "images": [],
@@ -2665,6 +2695,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-03-14",
           "description": "",
           "images": [],
@@ -2687,6 +2718,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-03-28",
           "description": "",
           "images": [],
@@ -2709,6 +2741,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-03-29",
           "description": "",
           "images": [],
@@ -2731,6 +2764,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-04-24",
           "description": "",
           "images": [],
@@ -2753,6 +2787,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "2026-09-06",
           "description": "",
           "images": [],
@@ -2775,6 +2810,7 @@
         "createPage": false,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "images": [],
