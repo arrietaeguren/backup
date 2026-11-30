@@ -555,7 +555,7 @@
               "id": "5b07a1f7-cdae-43ae-b854-1353fa3939f8",
               "kind": "choice",
               "label": "Autobus",
-              "options": "Sí, desde Doneztebe\nSí, desde Bera\nNo, voy en mi coche\nOtro (añadir notas)"
+              "options": "Sí, desde Doneztebe (sin plazas)\nSí, desde Sunbilla (sin plazas)\nSí, desde Bera (sin plazas)\nNo, voy en mi coche\nOtro (añadir notas)"
             }
           ],
           "date": "2026-12-03",
@@ -583,6 +583,7 @@
           "type": "d29abbbb-7ec5-4905-aba3-699a097691e0"
         },
         {
+          "customFields": [],
           "date": "2027-01-02",
           "description": [],
           "except": [],
@@ -594,6 +595,7 @@
             "Vitoria"
           ],
           "rrule": "",
+          "sections": [],
           "times": "",
           "title": "Vitoria",
           "type": "d29abbbb-7ec5-4905-aba3-699a097691e0"
@@ -1967,7 +1969,7 @@
         "geo": "43.281666, -1.684460",
         "id": "1e6eabb6-8f3e-401e-ac9a-5b229a01844f",
         "images": [
-          "https://data.parroquia.app/bidasoa/media-1000025022-c3ba3fa6.webp"
+          "https://data.parroquia.app/bidasoa/media-media-1000025022-c3ba3fa6-ba59b5cd.webp"
         ],
         "name": "Jesusen Bihotza (Bera)",
         "sections": [
@@ -2265,25 +2267,35 @@
     "places": []
   },
   "theme": {
+    "accentChroma": "",
     "accentColor": "#6d783e",
     "accentHue": 213,
     "accentPrimary": "#0000ff",
     "bodyFont": "Montserrat",
+    "bodySize": "",
     "buttonStyle": "solid",
+    "divider": "",
     "fontPair": "",
     "footerStyle": "",
     "headingFont": "Merriweather",
+    "headingStyle": "",
     "icon": "",
     "image": "https://data.parroquia.app/bidasoa/media-mendaur-cb9e475b.webp",
+    "motionIntensity": "",
     "navStyle": [
       "transparent",
       "heroBg",
       "scheme:dark"
     ],
+    "neutralTint": "",
+    "pageBackground": "",
     "preview": "",
     "radius": 0.9,
+    "sectionRhythm": "",
     "shadow": "",
     "spacingDensity": 1,
-    "styles": []
+    "styles": [],
+    "surfaceStyle": "",
+    "vibe": ""
   }
 }

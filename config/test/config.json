@@ -662,6 +662,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "Descanse en paz",
           "duration": 45,
@@ -690,6 +691,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
@@ -716,6 +718,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
@@ -742,6 +745,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
@@ -768,6 +772,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": null,
@@ -880,7 +885,15 @@
           "https://images.unsplash.com/photo-1517164850305-99a3e65bb47e?auto=format&fit=crop&w=1600&q=80"
         ],
         "name": "San Isidro El Real",
-        "sections": [],
+        "sections": [
+          {
+            "html": "esto es un texto largo....",
+            "id": "e440de85-3a5b-40e9-9070-c76300866637",
+            "tags": [],
+            "title": "",
+            "type": "text"
+          }
+        ],
         "tags": []
       }
     ],
@@ -1144,30 +1157,37 @@
     "pageperlocatoin": true
   },
   "theme": {
+    "accentChroma": "",
     "accentColor": "#6d783e",
-    "accentHue": 37,
+    "accentHue": 243,
     "accentPrimary": "#0000ff",
     "bodyFont": "Montserrat",
-    "buttonStyle": "solid",
+    "bodySize": "1.1",
+    "buttonStyle": "",
+    "divider": "ornament",
     "fontPair": "Dancing Script|Karla",
     "footerStyle": "",
     "headerFooterStyle": "",
     "headingFont": "Merriweather",
+    "headingStyle": "",
     "icon": "",
     "image": "https://images.unsplash.com/photo-1520629716099-d147346eb224?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MjR8fFBhcmlzaHxlbnwwfHx8fDE3ODgxNTY3OTJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Debby%20Hudson",
     "imageTreatment": "grayscale",
-    "motionIntensity": 2,
+    "motionIntensity": "4",
     "navStyle": [
       "overlay"
     ],
+    "neutralTint": "",
+    "pageBackground": "",
     "preview": "",
     "radius": 0.9,
+    "sectionRhythm": "",
     "shadow": "",
     "spacingDensity": 1,
     "styles": [],
-    "surfaceStyle": "soft",
+    "surfaceStyle": "",
     "typeScale": 2.9,
-    "vibe": "{ \"accentHue\": 160, \"fontPair\": \"Montserrat|Open Sans\", \"typeScale\": \"default\", \"radius\": 0.9, \"spacingDensity\": 1.05, \"motionIntensity\": 8, \"imageTreatment\": \"natural\", \"headerFooterStyle\": \"hero-split|wave\", \"surfaceStyle\": \"soft\" }",
+    "vibe": "readable",
     "vispacingDensity": 1
   }
 }
