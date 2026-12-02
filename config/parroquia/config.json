@@ -53,6 +53,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "Descanse en paz",
           "duration": 45,
@@ -82,6 +83,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
@@ -109,6 +111,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
@@ -136,6 +139,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
@@ -295,20 +299,30 @@
     "title": "47herri"
   },
   "theme": {
+    "accentChroma": "",
     "accentColor": "#288518",
     "accentHue": "",
     "accentPrimary": "#0000ff",
     "bodyFont": "Montserrat",
+    "bodySize": "",
     "buttonStyle": "",
+    "divider": "",
     "fontPair": "",
     "footerStyle": "auto",
     "headingFont": "Montserrat",
+    "headingStyle": "",
     "icon": "https://data.parroquia.app/parroquia/media-IMG-20260801-WA0019.webp",
     "image": "https://images.unsplash.com/photo-1569845177077-2a37322a60c7?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MXx8cm9zYXJpb3xlbnwwfHx8fDE3ODYzMTMzMDd8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format",
+    "motionIntensity": "",
     "navStyle": "",
+    "neutralTint": "",
+    "pageBackground": "",
     "radius": "",
+    "sectionRhythm": "",
     "shadow": "",
     "spacingDensity": 1,
-    "styles": []
+    "styles": [],
+    "surfaceStyle": "",
+    "vibe": ""
   }
 }
