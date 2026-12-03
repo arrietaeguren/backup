@@ -2827,6 +2827,27 @@
         "label": "Santas y santos de Dios",
         "registration": false,
         "sections": []
+      },
+      {
+        "calendar": "",
+        "createPage": false,
+        "defaults": {
+          "createPage": false,
+          "customFields": [],
+          "date": [],
+          "description": "",
+          "images": [],
+          "location": [],
+          "registration": false,
+          "rrule": [],
+          "sections": [],
+          "times": "",
+          "title": ""
+        },
+        "id": "3848b738-a38c-42c2-9020-795f32b23b69",
+        "label": "",
+        "registration": false,
+        "sections": []
       }
     ]
   },
@@ -4410,20 +4431,30 @@
     "pageperlocatoin": true
   },
   "theme": {
+    "accentChroma": "",
     "accentColor": "#008e4a",
     "accentHue": 159,
     "accentPrimary": "#ffffff",
     "bodyFont": "Open Sans",
+    "bodySize": "",
     "buttonStyle": "",
+    "divider": "",
     "fontPair": "Basque Smile|Open Sans",
     "footerStyle": "",
     "headingFont": "Basque Smile",
+    "headingStyle": "",
     "icon": "https://data.parroquia.app/47herri/android-chrome-512x512.webp",
     "image": "https://data.parroquia.app/47herri/hero-bg.webp",
+    "motionIntensity": "",
     "navStyle": "47herri",
+    "neutralTint": "",
+    "pageBackground": "",
     "preview": "",
     "radius": 1,
+    "sectionRhythm": "",
     "spacingDensity": 1,
-    "styles": []
+    "styles": [],
+    "surfaceStyle": "",
+    "vibe": ""
   }
 }

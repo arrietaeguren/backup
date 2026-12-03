@@ -567,7 +567,7 @@
           "location": [
             "Donosti"
           ],
-          "registration": true,
+          "registration": false,
           "rrule": "",
           "sections": [
             {
