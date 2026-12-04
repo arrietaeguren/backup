@@ -583,7 +583,15 @@
           "type": "d29abbbb-7ec5-4905-aba3-699a097691e0"
         },
         {
-          "customFields": [],
+          "createPage": true,
+          "customFields": [
+            {
+              "id": "6880e272-71d2-4142-97d8-a568730d57d9",
+              "kind": "choice",
+              "label": "Autobus",
+              "options": "Sí, desde Doneztebe\nSí, desde Sunbilla\nSí, desde Bera;55\nNo, voy en mi coche"
+            }
+          ],
           "date": "2027-01-02",
           "description": [],
           "except": [],
@@ -594,6 +602,8 @@
           "location": [
             "Vitoria"
           ],
+          "registrationEnd": "2027-01-01",
+          "registrationMax": null,
           "rrule": "",
           "sections": [],
           "times": "",
@@ -1157,6 +1167,8 @@
           ],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -1189,6 +1201,8 @@
           ],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1219,6 +1233,8 @@
           ],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1249,6 +1265,8 @@
           ],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1278,6 +1296,8 @@
             "27cb795e-8b34-4559-9731-88ccd3e34104"
           ],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -1313,6 +1333,8 @@
           ],
           "location": [],
           "registration": true,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1361,6 +1383,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1386,6 +1410,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1411,6 +1437,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1434,6 +1462,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1457,6 +1487,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1480,6 +1512,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1505,6 +1539,8 @@
             "27cb795e-8b34-4559-9731-88ccd3e34104"
           ],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -1536,6 +1572,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
