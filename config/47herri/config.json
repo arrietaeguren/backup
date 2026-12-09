@@ -2339,6 +2339,25 @@
           "times": "17:00",
           "title": "Bautista Auza Aguirre ",
           "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-10"
+          ],
+          "description": "",
+          "id": "evt-863f86f9-2c63-4866-be9f-d0967969f76d",
+          "images": "",
+          "location": [
+            "6914c0d4-1751-4afc-beb1-530b85b4d03b"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "18:00",
+          "title": "Martín Mariñelarena Zubitur",
+          "type": "funeral"
         }
       ],
       "urls": [
@@ -2371,6 +2390,8 @@
           ],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2402,6 +2423,8 @@
           ],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -2429,6 +2452,8 @@
           "images": [],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -2458,6 +2483,8 @@
           ],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -2482,6 +2509,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2507,6 +2536,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2532,6 +2563,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2557,6 +2590,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2582,6 +2617,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2607,6 +2644,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2632,6 +2671,8 @@
           ],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2655,6 +2696,8 @@
           "images": [],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2678,6 +2721,8 @@
           "images": [],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2701,6 +2746,8 @@
           "images": [],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2724,6 +2771,8 @@
           "images": [],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2747,6 +2796,8 @@
           "images": [],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2770,6 +2821,8 @@
           "images": [],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2793,6 +2846,8 @@
           "images": [],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2816,6 +2871,8 @@
           "images": [],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -2839,6 +2896,8 @@
           "images": [],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
