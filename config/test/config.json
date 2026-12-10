@@ -649,6 +649,21 @@
           "times": "",
           "title": "",
           "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": "",
+          "description": "",
+          "id": "evt-464e43af-f050-4f7e-9281-bf2a347a2a78",
+          "images": "",
+          "location": "",
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "",
+          "title": "",
+          "type": "catechism"
         }
       ],
       "urls": []
@@ -1185,7 +1200,8 @@
     "imageTreatment": "grayscale",
     "motionIntensity": "4",
     "navStyle": [
-      "overlay"
+      "overlay",
+      "scheme:dark"
     ],
     "neutralTint": "",
     "pageBackground": "",

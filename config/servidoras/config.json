@@ -111,7 +111,7 @@
     "description": "Actividades actualizadas del Instituto Servidoras del Señor y de la Virgen de Matará para toda España",
     "places": [],
     "social": [
-      "Instagram https://share.google/8oH2R5Temh7y7qZD4"
+      "https://www.instagram.com/servidoras/?hl=es"
     ],
     "title": "Actividades Servidoras del Señor en España"
   },
@@ -133,7 +133,7 @@
         "sections": [
           {
             "filter": "",
-            "id": "cd15d35c-2d5a-428f-90ae-4120f756bb9a",
+            "id": "ae464644-0b19-45c4-9b6c-d24f5ca672a5",
             "ordering": "",
             "tags": [],
             "title": "Nuestros eventos",
@@ -190,31 +190,7 @@
         "description": "",
         "id": "9b4197c3-cc43-4ebb-8cae-f7928a8ccd86",
         "image": "",
-        "sections": [
-          {
-            "geo": "{{geo}}",
-            "id": "5cc0e861-d94b-49d6-aa76-babb49cbc7d0",
-            "image": "",
-            "name": " {{location}}",
-            "tags": [],
-            "title": "¿Dónde es el evento?",
-            "type": "map"
-          },
-          {
-            "html": "{{description}}",
-            "id": "52d2eba0-d51c-4205-b0db-850b6d903be8",
-            "tags": [],
-            "title": "",
-            "type": "text"
-          },
-          {
-            "id": "5191d69a-56cc-4669-84ce-7b8247e8e5d2",
-            "images": [],
-            "tags": [],
-            "title": "",
-            "type": "gallery"
-          }
-        ],
+        "sections": [],
         "title": "Familias - Tercera Orden"
       },
       {
@@ -239,7 +215,7 @@
     "bodyFont": "Montserrat",
     "bodySize": "1.1",
     "buttonStyle": "",
-    "divider": "accent",
+    "divider": "ornament",
     "fontPair": "Story Script|Quicksand",
     "footerStyle": "",
     "headingFont": "Merriweather",

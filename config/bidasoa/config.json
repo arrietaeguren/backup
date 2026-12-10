@@ -599,16 +599,26 @@
           "except": [],
           "id": "evt-fd973b02-42b6-445c-b049-43a56be18308",
           "images": [
-            "https://images.unsplash.com/photo-1636490136197-783e537b0d6c?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MXx8dml0b3JpYXxlbnwwfHx8fDE3OTE5OTE0OTF8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=David%20Vives"
+            "https://images.unsplash.com/photo-1636490136197-783e537b0d6c?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MXx8dml0b3JpYXxlbnwwfHx8fDE3OTE5OTE0OTF8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=David%20Vives",
+            "https://data.parroquia.app/bidasoa/media-WhatsApp-Image-2026-12-10-at-13-22-32-e4ecddae.webp"
           ],
           "location": [
             "Vitoria"
           ],
-          "registrationEnd": "2027-01-01",
+          "registration": true,
+          "registrationEnd": "",
           "registrationMax": null,
           "rrule": "",
-          "sections": [],
-          "times": "",
+          "sections": [
+            {
+              "html": "### 🗓️ Plan del día —  2 de enero\n\n*Familia eta lagun guztientzat · Para toda la familia*\n\n- **10:00** — **Salida**\n- **11:30** — *Visita a la Catedral y breve oración*\n- **12:00** — *Parque Infantil de Navidad (3 €)*\n- **14:00** — *Comida de bocadillos en una parroquia*\n- **16:00** — *Parque de la Florida: Belén a tamaño natural, carrusel navideño y pista de hielo (6 €)*\n\n---\n\n### 📞 Información y dudas\n\n- **Teléfono:** 635 250 148 (Miguel)",
+              "id": "sec-vitoria-excursion-2027-01-02",
+              "tags": [],
+              "title": "Excursión familiar a Vitoria",
+              "type": "text"
+            }
+          ],
+          "times": "10:00",
           "title": "Vitoria",
           "type": "d29abbbb-7ec5-4905-aba3-699a097691e0"
         },
@@ -1160,6 +1170,54 @@
           "times": "20:00",
           "title": "Concierto de Navidad",
           "type": "retiro-adviento"
+        },
+        {
+          "customFields": [],
+          "date": "",
+          "description": "",
+          "id": "evt-96d84583-3e7f-4ae5-9cbc-f5d87cab32c1",
+          "images": "",
+          "location": "",
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "",
+          "title": "Confesiones",
+          "type": "retiro-adviento"
+        },
+        {
+          "createPage": true,
+          "customFields": [],
+          "date": [
+            "2027-06-28"
+          ],
+          "description": "",
+          "except": [],
+          "id": "evt-camino-bici-vigo-santiago-2027",
+          "images": [
+            "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8Nnx8VHJhdmVsfGVufDB8fHx8MTc5MjAxNDA5OXww&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Dino%20Reichmuth"
+          ],
+          "location": [
+            "Vigo",
+            "Santiago de Compostela"
+          ],
+          "registration": true,
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": [],
+          "sections": [
+            {
+              "html": "### 🚴 ¡Una experiencia inolvidable! — Del 28 de junio al 1 de julio\n\n- **Salida de Vigo:** 28 de junio\n- **Llegada a Santiago:** 30 de junio\n- **Vuelta:** 1 de julio\n\n---\n\n### 💰 Precio e incluye\n\n- **150 €** — Incluye **comida** y **transporte de bici en tren**.\n\n### 📞 Dudas y consultas\n\n- **Teléfono:** 635 250 148",
+              "id": "sec-camino-bici-vigo-santiago-2027",
+              "tags": [],
+              "title": "El Camino de Santiago en bici: de Vigo a Santiago",
+              "type": "text"
+            }
+          ],
+          "times": "",
+          "title": "El Camino de Santiago en bici",
+          "type": "d29abbbb-7ec5-4905-aba3-699a097691e0"
         }
       ],
       "urls": []
@@ -1554,7 +1612,7 @@
           "createPage": false,
           "customFields": [],
           "date": "",
-          "description": "Un tiempo de gracia y preparación con grandes ponentes e invitados especiales.",
+          "description": "",
           "images": [
             "https://images.pexels.com/photos/14745924/pexels-photo-14745924.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940&photographer=Georg+Manfred+Heinlein&url=https%3A%2F%2Fwww.pexels.com%2Fphoto%2Fwax-candles-and-decorations-14745924%2F"
           ],
@@ -1567,7 +1625,7 @@
           "rrule": [],
           "sections": [],
           "times": "",
-          "title": "Retiro de Adviento"
+          "title": ""
         },
         "id": "retiro-adviento",
         "label": "Adviento",
@@ -1642,7 +1700,7 @@
         "image": "",
         "images": "",
         "name": "Juan Zabala",
-        "phonenumber": "",
+        "phonenumber": "607 41 97 62",
         "social": []
       },
       {
@@ -1654,9 +1712,16 @@
         "social": []
       },
       {
+        "id": "14fb6ff2-6e33-4e7e-bea5-0faaf13c6348",
+        "image": "",
+        "name": "Jose Antonio Apezetxea",
+        "phonenumber": "",
+        "social": []
+      },
+      {
         "id": "67e0002c-2415-4e1f-98e2-4e5173ebd2b7",
         "image": "",
-        "name": "Parrokia",
+        "name": "Malerrekako parrokiak",
         "phonenumber": "621208210",
         "social": []
       }

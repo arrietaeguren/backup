@@ -27,15 +27,20 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "Descanse en paz",
           "duration": 45,
           "image": "/media/undefined",
           "images": [],
           "location": "",
+          "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
+          "sections": [],
           "times": "",
           "title": ""
         },
@@ -44,6 +49,7 @@
         "label": "Funeral",
         "name": "funeral",
         "protected": "funeral",
+        "registration": false,
         "sections": []
       },
       {
@@ -52,13 +58,18 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
           "image": "",
           "images": [],
           "location": "",
+          "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
+          "sections": [],
           "times": "",
           "title": ""
         },
@@ -67,6 +78,7 @@
         "label": "Eucaristía",
         "name": "mass",
         "protected": "eucaristía",
+        "registration": false,
         "sections": []
       },
       {
@@ -75,13 +87,18 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
           "image": "",
           "images": [],
           "location": "",
+          "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
+          "sections": [],
           "times": "",
           "title": ""
         },
@@ -90,6 +107,7 @@
         "label": "Confesiones",
         "name": "confessions",
         "protected": "confesiones",
+        "registration": false,
         "sections": []
       },
       {
@@ -98,13 +116,18 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
           "image": "",
           "images": [],
           "location": "",
+          "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
+          "sections": [],
           "times": "",
           "title": "Catequesis"
         },
@@ -113,6 +136,7 @@
         "label": "Catequesis",
         "name": "catechism",
         "protected": "catequesis",
+        "registration": false,
         "sections": []
       },
       {
@@ -121,13 +145,18 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": null,
           "image": "",
           "images": [],
           "location": "",
+          "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
+          "sections": [],
           "times": "",
           "title": ""
         },
@@ -135,6 +164,7 @@
         "id": "special",
         "label": "Especial",
         "protected": "especial",
+        "registration": false,
         "sections": []
       }
     ]
@@ -145,7 +175,8 @@
       {
         "account": "https://www.donoamiiglesia.es",
         "id": "c2ea92a2-f4a9-4bc5-a90d-1a7842dc58bb",
-        "title": "Dono a mi Iglesia "
+        "title": "Dono a mi Iglesia ",
+        "type": ""
       }
     ],
     "collaborators": [],
@@ -282,12 +313,15 @@
           },
           {
             "action": "Donar",
+            "code": "",
             "description": "",
             "goal": null,
             "id": "aa0d0c96-10c4-4a21-9488-70ff873286de",
             "image": "",
             "name": "",
+            "notes": "Los donativos a la Iglesia son deducibles en la declaración de la renta (Ley 49/2002): 80 % de los primeros 250 € y 40 % del resto (45 % si llevas 3 años seguidos donando lo mismo o más a la misma entidad). Pide tu certificado indicando nombre y NIF. En Navarra y País Vasco se aplica la normativa foral: consulta con tu gestor.",
             "raised": null,
+            "sources": [],
             "tags": [
               "3d"
             ],
@@ -338,20 +372,30 @@
     "pageperlocatoin": true
   },
   "theme": {
+    "accentChroma": "",
     "accentColor": "#6d783e",
     "accentHue": 121,
     "accentPrimary": "#0000ff",
     "bodyFont": "Montserrat",
+    "bodySize": "",
     "buttonStyle": "solid",
+    "divider": "",
     "fontPair": "",
     "footerStyle": "",
     "headingFont": "Merriweather",
+    "headingStyle": "",
     "icon": "",
     "image": "https://images.unsplash.com/photo-1546374232-3ec12be8caa6?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8Mjd8fG1hcnl8ZW58MHx8fHwxNzg3NjU2MTkzfDA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=DDP",
+    "motionIntensity": "",
     "navStyle": [],
+    "neutralTint": "",
+    "pageBackground": "",
     "preview": "",
     "radius": "",
+    "sectionRhythm": "",
     "shadow": "",
-    "spacingDensity": 1
+    "spacingDensity": 1,
+    "surfaceStyle": "",
+    "vibe": ""
   }
 }

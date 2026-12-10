@@ -2975,7 +2975,19 @@
           "https://data.parroquia.app/47herri/Albiasu12.webp"
         ],
         "name": "Albiasu",
-        "sections": [],
+        "sections": [
+          {
+            "id": "c9a93b93-3e1e-4dc5-bd0c-3e7f17af3443",
+            "links": [
+              "https://www.youtube.com/watch?v=1aoxA5TDyQI"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Albiasu ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "afc78530-c952-4994-9f3d-24c986efb419",
@@ -2999,7 +3011,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250329_235624_YouTube.webp"
         ],
         "name": "Aldatz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "c20f9e95-b4aa-4557-8a19-5462bb355501",
+            "links": [
+              "https://www.youtube.com/watch?v=UDePaBt8_ek"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Aldatz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "f5767033-90fe-4c36-b08d-88440884d22a",
@@ -3023,7 +3047,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_003103_YouTube.webp"
         ],
         "name": "Alli",
-        "sections": [],
+        "sections": [
+          {
+            "id": "75383091-a217-4365-a25a-11cf1d56db38",
+            "links": [
+              "https://www.youtube.com/watch?v=NPKCefEllNA"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Alli ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "bd65d50e-2a05-48d4-a70f-636349a82711",
@@ -3049,7 +3085,19 @@
           "https://upload.wikimedia.org/wikipedia/commons/3/34/Arano_Goiko_Herri-232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Luistxo"
         ],
         "name": "Arano",
-        "sections": [],
+        "sections": [
+          {
+            "id": "6ba3236d-8d87-43ba-be62-baea5df2f171",
+            "links": [
+              "https://www.youtube.com/watch?v=UdCfCIHmvaU"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Arano ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "da509f7d-59f4-4f29-9b91-b12e27741b37",
@@ -3076,7 +3124,19 @@
           "https://upload.wikimedia.org/wikipedia/commons/7/77/Areso_-_Front%C3%B3n_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Basotxerri"
         ],
         "name": "Areso",
-        "sections": [],
+        "sections": [
+          {
+            "id": "91c7d823-035d-40fe-93b7-3637d8c5a0fb",
+            "links": [
+              "https://www.youtube.com/watch?v=6RONQJ-46eE"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Areso ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "916d70fa-b8f7-4553-8a8c-fbe64350664e",
@@ -3101,7 +3161,19 @@
           "https://data.parroquia.app/47herri/Zarrantz5.webp"
         ],
         "name": "Arrarats",
-        "sections": [],
+        "sections": [
+          {
+            "id": "8144a13f-5317-41dc-8e9a-303a2a167502",
+            "links": [
+              "https://www.youtube.com/watch?v=Rd0UfY7W8EI"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Arrarats ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "aefa9001-41dc-4d29-8475-2e67d17b7960",
@@ -3125,7 +3197,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_004022_YouTube.webp"
         ],
         "name": "Arribe",
-        "sections": [],
+        "sections": [
+          {
+            "id": "a2d5a42b-1c82-4a8e-b8ad-4faec8653b8a",
+            "links": [
+              "https://www.youtube.com/watch?v=853drMvd_2Q"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Arribe ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "101cebd3-b84b-487a-9945-3f8ba6bf2c40",
@@ -3149,7 +3233,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_000339_YouTube.webp"
         ],
         "name": "Arruitz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "b37ec99b-5743-4ae0-bf26-267d3877a477",
+            "links": [
+              "https://www.youtube.com/watch?v=WZ09T5UNXGU"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Arruitz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "87b2b587-391c-49f0-9dc8-18b0928d303b",
@@ -3173,7 +3269,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_004656_YouTube.webp"
         ],
         "name": "Astitz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "551c080a-84e6-4910-b122-1c4f97976b74",
+            "links": [
+              "https://www.youtube.com/watch?v=FOXRrA3WGgk"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Astitz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "b7accd56-816b-41ab-ad1c-8dcc660a4937",
@@ -3197,7 +3305,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_005419_YouTube.webp"
         ],
         "name": "Atallu",
-        "sections": [],
+        "sections": [
+          {
+            "id": "7a14f6c7-c573-4f6a-a731-18d99a01a666",
+            "links": [
+              "https://www.youtube.com/watch?v=lkT9FGSPG04"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Atallu ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "803b5a45-d922-43be-b260-6ace52a3fd95",
@@ -3223,7 +3343,19 @@
           "https://upload.wikimedia.org/wikipedia/commons/3/3f/Gaintza_mallopean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Artsuaga"
         ],
         "name": "Azkarate",
-        "sections": [],
+        "sections": [
+          {
+            "id": "734866fa-98ab-458c-9474-5e277f62c8d8",
+            "links": [
+              "https://www.youtube.com/watch?v=bcuyvxWt-7A"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Azkarate ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "2acdba37-a5ee-4a14-94b1-efe9749f1777",
@@ -3247,7 +3379,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_010046_YouTube.webp"
         ],
         "name": "Azpirotz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "2467c46f-94f9-46ab-bfad-221a774cb77b",
+            "links": [
+              "https://www.youtube.com/watch?v=8QZ-kf7qDps"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Azpirotz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "b125c684-67bd-45bf-aef3-2fd560180e2e",
@@ -3272,7 +3416,19 @@
           "https://data.parroquia.app/47herri/Baraibar.webp"
         ],
         "name": "Baraibar",
-        "sections": [],
+        "sections": [
+          {
+            "id": "cf6026ca-a9be-43b5-a8b0-c1365f44032c",
+            "links": [
+              "https://www.youtube.com/watch?v=YhP9LnlKbTQ"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Baraibar ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "e9c55be1-ed4f-445b-b787-0ab2ba851aec",
@@ -3296,7 +3452,19 @@
           "https://data.parroquia.app/47herri/beramendi.webp"
         ],
         "name": "Beramendi",
-        "sections": [],
+        "sections": [
+          {
+            "id": "40e1f2d9-f4ba-40ca-91fe-17d3b66f9347",
+            "links": [
+              "https://www.youtube.com/watch?v=NzMnlR-PaD8"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Beramendi ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "af393978-ecc7-4f31-a736-16cee6b8a355",
@@ -3323,7 +3491,19 @@
           "https://data.parroquia.app/47herri/Beruete10a.webp"
         ],
         "name": "Beruete",
-        "sections": [],
+        "sections": [
+          {
+            "id": "a578042c-b598-4047-9d4e-019cf2c68356",
+            "links": [
+              "https://www.youtube.com/watch?v=PmiNoRGv7hY"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Beruete ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "14748c38-cabe-4c1b-98a2-9df28b1b1d08",
@@ -3347,7 +3527,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250324_223949_YouTube-1.webp"
         ],
         "name": "Betelu",
-        "sections": [],
+        "sections": [
+          {
+            "id": "ca546950-a3ba-4ea9-bc27-4361202330cb",
+            "links": [
+              "https://www.youtube.com/watch?v=46Wos9wDdpw"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Betelu ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "37190e7d-26a9-4ad3-980f-a7c2458c9543",
@@ -3371,7 +3563,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_010441_YouTube.webp"
         ],
         "name": "Eraso",
-        "sections": [],
+        "sections": [
+          {
+            "id": "725fc005-cbbe-4f16-b624-1c294f04b77b",
+            "links": [
+              "https://www.youtube.com/watch?v=euzAq4NKPJ0"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Eraso ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "d69ccfac-1c67-425f-8b90-cbf5b503e318",
@@ -3395,7 +3599,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_091555_YouTube.webp"
         ],
         "name": "Erbiti",
-        "sections": [],
+        "sections": [
+          {
+            "id": "33a62040-c813-48f3-8ba6-d763a35197e0",
+            "links": [
+              "https://www.youtube.com/watch?v=jdU6p_7YVU4"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Erbiti ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "d439a5c9-e877-41b7-9f61-ebf3a58547c9",
@@ -3420,7 +3636,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_091910_YouTube.webp"
         ],
         "name": "Errazkin",
-        "sections": [],
+        "sections": [
+          {
+            "id": "5cc4a3ae-8b9f-4e3f-9ab5-975ea3038126",
+            "links": [
+              "https://www.youtube.com/watch?v=fBoeJCgbx9s"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Errazkin ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "33b13658-c360-4648-93df-72de737a4277",
@@ -3444,7 +3672,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250323_235734_Gallery.webp"
         ],
         "name": "Etxaleku",
-        "sections": [],
+        "sections": [
+          {
+            "id": "44b3c029-d028-44d8-8f64-2f4b86b974eb",
+            "links": [
+              "https://www.youtube.com/watch?v=nBXyg1L7vTk"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Etxaleku ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "10317050-ee04-442b-b8f0-5b518966f18a",
@@ -3472,7 +3712,19 @@
           "https://data.parroquia.app/47herri/Etxarri16a.webp"
         ],
         "name": "Etxarri",
-        "sections": [],
+        "sections": [
+          {
+            "id": "07aa0ca5-25af-4ff8-b825-8306332f9638",
+            "links": [
+              "https://www.youtube.com/watch?v=mhyvWRma7_M"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Etxarri ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "fb999bed-887f-4fe8-a603-b74d071962fe",
@@ -3496,7 +3748,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_185501_YouTube.webp"
         ],
         "name": "Gaintza",
-        "sections": [],
+        "sections": [
+          {
+            "id": "b7e8e386-0c54-46af-a06c-bd1f0fc54ea8",
+            "links": [
+              "https://www.youtube.com/watch?v=G7g958WP8FU"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Gaintza ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "b77ad224-7658-4810-801b-25784c9f0a3c",
@@ -3520,7 +3784,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_185731_YouTube.webp"
         ],
         "name": "Gartzaron",
-        "sections": [],
+        "sections": [
+          {
+            "id": "0c06c900-d91c-4240-96e7-7c6d41c6b479",
+            "links": [
+              "https://www.youtube.com/watch?v=qDP56p2ZNnU"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Gartzaron ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "1a427575-a515-4088-ab2e-7c493a4e3297",
@@ -3545,7 +3821,19 @@
           "https://data.parroquia.app/47herri/Escudo de Goizueta.svg"
         ],
         "name": "Goizueta",
-        "sections": [],
+        "sections": [
+          {
+            "id": "fa0518fa-aa49-413b-a3e6-c53af109c7e6",
+            "links": [
+              "https://www.youtube.com/watch?v=7O7YqRdmgL8"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Goizueta ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "af2595bf-643c-418f-91fa-220211fcd7d2",
@@ -3573,7 +3861,19 @@
           "https://data.parroquia.app/47herri/Goldaraz7.webp"
         ],
         "name": "Goldaratz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "fb05471c-7422-415d-b772-ae95b1427ba3",
+            "links": [
+              "https://www.youtube.com/watch?v=GSw3U5DNbvU"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Goldaratz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "6fcfa0b8-e319-462d-a7c1-da9923740734",
@@ -3597,7 +3897,19 @@
           "https://data.parroquia.app/47herri/Iglesia de Gorriti copiar.webp"
         ],
         "name": "Gorriti",
-        "sections": [],
+        "sections": [
+          {
+            "id": "f66cded6-cf56-4812-8b76-40905d210772",
+            "links": [
+              "https://www.youtube.com/watch?v=0YTZiyiZ1BM"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Gorriti ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "90a97adb-aa9e-435e-a672-6147876639c9",
@@ -3623,7 +3935,19 @@
           "https://data.parroquia.app/47herri/Igoa05a.webp"
         ],
         "name": "Igoa eta Aizarotz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "2cb507f8-100c-4a34-9d5f-5c4d69c81a69",
+            "links": [
+              "https://www.youtube.com/watch?v=A5xFxCW8NEs"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Igoa eta Aizarotz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "afd22373-9b5c-40d3-a475-e1a7eca1b242",
@@ -3647,7 +3971,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_190821_YouTube.webp"
         ],
         "name": "Ihaben",
-        "sections": [],
+        "sections": [
+          {
+            "id": "c1b63188-f1d9-44b0-9f5c-e066bf3bb62a",
+            "links": [
+              "https://www.youtube.com/watch?v=ffUAe8dUe-U"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Ihaben ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "e166be69-6667-4cac-9e57-5f6f5177032d",
@@ -3671,7 +4007,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_190929_YouTube.webp"
         ],
         "name": "Intza",
-        "sections": [],
+        "sections": [
+          {
+            "id": "3a8a0a10-2bc4-4e82-98c1-fa49751870aa",
+            "links": [
+              "https://www.youtube.com/watch?v=ed4vjo-bQVw"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Intza ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "c826f95c-d28a-4f3e-addb-6f15b3624969",
@@ -3696,7 +4044,19 @@
           "https://data.parroquia.app/47herri/Iribas.webp"
         ],
         "name": "Iribas",
-        "sections": [],
+        "sections": [
+          {
+            "id": "1b3e9613-7218-45fb-ac8f-53b27e9669f8",
+            "links": [
+              "https://www.youtube.com/watch?v=ihDsCf3reeY"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Iribas ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "b4a93cb3-8fd2-414e-b2b4-6780c66f3fc6",
@@ -3720,7 +4080,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_191241_YouTube.webp"
         ],
         "name": "Itsaso",
-        "sections": [],
+        "sections": [
+          {
+            "id": "fe9aa2f4-8d64-4821-b71b-d653599a4419",
+            "links": [
+              "https://www.youtube.com/watch?v=a90tyFzk-qk"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Itsaso ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "2f412291-1888-4eaf-963a-d2e51788b31c",
@@ -3747,7 +4119,19 @@
           "https://data.parroquia.app/47herri/Jaunsaras4.webp"
         ],
         "name": "Jauntsarats",
-        "sections": [],
+        "sections": [
+          {
+            "id": "a4e4cf02-1eb3-404c-ab76-b1f82c12f79d",
+            "links": [
+              "https://www.youtube.com/watch?v=imRARVKWyTM"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Jauntsarats ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "474875ed-0b6c-4f28-a9f5-3f4c36a19376",
@@ -3771,7 +4155,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_193953_YouTube.webp"
         ],
         "name": "Latasa",
-        "sections": [],
+        "sections": [
+          {
+            "id": "bfba1a17-f1a3-46ed-ac11-b3f65c4b855e",
+            "links": [
+              "https://www.youtube.com/watch?v=yiGnnMWP1f0"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Latasa ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "1fb3db06-f587-4efb-ba90-f3374823f583",
@@ -3799,7 +4195,19 @@
           "https://upload.wikimedia.org/wikipedia/commons/9/9f/San_Migel_eliza_Leitza_3802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Luistxo"
         ],
         "name": "Leitza",
-        "sections": [],
+        "sections": [
+          {
+            "id": "02e32d18-99cd-4fe9-a080-7500b58d9174",
+            "links": [
+              "https://www.youtube.com/watch?v=HdPgPOzptII"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Leitza ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "7130e4bb-d34e-4c6a-a86b-4f93ea3f9a09",
@@ -3825,7 +4233,19 @@
           "https://upload.wikimedia.org/wikipedia/commons/1/1d/Lekunberriko_Udala_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Lector+d+Wiki"
         ],
         "name": "Lekunberri",
-        "sections": [],
+        "sections": [
+          {
+            "id": "8a440d09-1219-4dc6-9b56-0833801fcfe7",
+            "links": [
+              "https://www.youtube.com/watch?v=2tkabr7el28"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Lekunberri ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "9d55ec58-0445-4df9-a77b-14eef5bde730",
@@ -3849,7 +4269,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_194842_YouTube.webp"
         ],
         "name": "Lezaeta",
-        "sections": [],
+        "sections": [
+          {
+            "id": "8b90ebbb-1bd3-46aa-b79d-0fc62fe2cd1e",
+            "links": [
+              "https://www.youtube.com/watch?v=RMKBH042zgA"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Lezaeta ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "5651ca60-550e-4bbc-8366-573a223e838b",
@@ -3879,7 +4311,19 @@
           "https://data.parroquia.app/47herri/Madoz3.webp"
         ],
         "name": "Madotz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "8897795b-9902-406a-addf-90cb53064785",
+            "links": [
+              "https://www.youtube.com/watch?v=S_glc18h9uE"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Madotz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "ff401a60-45f0-4a1a-a1ba-690833b263ac",
@@ -3903,7 +4347,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250405_182111_YouTube.webp"
         ],
         "name": "Mugiro",
-        "sections": [],
+        "sections": [
+          {
+            "id": "421172a0-494f-4e61-ba85-1695c341d754",
+            "links": [
+              "https://www.youtube.com/watch?v=DHwAmkBhea0"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Mugiro ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "2ff4aa12-ac29-4335-8887-0260d5587388",
@@ -3930,7 +4386,19 @@
           "https://data.parroquia.app/47herri/Muskiz7.webp"
         ],
         "name": "Muskitz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "3307c3cb-1f31-425d-8bb9-fd9e0a6301b9",
+            "links": [
+              "https://www.youtube.com/watch?v=uLeTqOArA-g"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Muskitz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "233409b6-86d2-4127-8dc1-7888265846a7",
@@ -3954,7 +4422,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_201915_YouTube.webp"
         ],
         "name": "Oderitz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "7d802798-a892-484d-a127-79d295c838a5",
+            "links": [
+              "https://www.youtube.com/watch?v=JBJbOYAKZik"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Oderitz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "8763e321-1ba4-4f05-b9cb-85ef1ab1e9d0",
@@ -3978,7 +4458,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_202037_YouTube.webp"
         ],
         "name": "Orokieta",
-        "sections": [],
+        "sections": [
+          {
+            "id": "f44f973d-a169-4f16-a2b6-056444465bd4",
+            "links": [
+              "https://www.youtube.com/watch?v=e88I50mz3Cc"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Orokieta ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "e4de93a8-7c98-4e7c-9eb2-7952b7798f8a",
@@ -4007,7 +4499,19 @@
           "https://data.parroquia.app/47herri/Oskoz4.webp"
         ],
         "name": "Oskotz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "fbbe888c-d559-4e64-bb91-cf513e887811",
+            "links": [
+              "https://www.youtube.com/watch?v=ZQDbuAbIsRw"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Oskotz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "63cef1e0-c290-40c7-b9cb-965b8b2fafa1",
@@ -4031,7 +4535,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_202150_YouTube.webp"
         ],
         "name": "Udabe",
-        "sections": [],
+        "sections": [
+          {
+            "id": "17e0d41e-c82b-472c-ad0d-72bc75d83b5f",
+            "links": [
+              "https://www.youtube.com/watch?v=bK5FMCXBrc4"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Udabe ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "3e7c43b7-c605-48c8-acff-00159bad8e60",
@@ -4055,7 +4571,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_091051_YouTube.webp"
         ],
         "name": "Uitzi",
-        "sections": [],
+        "sections": [
+          {
+            "id": "1241c133-199e-4c4b-9e6d-20653864bd93",
+            "links": [
+              "https://www.youtube.com/watch?v=XRSbr_nzqb4"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Uitzi ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "8cc94ba1-890c-4205-8652-6a1d77aa8d4d",
@@ -4079,7 +4607,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_205912_YouTube-1.webp"
         ],
         "name": "Urritza",
-        "sections": [],
+        "sections": [
+          {
+            "id": "53352f37-cc60-4f53-b045-3d214474e53e",
+            "links": [
+              "https://www.youtube.com/watch?v=5XjcDZMuxV0"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Urritza ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "36933ce8-f222-4978-a2af-db45089ef4aa",
@@ -4103,7 +4643,19 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_202431_YouTube.webp"
         ],
         "name": "Uztegi",
-        "sections": [],
+        "sections": [
+          {
+            "id": "88a87924-520d-4292-b78c-d540d15eb5c5",
+            "links": [
+              "https://www.youtube.com/watch?v=dFtsDjJI1BY"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Uztegi ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "3810d20a-7ebd-4d92-ba4a-29100af5e48e",
@@ -4129,7 +4681,19 @@
           "https://data.parroquia.app/47herri/Zarrantz5.webp"
         ],
         "name": "Zarrantz",
-        "sections": [],
+        "sections": [
+          {
+            "id": "2879173b-8e8f-41f6-b39d-c17fb1b23805",
+            "links": [
+              "https://www.youtube.com/watch?v=LWY0WzsAp74"
+            ],
+            "tags": [
+              "large"
+            ],
+            "title": "Zarrantz ezagutu",
+            "type": "video"
+          }
+        ],
         "tags": [
           {
             "id": "4b177f58-a19b-4b05-879f-dd297f11ee9b",
