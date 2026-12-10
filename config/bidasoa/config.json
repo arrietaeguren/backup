@@ -311,7 +311,9 @@
           "type": "a50ef9b5-aa7a-4ec8-98bc-d34b03d0c73b"
         },
         {
-          "date": "",
+          "date": [
+            "2026-12-20"
+          ],
           "description": [],
           "duration": null,
           "except": [],
@@ -324,7 +326,7 @@
           ],
           "rrule": "",
           "sections": [],
-          "times": "",
+          "times": "10:00",
           "title": "Mercadillo solidario",
           "type": "a50ef9b5-aa7a-4ec8-98bc-d34b03d0c73b"
         },
@@ -1137,6 +1139,27 @@
           "times": "",
           "title": "Primera Comunión",
           "type": "catechism"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-18"
+          ],
+          "description": "",
+          "id": "evt-d036d379-ff3e-497f-b51b-77f2082db801",
+          "images": [
+            "https://images.unsplash.com/photo-1512266152198-e90ed3389be2?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8NXx8Q2hyaXN0bWFzJTIwY2Fyb2x8ZW58MHx8fHwxNzk2ODQ4MzA1fDA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Dan%20Kiefer"
+          ],
+          "location": [
+            "27cb795e-8b34-4559-9731-88ccd3e34104"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "20:00",
+          "title": "Concierto de Navidad",
+          "type": "retiro-adviento"
         }
       ],
       "urls": []
@@ -1547,7 +1570,7 @@
           "title": "Retiro de Adviento"
         },
         "id": "retiro-adviento",
-        "label": "Retiro de Adviento",
+        "label": "Adviento",
         "registration": false,
         "sections": [
           {

@@ -31,37 +31,6 @@
           "createPage": false,
           "customFields": [],
           "date": "",
-          "description": "Descanse en paz",
-          "duration": 45,
-          "image": "/media/undefined",
-          "images": [],
-          "location": "",
-          "registration": false,
-          "registrationEnd": "",
-          "registrationMax": null,
-          "rrule": [
-            "never"
-          ],
-          "sections": [],
-          "times": "",
-          "title": ""
-        },
-        "icon": "mdi:coffin",
-        "id": "funeral",
-        "label": "",
-        "name": "funeral",
-        "protected": "funeral",
-        "registration": false,
-        "sections": []
-      },
-      {
-        "calendar": "",
-        "createPage": false,
-        "defaults": {
-          "celebrants": [],
-          "createPage": false,
-          "customFields": [],
-          "date": "",
           "description": "",
           "duration": 45,
           "image": "",
@@ -79,36 +48,6 @@
         "id": "mass",
         "label": "Ejercicios Espirituales",
         "name": "mass",
-        "protected": "eucaristía",
-        "registration": false,
-        "sections": []
-      },
-      {
-        "calendar": "",
-        "createPage": false,
-        "defaults": {
-          "celebrants": [],
-          "createPage": false,
-          "customFields": [],
-          "date": "",
-          "description": "",
-          "duration": 45,
-          "image": "",
-          "images": [],
-          "location": "",
-          "registration": false,
-          "registrationEnd": "",
-          "registrationMax": null,
-          "rrule": [],
-          "sections": [],
-          "times": "",
-          "title": ""
-        },
-        "icon": "heroicons-solid:chat-bubble-bottom-center-text",
-        "id": "confessions",
-        "label": "",
-        "name": "confessions",
-        "protected": "confesiones",
         "registration": false,
         "sections": []
       },
@@ -137,35 +76,6 @@
         "id": "catechism",
         "label": "Encuentros de Familias - Tercera Orden",
         "name": "catechism",
-        "protected": "catequesis",
-        "registration": false,
-        "sections": []
-      },
-      {
-        "calendar": "",
-        "createPage": false,
-        "defaults": {
-          "celebrants": [],
-          "createPage": false,
-          "customFields": [],
-          "date": "",
-          "description": "",
-          "duration": null,
-          "image": "",
-          "images": [],
-          "location": "",
-          "registration": false,
-          "registrationEnd": "",
-          "registrationMax": null,
-          "rrule": [],
-          "sections": [],
-          "times": "",
-          "title": ""
-        },
-        "icon": "ph:star-four",
-        "id": "special",
-        "label": "",
-        "protected": "especial",
         "registration": false,
         "sections": []
       },
@@ -223,27 +133,17 @@
         "sections": [
           {
             "filter": "",
-            "id": "b3a2bb8b-6014-4ff4-a7ba-a277b4197885",
-            "order": [
-              "title"
-            ],
-            "orderColumna": "dates",
-            "orderFila": "title",
-            "orderNotas": "",
-            "orderSubfila": "empty",
-            "orderTabla": "empty",
+            "id": "cd15d35c-2d5a-428f-90ae-4120f756bb9a",
             "ordering": "",
             "tags": [],
             "title": "Nuestros eventos",
             "type": "calendar"
           },
           {
-            "audio": true,
-            "id": "6a755e1a-7410-4221-a157-705fff6b69f4",
-            "images": true,
+            "id": "7ca1be4a-2a54-4d49-8739-929bb272907f",
             "readings": false,
             "tags": [],
-            "title": "Evangelio de cada día",
+            "title": "Evangelio de hoy",
             "type": "gospel"
           },
           {
@@ -271,21 +171,6 @@
             "type": "video-podcast"
           },
           {
-            "id": "8e96559d-3d3c-4aa6-9c3e-c097eccb5dcb",
-            "tags": [],
-            "title": "Nuestro equipo parroquial",
-            "type": "team"
-          },
-          {
-            "geo": "",
-            "id": "e4439fa1-3b8f-4037-8429-771bb61547fe",
-            "image": "",
-            "name": "",
-            "tags": [],
-            "title": "Ven a conocernos",
-            "type": "map"
-          },
-          {
             "id": "56ffb5b4-ea6e-4071-bf50-44ded2b8621a",
             "tags": [],
             "title": "Audios del nuevo testamento",
@@ -298,63 +183,13 @@
         "description": "",
         "id": "253a3e01-ef1b-4931-800b-37ab2ed48915",
         "image": "",
-        "protected": "Plantilla templos",
-        "sections": [
-          {
-            "filter": "{{name}}",
-            "id": "5eec7382-c916-4018-868b-3a99280d5f69",
-            "order": [],
-            "orderColumna": "",
-            "orderFila": "",
-            "orderNotas": "",
-            "orderSubfila": "",
-            "orderTabla": "",
-            "ordering": "",
-            "tags": [],
-            "title": "Nuestras celebraciones",
-            "type": "calendar"
-          },
-          {
-            "geo": "{{geo}}",
-            "id": "648a63bf-10d3-4ea9-8488-644bd6f98755",
-            "image": "",
-            "name": "{{name}}}",
-            "tags": [],
-            "title": "Descubre {{name}}",
-            "type": "map"
-          },
-          {
-            "id": "0e1b7802-9bf6-4ae9-a831-f8a4991ef923",
-            "images": [],
-            "tags": [],
-            "title": "",
-            "type": "gallery"
-          },
-          {
-            "action": "Donar",
-            "code": "",
-            "description": "",
-            "goal": null,
-            "id": "aa0d0c96-10c4-4a21-9488-70ff873286de",
-            "image": "",
-            "name": "",
-            "notes": "Los donativos a la Iglesia son deducibles en la declaración de la renta (Ley 49/2002): 80 % de los primeros 250 € y 40 % del resto (45 % si llevas 3 años seguidos donando lo mismo o más a la misma entidad). Pide tu certificado indicando nombre y NIF. En Navarra y País Vasco se aplica la normativa foral: consulta con tu gestor.",
-            "raised": null,
-            "sources": [],
-            "tags": [
-              "3d"
-            ],
-            "title": "",
-            "type": "fundraising"
-          }
-        ],
+        "sections": [],
         "title": "Campamentos"
       },
       {
         "description": "",
         "id": "9b4197c3-cc43-4ebb-8cae-f7928a8ccd86",
         "image": "",
-        "protected": "Plantilla eventos",
         "sections": [
           {
             "geo": "{{geo}}",
@@ -403,27 +238,27 @@
     "accentPrimary": "#0000ff",
     "bodyFont": "Montserrat",
     "bodySize": "1.1",
-    "buttonStyle": "solid",
+    "buttonStyle": "",
     "divider": "accent",
     "fontPair": "Story Script|Quicksand",
     "footerStyle": "",
     "headingFont": "Merriweather",
-    "headingStyle": "uppercase",
+    "headingStyle": "normal",
     "icon": "",
     "image": "https://data.parroquia.app/servidoras/media-WhatsApp-Image-2026-12-09-at-15-54-05-34464632.webp",
     "motionIntensity": "2",
     "navStyle": [
-      "scheme:light",
-      "heroBg"
+      "heroBg",
+      "scheme:dark"
     ],
-    "neutralTint": "cool",
-    "pageBackground": "tint",
+    "neutralTint": "default",
+    "pageBackground": "white",
     "preview": "",
     "radius": "",
     "sectionRhythm": "alternate",
     "shadow": "",
     "spacingDensity": 1,
-    "surfaceStyle": "soft",
+    "surfaceStyle": "flat",
     "vibe": "warm"
   }
 }
