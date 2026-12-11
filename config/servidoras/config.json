@@ -119,6 +119,7 @@
     "rawJson": ""
   },
   "pages": {
+    "autoPages": "",
     "languages": [
       "Español:es",
       "English:en"

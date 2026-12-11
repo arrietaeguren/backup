@@ -1065,7 +1065,7 @@
           "sections": [],
           "times": "10:00",
           "title": "Presentación plan pastoral y UAP",
-          "type": "1338460a-cc78-4ac5-8b9c-d202ced4be29"
+          "type": ""
         },
         {
           "createPage": false,
@@ -2323,62 +2323,6 @@
           }
         ],
         "title": "Bidasoko parrokiak"
-      },
-      {
-        "description": "",
-        "id": "253a3e01-ef1b-4931-800b-37ab2ed48915",
-        "image": "",
-        "protected": "Plantilla templos",
-        "sections": [
-          {
-            "filter": "{{name}}",
-            "id": "5eec7382-c916-4018-868b-3a99280d5f69",
-            "order": [],
-            "orderColumna": "",
-            "orderFila": "",
-            "orderNotas": "",
-            "orderSubfila": "",
-            "orderTabla": "",
-            "ordering": "",
-            "tags": [],
-            "title": "Nuestras celebraciones",
-            "type": "calendar"
-          },
-          {
-            "id": "0e1b7802-9bf6-4ae9-a831-f8a4991ef923",
-            "images": [],
-            "tags": [],
-            "title": "Nuestro pueblo",
-            "type": "gallery"
-          },
-          {
-            "geo": "{geo}",
-            "id": "648a63bf-10d3-4ea9-8488-644bd6f98755",
-            "image": "",
-            "name": "{name}",
-            "tags": [],
-            "title": "Non gaude",
-            "type": "map"
-          }
-        ],
-        "title": "{name}"
-      },
-      {
-        "description": "",
-        "id": "9b4197c3-cc43-4ebb-8cae-f7928a8ccd86",
-        "image": "",
-        "protected": "Plantilla eventos",
-        "sections": [
-          {
-            "filter": "\"type\":\"{type}\"",
-            "id": "842fa46a-2934-4d3a-a88a-323eb65558d9",
-            "ordering": "",
-            "tags": [],
-            "title": "Próximos eventos",
-            "type": "calendar"
-          }
-        ],
-        "title": "{title}"
       }
     ],
     "nav": [],
@@ -2399,7 +2343,7 @@
     "accentPrimary": "#0000ff",
     "bodyFont": "Montserrat",
     "bodySize": "",
-    "buttonStyle": "solid",
+    "buttonStyle": "",
     "divider": "",
     "fontPair": "",
     "footerStyle": "",

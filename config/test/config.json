@@ -597,8 +597,10 @@
           "type": "special"
         },
         {
+          "date": [],
           "description": "Preparación semanal para recibir la Primera Comunión.",
           "id": "evt-rand-23",
+          "images": [],
           "location": "4c98205d-979d-4c89-ae8f-fc7081800404",
           "rrule": [
             "we"
@@ -664,6 +666,57 @@
           "times": "",
           "title": "",
           "type": "catechism"
+        },
+        {
+          "customFields": [],
+          "date": "",
+          "description": "",
+          "id": "evt-7ce7c633-4452-4ba1-8697-54c2b73ab232",
+          "images": "",
+          "location": "",
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "",
+          "title": "",
+          "type": "mass"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-05",
+            "2026-12-12"
+          ],
+          "description": "",
+          "id": "evt-766d650f-a63d-4afd-b862-34ff285dbcb2",
+          "images": [
+            "https://images.unsplash.com/photo-1758272960336-e304478e50de?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8Nnx8c3VtbWVyJTIwY2FtcHxlbnwwfHx8fDE3OTUzMzk4MDZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Vitaly%20Gariev",
+            "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/San_Pedro_eliza_-_Doneztebe.jpg/3840px-San_Pedro_eliza_-_Doneztebe.jpg"
+          ],
+          "location": "",
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "",
+          "title": "",
+          "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": "",
+          "description": "",
+          "id": "evt-7cb6becd-861e-4f2a-b158-d3fb7a1df641",
+          "images": "",
+          "location": "",
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "",
+          "title": "",
+          "type": "funeral"
         }
       ],
       "urls": []
@@ -922,7 +975,9 @@
         "tags": []
       }
     ],
-    "social": [],
+    "social": [
+      ""
+    ],
     "title": "Sitio de pruebas"
   },
   "nerdy": {
@@ -1028,150 +1083,6 @@
           }
         ],
         "title": "Portada"
-      },
-      {
-        "description": "",
-        "id": "253a3e01-ef1b-4931-800b-37ab2ed48915",
-        "image": "",
-        "protected": "Plantilla templos",
-        "sections": [
-          {
-            "filter": "{{name}}",
-            "id": "5eec7382-c916-4018-868b-3a99280d5f69",
-            "order": [],
-            "orderColumna": "",
-            "orderFila": "",
-            "orderNotas": "",
-            "orderSubfila": "",
-            "orderTabla": "",
-            "ordering": "",
-            "tags": [],
-            "title": "Nuestras celebraciones",
-            "type": "calendar"
-          },
-          {
-            "geo": "{{geo}}",
-            "id": "648a63bf-10d3-4ea9-8488-644bd6f98755",
-            "image": "",
-            "name": "{{name}}",
-            "tags": [],
-            "title": "Descubre {{name}}",
-            "type": "map"
-          },
-          {
-            "id": "193c0b81-4993-40fe-bba4-83af126469db",
-            "images": [],
-            "tags": [],
-            "title": "",
-            "type": "gallery"
-          }
-        ],
-        "title": "{name}"
-      },
-      {
-        "description": "{subtitulo}",
-        "id": "9b4197c3-cc43-4ebb-8cae-f7928a8ccd86",
-        "image": "",
-        "protected": "Plantilla eventos",
-        "sections": [
-          {
-            "html": "{description}",
-            "id": "52d2eba0-d51c-4205-b0db-850b6d903be8",
-            "tags": [],
-            "title": "",
-            "type": "text"
-          },
-          {
-            "geo": "{{geo}}",
-            "id": "5cc0e861-d94b-49d6-aa76-babb49cbc7d0",
-            "image": "",
-            "name": " {{location}}",
-            "tags": [],
-            "title": "¿Dónde es el evento?",
-            "type": "map"
-          },
-          {
-            "id": "d97ac165-5c04-4fd8-b787-94a574d14ca1",
-            "images": [],
-            "list": [],
-            "tags": [],
-            "title": "",
-            "type": "gallery"
-          },
-          {
-            "filter": "",
-            "id": "1cebc4d2-0851-43de-9e1d-a816fb3e5302",
-            "ordering": "",
-            "tags": [],
-            "title": "Nuestros eventos",
-            "type": "calendar"
-          }
-        ],
-        "title": "{title}"
-      },
-      {
-        "id": "f33652b5-67da-4fd2-a869-391d581291e6",
-        "image": "https://images.unsplash.com/photo-1758272960336-e304478e50de?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8Nnx8c3VtbWVyJTIwY2FtcHxlbnwwfHx8fDE3OTUzMzk4MDZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Vitaly%20Gariev",
-        "sections": [
-          {
-            "html": "Pero esto mola mazo no?",
-            "id": "27b3ae7e-68ce-41c3-b926-f72a8dfd0616",
-            "tags": [],
-            "title": "",
-            "type": "text"
-          },
-          {
-            "filters": [],
-            "id": "d7b5aef1-f724-4012-b04a-73a607f13979",
-            "tags": [],
-            "title": "Nuestras parroquias",
-            "type": "town"
-          },
-          {
-            "html": "un poco de texto por aqui",
-            "id": "e42243c8-a466-4220-b52d-e0b279e9376d",
-            "tags": [],
-            "title": "",
-            "type": "text"
-          },
-          {
-            "html": "con su texto por alla",
-            "id": "7bcca9e3-8e2e-4ad3-804d-0e9cba969aab",
-            "tags": [
-              "dark",
-              "twocols"
-            ],
-            "title": "Una sección nueva",
-            "type": "text"
-          },
-          {
-            "filter": "mass",
-            "id": "84c2f5e5-f64a-4237-8875-e656db09a0b3",
-            "ordering": "",
-            "tags": [],
-            "title": "Nuestros eventos",
-            "type": "calendar"
-          },
-          {
-            "id": "81e36790-07ad-4afb-a559-1c5f4f09c257",
-            "readings": false,
-            "tags": [
-              "dark"
-            ],
-            "title": "Evangelio de hoy",
-            "type": "gospel"
-          },
-          {
-            "filters": [],
-            "id": "afc6f893-5abb-4220-8f0c-7c4b58287c14",
-            "tags": [
-              "3d"
-            ],
-            "title": "Nuestros pueblos",
-            "type": "town"
-          }
-        ],
-        "title": "Probando"
       }
     ],
     "nav": [],
@@ -1187,9 +1098,9 @@
     "accentHue": 243,
     "accentPrimary": "#0000ff",
     "bodyFont": "Montserrat",
-    "bodySize": "1.1",
+    "bodySize": "",
     "buttonStyle": "",
-    "divider": "ornament",
+    "divider": "",
     "fontPair": "Dancing Script|Karla",
     "footerStyle": "",
     "headerFooterStyle": "",
@@ -1198,7 +1109,7 @@
     "icon": "",
     "image": "https://images.unsplash.com/photo-1520629716099-d147346eb224?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MjR8fFBhcmlzaHxlbnwwfHx8fDE3ODgxNTY3OTJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Debby%20Hudson",
     "imageTreatment": "grayscale",
-    "motionIntensity": "4",
+    "motionIntensity": "",
     "navStyle": [
       "overlay",
       "scheme:dark"

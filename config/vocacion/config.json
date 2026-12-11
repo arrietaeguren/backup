@@ -888,18 +888,26 @@
     "title": "Llamados"
   },
   "theme": {
+    "accentChroma": "",
     "accentColor": "#ffa500",
     "accentHue": 60,
     "accentPrimary": "",
     "bodyFont": "Quicksand",
+    "bodySize": "",
     "buttonStyle": "",
+    "divider": "",
     "fontPair": "Story Script|Quicksand",
     "footerStyle": "",
     "headingFont": "Story Script",
+    "headingStyle": "",
     "icon": "https://data.parroquia.app/vocacion/LOGO-P-V.webp",
     "image": "",
+    "motionIntensity": "",
     "navStyle": "default",
+    "neutralTint": "",
+    "pageBackground": "",
     "radius": 1,
+    "sectionRhythm": "",
     "shadow": "",
     "spacingDensity": 1,
     "styles": [
@@ -927,6 +935,8 @@
         "scroll": false,
         "selector": ".card"
       }
-    ]
+    ],
+    "surfaceStyle": "",
+    "vibe": ""
   }
 }

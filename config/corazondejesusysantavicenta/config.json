@@ -534,6 +534,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "Descanse en paz",
           "duration": 45,
@@ -541,6 +542,8 @@
           "images": [],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -562,6 +565,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "duration": 45,
@@ -569,6 +573,8 @@
           "images": [],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -588,6 +594,7 @@
         "defaults": {
           "celebrants": [],
           "createPage": true,
+          "customFields": [],
           "date": "2026-09-20",
           "description": "",
           "duration": null,
@@ -595,6 +602,8 @@
           "images": [],
           "location": "e6f8ddfe-5be6-48d3-b417-2104848faaa6",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -611,11 +620,14 @@
         "createPage": true,
         "defaults": {
           "createPage": false,
+          "customFields": [],
           "date": "",
           "description": "",
           "images": [],
           "location": [],
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -634,17 +646,20 @@
       {
         "account": "https://www.donoamiiglesia.es",
         "id": "c2ea92a2-f4a9-4bc5-a90d-1a7842dc58bb",
-        "title": "Dono a mi Iglesia "
+        "title": "Dono a mi Iglesia ",
+        "type": ""
       },
       {
         "account": "05496",
         "id": "16d165d4-1625-4b7d-81ea-6314021f3fc2",
-        "title": "Bizum Corazón de Jesús"
+        "title": "Bizum Corazón de Jesús",
+        "type": ""
       },
       {
         "account": "04029",
         "id": "19af55a8-1c0a-4562-85d4-673d8bde44d2",
-        "title": "Bizum Santa Vicenta María"
+        "title": "Bizum Santa Vicenta María",
+        "type": ""
       }
     ],
     "collaborators": [
@@ -840,77 +855,6 @@
       },
       {
         "description": "",
-        "id": "253a3e01-ef1b-4931-800b-37ab2ed48915",
-        "image": "",
-        "protected": "Plantilla templos",
-        "sections": [
-          {
-            "filter": "{name}",
-            "id": "5eec7382-c916-4018-868b-3a99280d5f69",
-            "order": [],
-            "orderColumna": "",
-            "orderFila": "times",
-            "orderNotas": "",
-            "orderSubfila": "byday",
-            "orderTabla": "title",
-            "ordering": "",
-            "tags": [],
-            "title": "Horarios",
-            "type": "calendar"
-          },
-          {
-            "geo": "{geo}",
-            "id": "648a63bf-10d3-4ea9-8488-644bd6f98755",
-            "image": "",
-            "name": "{name}",
-            "tags": [],
-            "title": "Ven a conocernos {name}",
-            "type": "map"
-          },
-          {
-            "id": "f7eda603-6311-46c4-95d3-413dc37b67a4",
-            "images": [],
-            "tags": [],
-            "title": "",
-            "type": "gallery"
-          }
-        ],
-        "title": "{name}"
-      },
-      {
-        "description": "",
-        "id": "9b4197c3-cc43-4ebb-8cae-f7928a8ccd86",
-        "image": "",
-        "protected": "Plantilla eventos",
-        "sections": [
-          {
-            "html": "{{description}}",
-            "id": "52d2eba0-d51c-4205-b0db-850b6d903be8",
-            "tags": [],
-            "title": " ",
-            "type": "text"
-          },
-          {
-            "id": "5fa6a2c6-56e0-48e9-92d4-de40aa74541e",
-            "images": [],
-            "tags": [],
-            "title": " ",
-            "type": "gallery"
-          },
-          {
-            "geo": "{{geo}}",
-            "id": "5cc0e861-d94b-49d6-aa76-babb49cbc7d0",
-            "image": "",
-            "name": " {{location}}",
-            "tags": [],
-            "title": "Ubicación",
-            "type": "map"
-          }
-        ],
-        "title": "{title}"
-      },
-      {
-        "description": "",
         "id": "3d34b170-aaab-477b-bc35-d66fcb73b127",
         "image": "",
         "sections": [
@@ -934,21 +878,31 @@
     "pageperlocatoin": true
   },
   "theme": {
+    "accentChroma": "",
     "accentColor": "#f40101",
     "accentHue": 28,
     "accentPrimary": "#0000ff",
     "bodyFont": "Montserrat",
+    "bodySize": "",
     "buttonStyle": "solid",
+    "divider": "",
     "fontPair": "Merriweather|Montserrat",
     "footerStyle": "",
     "headingFont": "Merriweather",
+    "headingStyle": "",
     "icon": "https://data.parroquia.app/corazondejesusysantavicenta/media-logo-corazon-de-jesus-santa-vicenta-6bec122b.webp",
     "image": "https://data.parroquia.app/corazondejesusysantavicenta/media-unnamed-9ebbccdb.webp",
+    "motionIntensity": "",
     "navStyle": "",
+    "neutralTint": "",
+    "pageBackground": "",
     "preview": "",
     "radius": 1,
+    "sectionRhythm": "",
     "shadow": "",
     "spacingDensity": 1,
-    "styles": []
+    "styles": [],
+    "surfaceStyle": "",
+    "vibe": ""
   }
 }
