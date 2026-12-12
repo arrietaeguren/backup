@@ -492,21 +492,6 @@
         {
           "date": "",
           "description": [],
-          "id": "evt-63629518-b399-4b42-a5b0-88ce589e8f84",
-          "images": "",
-          "location": [
-            "27cb795e-8b34-4559-9731-88ccd3e34104"
-          ],
-          "rrule": [
-            "tu"
-          ],
-          "times": "19:30",
-          "title": "",
-          "type": "be4119a3-450e-47e9-ad7a-e94f3fd0f47b"
-        },
-        {
-          "date": "",
-          "description": [],
           "id": "evt-31f9e464-8ada-40a7-b4f0-48473a759cd4",
           "images": "",
           "location": [
@@ -1065,7 +1050,7 @@
           "sections": [],
           "times": "10:00",
           "title": "Presentación plan pastoral y UAP",
-          "type": ""
+          "type": "1338460a-cc78-4ac5-8b9c-d202ced4be29"
         },
         {
           "createPage": false,

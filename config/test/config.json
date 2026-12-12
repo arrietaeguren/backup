@@ -903,7 +903,15 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/2011-espanha-madrid-0024_%2836271661444%29.jpg/250px-2011-espanha-madrid-0024_%2836271661444%29.jpg"
         ],
         "name": "la Asunción Nuestra Señora",
-        "sections": [],
+        "sections": [
+          {
+            "html": "Vamos a añadir algo",
+            "id": "649d5548-e718-4939-b489-2e84554e46b1",
+            "tags": [],
+            "title": "Venga",
+            "type": "text"
+          }
+        ],
         "tags": []
       },
       {
@@ -1109,7 +1117,7 @@
     "icon": "",
     "image": "https://images.unsplash.com/photo-1520629716099-d147346eb224?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MjR8fFBhcmlzaHxlbnwwfHx8fDE3ODgxNTY3OTJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Debby%20Hudson",
     "imageTreatment": "grayscale",
-    "motionIntensity": "",
+    "motionIntensity": "2",
     "navStyle": [
       "overlay",
       "scheme:dark"
@@ -1118,7 +1126,7 @@
     "pageBackground": "",
     "preview": "",
     "radius": 0.9,
-    "sectionRhythm": "",
+    "sectionRhythm": "alternate",
     "shadow": "",
     "spacingDensity": 1,
     "styles": [],
