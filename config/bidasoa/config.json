@@ -748,17 +748,6 @@
           "type": "catechism"
         },
         {
-          "date": "",
-          "description": "",
-          "id": "evt-6714af98-a1e4-44f6-826f-09cd7f9f08bf",
-          "images": "",
-          "location": [],
-          "rrule": "",
-          "times": "",
-          "title": "Confesiones de Adviento y Cuaresma",
-          "type": "confessions"
-        },
-        {
           "date": "2026-10-31",
           "description": "",
           "id": "evt-70e6c7b7-05a9-44e0-b475-6f2cd8aa912e",
@@ -1136,6 +1125,7 @@
           "type": "catechism"
         },
         {
+          "createPage": true,
           "customFields": [],
           "date": [
             "2026-12-18"
@@ -1154,22 +1144,7 @@
           "sections": [],
           "times": "20:00",
           "title": "Concierto de Navidad",
-          "type": "retiro-adviento"
-        },
-        {
-          "customFields": [],
-          "date": "",
-          "description": "",
-          "id": "evt-96d84583-3e7f-4ae5-9cbc-f5d87cab32c1",
-          "images": "",
-          "location": "",
-          "registrationEnd": "",
-          "registrationMax": null,
-          "rrule": "",
-          "sections": [],
-          "times": "",
-          "title": "Confesiones",
-          "type": "retiro-adviento"
+          "type": "28f1a711-ea25-40ce-a1e6-59efd6b52db3"
         },
         {
           "createPage": true,
@@ -1203,6 +1178,164 @@
           "times": "",
           "title": "El Camino de Santiago en bici",
           "type": "d29abbbb-7ec5-4905-aba3-699a097691e0"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-17"
+          ],
+          "description": "",
+          "id": "evt-34fef317-0ea3-4ff9-9736-58e761c20e5f",
+          "images": "",
+          "location": [
+            "27cb795e-8b34-4559-9731-88ccd3e34104"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "19:30",
+          "title": "",
+          "type": "confessions"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-19"
+          ],
+          "description": "",
+          "id": "evt-03104e05-af8b-4331-abc8-f5691bba4139",
+          "images": "",
+          "location": [
+            "2499be73-1f3a-47df-ab8d-3278f5bf7a52"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "16:30",
+          "title": "",
+          "type": "confessions"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-15"
+          ],
+          "description": "",
+          "id": "evt-5acfb021-c8cc-42ef-8e58-c347bd0bc474",
+          "images": "",
+          "location": [
+            "006081ce-a00c-4554-98cb-7bd40d0c13d4"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "10:00",
+          "title": "",
+          "type": "confessions"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-21"
+          ],
+          "description": "",
+          "id": "evt-7bf6b9ff-358c-4c7a-897c-09e17386c739",
+          "images": "",
+          "location": [
+            "3b2959a8-4e0e-476b-afb7-5ee040dc951f"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "18:00",
+          "title": "",
+          "type": "confessions"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-22"
+          ],
+          "description": "",
+          "id": "evt-b19d3b30-dcbe-485f-8b41-5173768cc4d4",
+          "images": "",
+          "location": [
+            "e3b56fc9-9286-43c9-b9d9-cc717a46db8c"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "18:00",
+          "title": "",
+          "type": "confessions"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-22"
+          ],
+          "description": "",
+          "id": "evt-1c42fb87-860d-4070-acb2-15e559e4fc52",
+          "images": "",
+          "location": [
+            "026c5627-8a62-4c1e-8623-9f085750d007"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "18:30",
+          "title": "",
+          "type": "confessions"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-13"
+          ],
+          "description": "",
+          "id": "evt-dd3bb6d3-bfd5-4c92-9beb-03755f773991",
+          "images": [
+            "https://images.pexels.com/photos/37173156/pexels-photo-37173156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940&photographer=Robin+Godefridi&url=https%3A%2F%2Fwww.pexels.com%2Fphoto%2Fstatue-of-saint-on-stone-wall-in-warm-light-37173156%2F"
+          ],
+          "location": [
+            "27cb795e-8b34-4559-9731-88ccd3e34104"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": [
+            "yearly"
+          ],
+          "sections": [],
+          "times": "11:00",
+          "title": "San Lucia",
+          "type": "28f1a711-ea25-40ce-a1e6-59efd6b52db3"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-19"
+          ],
+          "description": "En recuerdo de los tres fusilados por el franquismo",
+          "id": "evt-351bd130-1518-40b1-b063-4273cd4123fb",
+          "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/9/96/1902%2C_Historia_de_Espa%C3%B1a_en_el_siglo_XIX%2C_vol_5%2C_%28Fusilamiento_de_Lozano%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Jos%C3%A9+Passos"
+          ],
+          "location": [
+            "7dab3334-53c4-49c8-80cf-3f8eaa5c07d1"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "12:00",
+          "title": "Homenaje fusilados",
+          "type": "28f1a711-ea25-40ce-a1e6-59efd6b52db3"
         }
       ],
       "urls": []
@@ -1295,16 +1428,18 @@
           "duration": 45,
           "image": "",
           "images": [
-            "https://images.unsplash.com/photo-1543807535-eceef0bc6599?w=1600&q=80&fit=crop"
+            "https://upload.wikimedia.org/wikipedia/commons/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Rembrandt"
           ],
           "location": "",
           "registration": false,
           "registrationEnd": "",
           "registrationMax": null,
-          "rrule": [],
+          "rrule": [
+            "never"
+          ],
           "sections": [],
           "times": "",
-          "title": ""
+          "title": "Confesiones"
         },
         "extra": "",
         "icon": "heroicons-solid:chat-bubble-bottom-center-text",
@@ -1666,6 +1801,29 @@
             "type": "text"
           }
         ]
+      },
+      {
+        "calendar": "",
+        "createPage": false,
+        "defaults": {
+          "createPage": false,
+          "customFields": [],
+          "date": [],
+          "description": "",
+          "images": [],
+          "location": [],
+          "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": [],
+          "sections": [],
+          "times": "",
+          "title": ""
+        },
+        "id": "28f1a711-ea25-40ce-a1e6-59efd6b52db3",
+        "label": "Otros",
+        "registration": false,
+        "sections": []
       }
     ]
   },
@@ -1771,9 +1929,6 @@
         "id": "0e9230e6-312e-4b73-b4e5-72a8b4678b75",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Zubietako_joaldunak_iturendarren_bila.jpg/250px-Zubietako_joaldunak_iturendarren_bila.jpg?photographer=Birasuegi",
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Rayos_De_Sol_%28152979863%29.jpeg/250px-Rayos_De_Sol_%28152979863%29.jpeg",
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Diente_De_Leon_%28152863059%29.jpeg/250px-Diente_De_Leon_%28152863059%29.jpeg",
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Mirada_Furtiva_%28152841733%29.jpeg/250px-Mirada_Furtiva_%28152841733%29.jpeg",
           "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Kokotxea.jpg/250px-Kokotxea.jpg?photographer=Birasuegi",
           "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Zubietako_zubiko_garbitokia.jpg/250px-Zubietako_zubiko_garbitokia.jpg?photographer=Birasuegi",
           "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Kisulbea_Zubietan.jpg/250px-Kisulbea_Zubietan.jpg?photographer=Birasuegi",
@@ -1783,7 +1938,6 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Aingeru_edo_Ibarreneko_iturria_%2890873%29.jpg/250px-Aingeru_edo_Ibarreneko_iturria_%2890873%29.jpg?photographer=Birasuegi",
           "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Su_baxua_Goikoetxeako_sukaldean.jpg/250px-Su_baxua_Goikoetxeako_sukaldean.jpg?photographer=Birasuegi",
           "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Zubiko_kisulabe_handia.jpg/250px-Zubiko_kisulabe_handia.jpg?photographer=Birasuegi",
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Zubiko_kisulabe_txikia.jpg/250px-Zubiko_kisulabe_txikia.jpg?photographer=Birasuegi",
           "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Joaldunen_prozesioa_20250128_143909.jpg/250px-Joaldunen_prozesioa_20250128_143909.jpg?photographer=Birasuegi",
           "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Bandera_pirata_inauterietan_20250128_141223.jpg/250px-Bandera_pirata_inauterietan_20250128_141223.jpg?photographer=Birasuegi",
           "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Ttuntturroa_Zubietako_Kokotxean.jpg/250px-Ttuntturroa_Zubietako_Kokotxean.jpg?photographer=Birasuegi"
@@ -2338,9 +2492,8 @@
     "image": "https://data.parroquia.app/bidasoa/media-mendaur-cb9e475b.webp",
     "motionIntensity": "",
     "navStyle": [
-      "transparent",
-      "heroBg",
-      "scheme:dark"
+      "scheme:dark",
+      "heroBg"
     ],
     "neutralTint": "",
     "pageBackground": "",
