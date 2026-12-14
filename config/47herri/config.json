@@ -4821,9 +4821,7 @@
             "title": ""
           },
           {
-            "_block": "town",
             "filters": [
-              "Todos",
               "Larraun",
               "Urumea",
               "Leitzaran",
@@ -4831,9 +4829,10 @@
               "Araitz",
               "Imotz"
             ],
-            "id": "863ded00-f5c8-4cee-afef-3b94de0f021c",
+            "id": "5781a9de-2372-4ff8-bcd6-e7fcedbdcafc",
             "tags": [],
-            "title": "Gure herriak"
+            "title": "Gure herriak",
+            "type": "town"
           },
           {
             "_block": "team",

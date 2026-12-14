@@ -1112,7 +1112,9 @@
             "type": "calendar"
           },
           {
-            "filters": [],
+            "filters": [
+              "adf"
+            ],
             "id": "368d6c32-7956-40f0-aadb-97e2907c1319",
             "tags": [],
             "title": "Nuestros pueblos",
