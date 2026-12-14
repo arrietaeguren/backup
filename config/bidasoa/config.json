@@ -1201,25 +1201,6 @@
         {
           "customFields": [],
           "date": [
-            "2026-12-19"
-          ],
-          "description": "",
-          "id": "evt-03104e05-af8b-4331-abc8-f5691bba4139",
-          "images": "",
-          "location": [
-            "2499be73-1f3a-47df-ab8d-3278f5bf7a52"
-          ],
-          "registrationEnd": "",
-          "registrationMax": null,
-          "rrule": "",
-          "sections": [],
-          "times": "16:30",
-          "title": "",
-          "type": "confessions"
-        },
-        {
-          "customFields": [],
-          "date": [
             "2026-12-15"
           ],
           "description": "",
@@ -1317,14 +1298,15 @@
           "type": "28f1a711-ea25-40ce-a1e6-59efd6b52db3"
         },
         {
+          "createPage": true,
           "customFields": [],
           "date": [
             "2026-12-19"
           ],
-          "description": "En recuerdo de los tres fusilados por el franquismo",
+          "description": "",
           "id": "evt-351bd130-1518-40b1-b063-4273cd4123fb",
           "images": [
-            "https://upload.wikimedia.org/wikipedia/commons/9/96/1902%2C_Historia_de_Espa%C3%B1a_en_el_siglo_XIX%2C_vol_5%2C_%28Fusilamiento_de_Lozano%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Jos%C3%A9+Passos"
+            "https://data.parroquia.app/bidasoa/media-1000031522-b3a1d540.webp"
           ],
           "location": [
             "7dab3334-53c4-49c8-80cf-3f8eaa5c07d1"
@@ -1333,8 +1315,8 @@
           "registrationMax": null,
           "rrule": "",
           "sections": [],
-          "times": "12:00",
-          "title": "Homenaje fusilados",
+          "times": "11:00",
+          "title": "Homenaje a los tres fusilados por el franquismo",
           "type": "28f1a711-ea25-40ce-a1e6-59efd6b52db3"
         }
       ],
