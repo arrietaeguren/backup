@@ -2347,16 +2347,25 @@
         "protected": "Portada",
         "sections": [
           {
-            "filter": "!dates:empty&byday:empty&withinHorizon",
+            "eventsToShow": [],
+            "excludeSelected": false,
+            "filter": "",
             "id": "0d13ab2f-dde4-4e76-ba5a-4de30063ede4",
+            "nextMonth": true,
             "ordering": "",
             "tags": [],
             "title": "Próximas celebraciones",
-            "type": "calendar"
+            "type": "calendar",
+            "when": "single"
           },
           {
-            "filter": "mass",
+            "eventsToShow": [
+              "mass"
+            ],
+            "excludeSelected": false,
+            "filter": "",
             "id": "b3a2bb8b-6014-4ff4-a7ba-a277b4197885",
+            "nextMonth": false,
             "order": [
               "title"
             ],
@@ -2368,18 +2377,22 @@
             "ordering": "weekday,times,skip,locations,byday-weekday+byweek+notes",
             "tags": [],
             "title": "Meza ordutegia",
-            "type": "calendar"
+            "type": "calendar",
+            "when": "recurring"
           },
           {
             "eventsToShow": [
               "b03fd1b0-b491-47fd-84ae-8ab81805009c",
               "special"
             ],
+            "excludeSelected": false,
             "filters": [],
             "id": "d82e6ab4-6ecf-4aa2-af64-4629000a97c2",
+            "nextMonth": false,
             "tags": [],
             "title": "Gure taldeak",
-            "type": "eventCards"
+            "type": "eventCards",
+            "when": "all"
           },
           {
             "filters": [],
@@ -2438,6 +2451,7 @@
             "id": "e4439fa1-3b8f-4037-8429-771bb61547fe",
             "image": "",
             "name": "",
+            "places": [],
             "tags": [],
             "title": "Ven a conocernos",
             "type": "map"

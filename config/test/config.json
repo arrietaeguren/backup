@@ -1006,8 +1006,11 @@
         "protected": "Portada",
         "sections": [
           {
+            "eventsToShow": [],
+            "excludeSelected": false,
             "filter": "",
             "id": "b3a2bb8b-6014-4ff4-a7ba-a277b4197885",
+            "nextMonth": false,
             "order": [
               "title"
             ],
@@ -1019,7 +1022,8 @@
             "ordering": "",
             "tags": [],
             "title": "Nuestros eventos",
-            "type": "calendar"
+            "type": "calendar",
+            "when": "all"
           },
           {
             "id": "8e96559d-3d3c-4aa6-9c3e-c097eccb5dcb",
@@ -1069,6 +1073,7 @@
             "id": "e4439fa1-3b8f-4037-8429-771bb61547fe",
             "image": "",
             "name": "",
+            "places": [],
             "tags": [],
             "title": "Ven a conocernos",
             "type": "map"
@@ -1097,23 +1102,34 @@
         "image": "",
         "sections": [
           {
+            "eventsToShow": [],
+            "excludeSelected": false,
             "filter": "",
             "id": "28a6276d-2292-4dd9-92a5-00a3301b2c11",
+            "nextMonth": false,
             "tags": [],
             "title": "",
-            "type": "overview"
+            "type": "overview",
+            "when": "all"
           },
           {
+            "eventsToShow": [
+              "special"
+            ],
+            "excludeSelected": false,
             "filter": "",
             "id": "43506f59-6395-4902-ab08-9b76b3f94c93",
+            "nextMonth": false,
             "ordering": "",
             "tags": [],
             "title": "Nuestros eventos",
-            "type": "calendar"
+            "type": "calendar",
+            "when": "all"
           },
           {
             "filters": [
-              "adf"
+              "Nuestra Señora",
+              "Asunción"
             ],
             "id": "368d6c32-7956-40f0-aadb-97e2907c1319",
             "tags": [],
@@ -1125,9 +1141,25 @@
             "id": "e824b721-a4f6-4a83-abfc-9acd0743e573",
             "image": "",
             "name": "",
+            "places": [
+              "f836fcbd-a1aa-4b32-8221-745463a97e4a"
+            ],
             "tags": [],
             "title": "Ven a conocernos",
             "type": "map"
+          },
+          {
+            "eventsToShow": [],
+            "excludeSelected": false,
+            "filters": [],
+            "id": "779c1a6c-3cda-4faf-a24a-4ff99e52e06f",
+            "nextMonth": false,
+            "tags": [
+              "masonry"
+            ],
+            "title": "Nuestros parroquiales",
+            "type": "eventCards",
+            "when": "all"
           }
         ],
         "title": ""
