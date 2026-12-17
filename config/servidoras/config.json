@@ -133,12 +133,16 @@
         "protected": "Portada",
         "sections": [
           {
+            "eventsToShow": [],
+            "excludeSelected": false,
             "filter": "",
             "id": "ae464644-0b19-45c4-9b6c-d24f5ca672a5",
+            "nextMonth": false,
             "ordering": "",
             "tags": [],
             "title": "Nuestros eventos",
-            "type": "calendar"
+            "type": "calendar",
+            "when": "all"
           },
           {
             "id": "7ca1be4a-2a54-4d49-8739-929bb272907f",
