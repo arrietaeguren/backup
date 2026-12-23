@@ -2415,6 +2415,25 @@
           "times": "12:30",
           "title": "Florentina Loyarte Arocena",
           "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-26"
+          ],
+          "description": "",
+          "id": "evt-30dacfd2-84af-4f23-970d-f20e6d28302e",
+          "images": "",
+          "location": [
+            "271975b9-f58b-4537-905b-881e736a643a"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "12:00",
+          "title": "Ángela Arguiñena Azpirotz ",
+          "type": "funeral"
         }
       ],
       "urls": [
