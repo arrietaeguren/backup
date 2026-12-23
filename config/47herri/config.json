@@ -2377,6 +2377,44 @@
           "times": "17:00",
           "title": "Cristina Olano",
           "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-26"
+          ],
+          "description": "",
+          "id": "evt-eac3654f-d8e6-42bf-95b2-1dfa461985e2",
+          "images": "",
+          "location": [
+            "c7767cb6-8dc4-487c-b0df-781653b1b165"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "17:00",
+          "title": "José Manuel Ribero Aguirreburualde",
+          "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-27"
+          ],
+          "description": "",
+          "id": "evt-4afeee8b-2aad-4776-90c3-c452ddf035a7",
+          "images": "",
+          "location": [
+            "c7767cb6-8dc4-487c-b0df-781653b1b165"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "12:30",
+          "title": "Florentina Loyarte Arocena",
+          "type": "funeral"
         }
       ],
       "urls": [
@@ -4760,8 +4798,11 @@
         "sections": [
           {
             "_block": "calendar",
+            "eventsToShow": [],
+            "excludeSelected": false,
             "filter": "byday:empty",
             "id": "59f9febe-c401-4ce0-8f36-8be931665c9d",
+            "nextMonth": false,
             "order": [
               "title",
               "dates",
@@ -4776,12 +4817,16 @@
             "orderTabla": "",
             "ordering": "title,dates,skip,times,locations",
             "tags": [],
-            "title": "Próximas celebraciones"
+            "title": "Próximas celebraciones",
+            "when": "all"
           },
           {
             "_block": "calendar",
+            "eventsToShow": [],
+            "excludeSelected": false,
             "filter": "mass",
             "id": "f7a10b3a-ff20-4b5f-a4e2-d8a0b880a7e9",
+            "nextMonth": false,
             "order": [
               "weekday",
               "times",
@@ -4796,15 +4841,20 @@
             "orderTabla": "",
             "ordering": "weekday,times,skip,locations,byday-weekday+byweek+notes",
             "tags": [],
-            "title": "Horario de Misas"
+            "title": "Horario de Misas",
+            "when": "all"
           },
           {
+            "eventsToShow": [],
+            "excludeSelected": false,
             "filter": "!byday:empty&!mass",
             "id": "86262f86-57a6-4d3b-859c-2ce7cb12d9d0",
+            "nextMonth": false,
             "ordering": "",
             "tags": [],
             "title": "Otros eventos periódicos",
-            "type": "calendar"
+            "type": "calendar",
+            "when": "all"
           },
           {
             "_block": "video-channel",
@@ -4855,6 +4905,7 @@
             "id": "7f8b6806-05aa-48a8-9673-2a5558d88c41",
             "image": "",
             "name": "",
+            "places": [],
             "tags": [],
             "title": "Conócenos"
           }
