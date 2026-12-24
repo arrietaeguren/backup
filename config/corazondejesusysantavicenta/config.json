@@ -744,8 +744,11 @@
         "protected": "Portada",
         "sections": [
           {
+            "eventsToShow": [],
+            "excludeSelected": false,
             "filter": "mass",
             "id": "ecfb8218-0ff3-4546-8e31-33f57fd9995e",
+            "nextMonth": false,
             "orderColumna": "empty",
             "orderFila": "times",
             "orderNotas": "",
@@ -754,16 +757,16 @@
             "ordering": "weekday,times,skip,locations,byday-weekday+byweek+notes",
             "tags": [],
             "title": "Horario Misas",
-            "type": "calendar"
+            "type": "calendar",
+            "when": "all"
           },
           {
             "id": "237bdc35-b50d-415c-b85f-b66a761072f7",
             "images": [
-              "https://data.parroquia.app/corazondejesusysantavicenta/media-WhatsApp-Image-2026-11-13-at-11-38-11-7acd6634.webp",
-              "https://data.parroquia.app/corazondejesusysantavicenta/media-Cartel-2x--1--264f25d1.webp",
-              "https://data.parroquia.app/corazondejesusysantavicenta/media-Orange-Beige-Photo-Fancy-Promotional-Coffee-Poster---2026-10-01T135210-118-69e1c361.webp",
-              "https://data.parroquia.app/corazondejesusysantavicenta/media-Orange-Beige-Photo-Fancy-Promotional-Coffee-Poster---2026-09-13T101101-791-82720215.webp",
-              "https://data.parroquia.app/corazondejesusysantavicenta/media-WhatsApp-Image-2026-09-22-at-19-09-52-070827eb.webp"
+              "https://data.parroquia.app/corazondejesusysantavicenta/media-WhatsApp-Image-2026-12-19-at-09-21-20-cab33df5.webp",
+              "https://data.parroquia.app/corazondejesusysantavicenta/media-WhatsApp-Image-2026-12-24-at-11-44-36-5ed90a54.webp",
+              "https://data.parroquia.app/corazondejesusysantavicenta/media-WhatsApp-Image-2026-12-24-at-18-53-55-728563d2.webp",
+              "https://data.parroquia.app/corazondejesusysantavicenta/media-WhatsApp-Image-2026-12-24-at-11-59-50-ebd14c8e.webp"
             ],
             "tags": [],
             "title": "Últimas noticias",
@@ -785,13 +788,16 @@
               "e4c6e1da-d183-473c-8a0d-316420fe9490",
               "94950a7e-729a-43c3-872c-9821766e130b"
             ],
+            "excludeSelected": false,
             "filters": [],
             "id": "c9f20704-8efd-49dc-bd62-4432f0103832",
+            "nextMonth": false,
             "tags": [
               "3d"
             ],
             "title": "Grupos parroquiales",
-            "type": "eventCards"
+            "type": "eventCards",
+            "when": "all"
           },
           {
             "audio": false,
@@ -839,6 +845,7 @@
             "id": "e4439fa1-3b8f-4037-8429-771bb61547fe",
             "image": "",
             "name": "",
+            "places": [],
             "tags": [],
             "title": "Ven a conocernos",
             "type": "map"
