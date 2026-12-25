@@ -2434,6 +2434,25 @@
           "times": "12:00",
           "title": "Ángela Arguiñena Azpirotz ",
           "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2026-12-27"
+          ],
+          "description": "",
+          "id": "evt-662c0b74-6226-48ef-86dd-5e881b260a8e",
+          "images": "",
+          "location": [
+            "6914c0d4-1751-4afc-beb1-530b85b4d03b"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "11:00",
+          "title": "Julia Largo Arraras",
+          "type": "funeral"
         }
       ],
       "urls": [
