@@ -1113,6 +1113,13 @@
             "when": "all"
           },
           {
+            "html": "vamos a ver que tal funciona esto",
+            "id": "28989543-4bbe-4474-9edb-40a750465e41",
+            "tags": [],
+            "title": "",
+            "type": "text"
+          },
+          {
             "eventsToShow": [
               "special"
             ],
