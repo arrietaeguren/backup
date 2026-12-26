@@ -25,7 +25,7 @@
     "list": [
       {
         "calendar": "",
-        "createPage": false,
+        "createPage": true,
         "defaults": {
           "celebrants": [],
           "createPage": false,
@@ -53,7 +53,7 @@
       },
       {
         "calendar": "",
-        "createPage": false,
+        "createPage": true,
         "defaults": {
           "celebrants": [],
           "createPage": false,
