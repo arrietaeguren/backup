@@ -2586,7 +2586,7 @@
           "title": "Adoración al Santísimo"
         },
         "icon": "mdi:cross-celtic",
-        "id": "59bd1c60-8644-45b0-9f36-93ae90d4bd6d",
+        "id": "adoration",
         "label": "Adoración al Santísimo",
         "registration": false,
         "sections": []
@@ -3070,6 +3070,7 @@
           "https://data.parroquia.app/47herri/Albiasu12.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-lorenzo-albiasu",
         "name": "Albiasu",
         "sections": [
           {
@@ -3083,6 +3084,10 @@
             "title": "Albiasu ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/albiasu"
         ],
         "tags": [
           {
@@ -3107,6 +3112,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250329_235624_YouTube.webp"
         ],
         "misasId": "17121",
+        "misasUri": "parroquia-de-san-martin-aldatz",
         "name": "Aldatz",
         "sections": [
           {
@@ -3120,6 +3126,10 @@
             "title": "Aldatz ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/aldatz"
         ],
         "tags": [
           {
@@ -3144,6 +3154,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_003103_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-juan-y-san-pablo-alli",
         "name": "Alli",
         "sections": [
           {
@@ -3158,6 +3169,7 @@
             "type": "video"
           }
         ],
+        "social": [],
         "tags": [
           {
             "id": "bd65d50e-2a05-48d4-a70f-636349a82711",
@@ -3183,6 +3195,7 @@
           "https://upload.wikimedia.org/wikipedia/commons/3/34/Arano_Goiko_Herri-232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Luistxo"
         ],
         "misasId": "16468",
+        "misasUri": "parroquia-de-san-martin-arano",
         "name": "Arano",
         "sections": [
           {
@@ -3196,6 +3209,10 @@
             "title": "Arano ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/arano"
         ],
         "tags": [
           {
@@ -3223,6 +3240,7 @@
           "https://upload.wikimedia.org/wikipedia/commons/7/77/Areso_-_Front%C3%B3n_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Basotxerri"
         ],
         "misasId": "8728",
+        "misasUri": "parroquia-de-la-asuncion-de-nuestra-senora-areso",
         "name": "Areso",
         "sections": [
           {
@@ -3236,6 +3254,10 @@
             "title": "Areso ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/areso"
         ],
         "tags": [
           {
@@ -3261,6 +3283,7 @@
           "https://data.parroquia.app/47herri/Zarrantz5.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-pedro-apostol-arrarats",
         "name": "Arrarats",
         "sections": [
           {
@@ -3274,6 +3297,10 @@
             "title": "Arrarats ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/arrarats"
         ],
         "tags": [
           {
@@ -3298,6 +3325,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_004022_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Arribe",
         "sections": [
           {
@@ -3312,6 +3340,7 @@
             "type": "video"
           }
         ],
+        "social": [],
         "tags": [
           {
             "id": "101cebd3-b84b-487a-9945-3f8ba6bf2c40",
@@ -3335,6 +3364,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_000339_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Arruitz",
         "sections": [
           {
@@ -3349,6 +3379,7 @@
             "type": "video"
           }
         ],
+        "social": [],
         "tags": [
           {
             "id": "87b2b587-391c-49f0-9dc8-18b0928d303b",
@@ -3372,6 +3403,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_004656_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-pedro-astitz",
         "name": "Astitz",
         "sections": [
           {
@@ -3386,6 +3418,7 @@
             "type": "video"
           }
         ],
+        "social": [],
         "tags": [
           {
             "id": "b7accd56-816b-41ab-ad1c-8dcc660a4937",
@@ -3409,6 +3442,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_005419_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-juan-bautista-atallu-arribe-atallu",
         "name": "Atallu",
         "sections": [
           {
@@ -3422,6 +3456,10 @@
             "title": "Atallu ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948 510 080",
+          "https://47herri.eus/es/atallu"
         ],
         "tags": [
           {
@@ -3448,6 +3486,7 @@
           "https://upload.wikimedia.org/wikipedia/commons/3/3f/Gaintza_mallopean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Artsuaga"
         ],
         "misasId": "17123",
+        "misasUri": "parroquia-de-san-esteban-azkarate",
         "name": "Azkarate",
         "sections": [
           {
@@ -3461,6 +3500,10 @@
             "title": "Azkarate ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/azkarate"
         ],
         "tags": [
           {
@@ -3485,6 +3528,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_010046_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-esteban-azpirotz",
         "name": "Azpirotz",
         "sections": [
           {
@@ -3498,6 +3542,10 @@
             "title": "Azpirotz ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/azpirotz"
         ],
         "tags": [
           {
@@ -3523,6 +3571,7 @@
           "https://data.parroquia.app/47herri/Baraibar.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-miguel-baraibar",
         "name": "Baraibar",
         "sections": [
           {
@@ -3536,6 +3585,10 @@
             "title": "Baraibar ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/baraibar"
         ],
         "tags": [
           {
@@ -3560,6 +3613,7 @@
           "https://data.parroquia.app/47herri/beramendi.webp"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Beramendi",
         "sections": [
           {
@@ -3574,6 +3628,7 @@
             "type": "video"
           }
         ],
+        "social": [],
         "tags": [
           {
             "id": "af393978-ecc7-4f31-a736-16cee6b8a355",
@@ -3600,6 +3655,7 @@
           "https://data.parroquia.app/47herri/Beruete10a.webp"
         ],
         "misasId": "8648",
+        "misasUri": "parroquia-de-san-juan-bautista-beruete",
         "name": "Beruete",
         "sections": [
           {
@@ -3613,6 +3669,10 @@
             "title": "Beruete ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/beruete"
         ],
         "tags": [
           {
@@ -3637,6 +3697,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250324_223949_YouTube-1.webp"
         ],
         "misasId": "8654",
+        "misasUri": "parroquia-de-san-pedro-betelu",
         "name": "Betelu",
         "sections": [
           {
@@ -3650,6 +3711,10 @@
             "title": "Betelu ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/betelu"
         ],
         "tags": [
           {
@@ -3674,6 +3739,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_010441_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-miguel-eraso",
         "name": "Eraso",
         "sections": [
           {
@@ -3687,6 +3753,10 @@
             "title": "Eraso ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/eraso"
         ],
         "tags": [
           {
@@ -3711,6 +3781,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_091555_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-la-natividad-de-nuestra-senora-erbiti",
         "name": "Erbiti",
         "sections": [
           {
@@ -3724,6 +3795,10 @@
             "title": "Erbiti ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/erbiti"
         ],
         "tags": [
           {
@@ -3749,6 +3824,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_091910_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-martin-errazkin",
         "name": "Errazkin",
         "sections": [
           {
@@ -3762,6 +3838,10 @@
             "title": "Errazkin ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/errazkin"
         ],
         "tags": [
           {
@@ -3786,6 +3866,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250323_235734_Gallery.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-esteban-etxaleku",
         "name": "Etxaleku",
         "sections": [
           {
@@ -3799,6 +3880,10 @@
             "title": "Etxaleku ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/etxaleku"
         ],
         "tags": [
           {
@@ -3816,7 +3901,7 @@
       {
         "address": "",
         "createPage": true,
-        "geo": "43.00218, -1.87298",
+        "geo": "43.011512645060094, -1.876527920426721",
         "id": "15e40ab3-5f80-4f9a-bda0-167ab8beb5e0",
         "image": [],
         "images": [
@@ -3827,6 +3912,7 @@
           "https://data.parroquia.app/47herri/Etxarri16a.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-miguel-etxarri",
         "name": "Etxarri",
         "sections": [
           {
@@ -3840,6 +3926,10 @@
             "title": "Etxarri ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/etxarri"
         ],
         "tags": [
           {
@@ -3864,6 +3954,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_185501_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-martin-gaintza",
         "name": "Gaintza",
         "sections": [
           {
@@ -3877,6 +3968,10 @@
             "title": "Gaintza ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/gaintza"
         ],
         "tags": [
           {
@@ -3901,6 +3996,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_185731_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-la-asuncion-de-nuestra-senora-gartzaron",
         "name": "Gartzaron",
         "sections": [
           {
@@ -3914,6 +4010,10 @@
             "title": "Gartzaron ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/gartzaron"
         ],
         "tags": [
           {
@@ -3939,6 +4039,7 @@
           "https://data.parroquia.app/47herri/Escudo de Goizueta.svg"
         ],
         "misasId": "8626",
+        "misasUri": "parroquia-de-la-asuncion-de-nuestra-senora-goizueta",
         "name": "Goizueta",
         "sections": [
           {
@@ -3952,6 +4053,10 @@
             "title": "Goizueta ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080 / 649548608",
+          "https://47herri.eus/es/goizueta"
         ],
         "tags": [
           {
@@ -3980,6 +4085,7 @@
           "https://data.parroquia.app/47herri/Goldaraz7.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-la-natividad-de-nuestra-senora-goldaratz",
         "name": "Goldaratz",
         "sections": [
           {
@@ -3993,6 +4099,10 @@
             "title": "Goldaratz ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/goldaratz"
         ],
         "tags": [
           {
@@ -4017,6 +4127,7 @@
           "https://data.parroquia.app/47herri/Iglesia de Gorriti copiar.webp"
         ],
         "misasId": "17144",
+        "misasUri": "parroquia-de-san-bartolome-gorriti",
         "name": "Gorriti",
         "sections": [
           {
@@ -4030,6 +4141,10 @@
             "title": "Gorriti ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/gorriti"
         ],
         "tags": [
           {
@@ -4056,6 +4171,7 @@
           "https://data.parroquia.app/47herri/Igoa05a.webp"
         ],
         "misasId": "19087",
+        "misasUri": "parroquia-de-la-asuncion-de-nuestra-senora-igoa-aizarotz",
         "name": "Igoa eta Aizarotz",
         "sections": [
           {
@@ -4069,6 +4185,10 @@
             "title": "Igoa eta Aizarotz ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/igoa-y-aizarotz"
         ],
         "tags": [
           {
@@ -4093,6 +4213,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_190821_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-la-natividad-de-la-virgen-ihaben",
         "name": "Ihaben",
         "sections": [
           {
@@ -4106,6 +4227,10 @@
             "title": "Ihaben ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/ihaben"
         ],
         "tags": [
           {
@@ -4130,6 +4255,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_190929_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-santiago-intza",
         "name": "Intza",
         "sections": [
           {
@@ -4143,6 +4269,10 @@
             "title": "Intza ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/intza"
         ],
         "tags": [
           {
@@ -4168,6 +4298,7 @@
           "https://data.parroquia.app/47herri/Iribas.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-juan-bautista-iribas",
         "name": "Iribas",
         "sections": [
           {
@@ -4181,6 +4312,10 @@
             "title": "Iribas ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/iribas"
         ],
         "tags": [
           {
@@ -4205,6 +4340,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_191241_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-pedro-itsaso",
         "name": "Itsaso",
         "sections": [
           {
@@ -4218,6 +4354,10 @@
             "title": "Itsaso ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/itsaso"
         ],
         "tags": [
           {
@@ -4245,6 +4385,7 @@
           "https://data.parroquia.app/47herri/Jaunsaras4.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-la-asuncion-de-nuestra-senora-jauntsarats",
         "name": "Jauntsarats",
         "sections": [
           {
@@ -4258,6 +4399,10 @@
             "title": "Jauntsarats ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/jauntsarats"
         ],
         "tags": [
           {
@@ -4282,6 +4427,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_193953_YouTube.webp"
         ],
         "misasId": "8650",
+        "misasUri": "parroquia-de-san-esteban-latasa",
         "name": "Latasa",
         "sections": [
           {
@@ -4295,6 +4441,10 @@
             "title": "Latasa ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/latasa"
         ],
         "tags": [
           {
@@ -4323,6 +4473,7 @@
           "https://upload.wikimedia.org/wikipedia/commons/9/9f/San_Migel_eliza_Leitza_3802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Luistxo"
         ],
         "misasId": "8653",
+        "misasUri": "parroquia-de-san-miguel-leitza",
         "name": "Leitza",
         "sections": [
           {
@@ -4336,6 +4487,10 @@
             "title": "Leitza ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/leitza"
         ],
         "tags": [
           {
@@ -4362,6 +4517,7 @@
           "https://upload.wikimedia.org/wikipedia/commons/1/1d/Lekunberriko_Udala_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Lector+d+Wiki"
         ],
         "misasId": "8651",
+        "misasUri": "parroquia-de-san-juan-bautista-lekunberri",
         "name": "Lekunberri",
         "sections": [
           {
@@ -4375,6 +4531,10 @@
             "title": "Lekunberri ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/lekunberri"
         ],
         "tags": [
           {
@@ -4392,13 +4552,14 @@
       {
         "address": "",
         "createPage": true,
-        "geo": "",
+        "geo": "43.02752161087974, -1.9556844668677964",
         "id": "d594b052-45f9-4f6a-8d97-4b4de346a62b",
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_194842_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Lezaeta",
         "sections": [
           {
@@ -4413,6 +4574,7 @@
             "type": "video"
           }
         ],
+        "social": [],
         "tags": [
           {
             "id": "5651ca60-550e-4bbc-8366-573a223e838b",
@@ -4442,6 +4604,7 @@
           "https://data.parroquia.app/47herri/Madoz3.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-antonio-abad-madotz",
         "name": "Madotz",
         "sections": [
           {
@@ -4456,6 +4619,7 @@
             "type": "video"
           }
         ],
+        "social": [],
         "tags": [
           {
             "id": "ff401a60-45f0-4a1a-a1ba-690833b263ac",
@@ -4479,6 +4643,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250405_182111_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-pedro-apostol-mugiro",
         "name": "Mugiro",
         "sections": [
           {
@@ -4492,6 +4657,10 @@
             "title": "Mugiro ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/mugiro"
         ],
         "tags": [
           {
@@ -4519,6 +4688,7 @@
           "https://data.parroquia.app/47herri/Muskiz7.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-martin-muskitz",
         "name": "Muskitz",
         "sections": [
           {
@@ -4532,6 +4702,10 @@
             "title": "Muskitz ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/muskitz"
         ],
         "tags": [
           {
@@ -4556,6 +4730,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_201915_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-lorenzo-oderitz",
         "name": "Oderitz",
         "sections": [
           {
@@ -4570,6 +4745,7 @@
             "type": "video"
           }
         ],
+        "social": [],
         "tags": [
           {
             "id": "8763e321-1ba4-4f05-b9cb-85ef1ab1e9d0",
@@ -4593,6 +4769,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_202037_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-tiburcio-orokieta",
         "name": "Orokieta",
         "sections": [
           {
@@ -4606,6 +4783,10 @@
             "title": "Orokieta ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/orokieta"
         ],
         "tags": [
           {
@@ -4635,6 +4816,7 @@
           "https://data.parroquia.app/47herri/Oskoz4.webp"
         ],
         "misasId": "17122",
+        "misasUri": "parroquia-de-san-cristobal-oskotz",
         "name": "Oskotz",
         "sections": [
           {
@@ -4648,6 +4830,9 @@
             "title": "Oskotz ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080"
         ],
         "tags": [
           {
@@ -4672,6 +4857,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_202150_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Udabe",
         "sections": [
           {
@@ -4686,6 +4872,7 @@
             "type": "video"
           }
         ],
+        "social": [],
         "tags": [
           {
             "id": "3e7c43b7-c605-48c8-acff-00159bad8e60",
@@ -4709,6 +4896,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_091051_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-santa-engracia-uitzi",
         "name": "Uitzi",
         "sections": [
           {
@@ -4722,6 +4910,10 @@
             "title": "Uitzi ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/uitzi"
         ],
         "tags": [
           {
@@ -4739,13 +4931,14 @@
       {
         "address": "",
         "createPage": true,
-        "geo": "",
+        "geo": "42.96591656499939, -1.8343340396631085",
         "id": "8777add9-a846-4f82-a822-6461648d9ad9",
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_205912_YouTube-1.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-juan-bautista-urritza",
         "name": "Urritza",
         "sections": [
           {
@@ -4759,6 +4952,10 @@
             "title": "Urritza ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/urritza"
         ],
         "tags": [
           {
@@ -4776,13 +4973,14 @@
       {
         "address": "",
         "createPage": true,
-        "geo": "",
+        "geo": "43.025161072448476, -2.006752711945551",
         "id": "7fb677b5-da32-4d1f-8784-99de26a01ff7",
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_202431_YouTube.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-la-asuncion-de-nuestra-senora-uztegi",
         "name": "Uztegi",
         "sections": [
           {
@@ -4796,6 +4994,10 @@
             "title": "Uztegi ezagutu",
             "type": "video"
           }
+        ],
+        "social": [
+          "948510080",
+          "https://47herri.eus/es/uztegi"
         ],
         "tags": [
           {
@@ -4813,7 +5015,7 @@
       {
         "address": "",
         "createPage": true,
-        "geo": "",
+        "geo": "42.945095304263454, -1.7836637892572154",
         "id": "47c51b04-9222-4e10-9434-c230a3f66146",
         "image": [],
         "images": [
@@ -4822,6 +5024,7 @@
           "https://data.parroquia.app/47herri/Zarrantz5.webp"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Zarrantz",
         "sections": [
           {
@@ -4836,6 +5039,7 @@
             "type": "video"
           }
         ],
+        "social": [],
         "tags": [
           {
             "id": "4b177f58-a19b-4b05-879f-dd297f11ee9b",

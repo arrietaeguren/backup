@@ -696,8 +696,15 @@
           "https://data.parroquia.app/corazondejesusysantavicenta/media-image--8--c3c5ffbe.webp"
         ],
         "misasId": "8451",
+        "misasUri": "parroquia-del-corazon-de-jesus-pamplona",
         "name": "Corazón de Jesús",
         "sections": [],
+        "social": [
+          "948266608",
+          "upcorazonvicenta@gmail.com",
+          "https://www.facebook.com/parroquiacorazondejesus",
+          "https://www.youtube.com/channel/UCnpnbKFvW3tqO9urE7MX72Q"
+        ],
         "tags": []
       },
       {
@@ -709,8 +716,14 @@
           "https://data.parroquia.app/corazondejesusysantavicenta/media-WhatsApp-Image-2026-10-10-at-13-01-26-40e03f52.webp"
         ],
         "misasId": "8453",
+        "misasUri": "parroquia-de-santa-vicenta-maria-pamplona",
         "name": " Santa Vicenta María",
         "sections": [],
+        "social": [
+          "948254997",
+          "upcorazonvicenta@gmail.com",
+          "https://www.youtube.com/channel/UCnpnbKFvW3tqO9urE7MX72Q"
+        ],
         "tags": []
       }
     ],

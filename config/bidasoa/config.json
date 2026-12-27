@@ -1869,6 +1869,7 @@
           "https://data.parroquia.app/bidasoa/media-1000021947-f4e1fc26.webp"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-nuestra-senora-de-la-asuncion-etxalar",
         "name": "Etxalar",
         "sections": [
           {
@@ -1887,6 +1888,9 @@
             "type": "fundraising"
           }
         ],
+        "social": [
+          "948635074"
+        ],
         "tags": []
       },
       {
@@ -1902,8 +1906,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Ezcurra_bus.JPG/250px-Ezcurra_bus.JPG"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Ezkurra",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
@@ -1927,8 +1933,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Ttuntturroa_Zubietako_Kokotxean.jpg/250px-Ttuntturroa_Zubietako_Kokotxean.jpg?photographer=Birasuegi"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Zubieta",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
@@ -1945,8 +1953,12 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ituren_-_Ituren_-_Tagzania_-_1781524898948.jpg/250px-Ituren_-_Ituren_-_Tagzania_-_1781524898948.jpg"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-martin-ituren",
         "name": "Ituren",
         "sections": [],
+        "social": [
+          "948451708"
+        ],
         "tags": []
       },
       {
@@ -1960,8 +1972,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Eratsungo_Udala_4.jpg/250px-Eratsungo_Udala_4.jpg?photographer=Lector_d_Wiki"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Eratsun",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
@@ -1974,8 +1988,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/d/d5/Donamaria%2C_Malerreka_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Theklan"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Carmelitas Donamaria",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
@@ -1992,8 +2008,12 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Elgorriko_Udala_5.jpg/250px-Elgorriko_Udala_5.jpg?photographer=Lector_d_Wiki"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-pedro-elgorriaga",
         "name": "Elgorri",
         "sections": [],
+        "social": [
+          "948450255"
+        ],
         "tags": []
       },
       {
@@ -2008,8 +2028,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/d/d3/Narbarte_%28Bertizarana%29_-_Narbarte_-_Tagzania_-_1785167483698.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Xabier+%28Tagzania+user+ID%3A+5319%29"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Narbarte",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
@@ -2032,8 +2054,12 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Sunbilla_-_Sunbilla_-_Tagzania_-_1785663939773.jpg/250px-Sunbilla_-_Sunbilla_-_Tagzania_-_1785663939773.jpg"
         ],
         "misasId": "",
+        "misasUri": "parroquia-de-san-juan-bautista-sunbilla",
         "name": "Sunbilla",
         "sections": [],
+        "social": [
+          "948450830"
+        ],
         "tags": []
       },
       {
@@ -2060,8 +2086,12 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Doneztebe_%28Nafarroa_Garaia%29_-_Doneztebe-Santesteban_-_Tagzania_-_1786551494234.jpg/250px-Doneztebe_%28Nafarroa_Garaia%29_-_Doneztebe-Santesteban_-_Tagzania_-_1786551494234.jpg"
         ],
         "misasId": "8622",
+        "misasUri": "parroquia-de-san-pedro-santesteban",
         "name": "Doneztebe",
         "sections": [],
+        "social": [
+          "948450228"
+        ],
         "tags": []
       },
       {
@@ -2076,8 +2106,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Saldiasko_Udala_3.jpg/250px-Saldiasko_Udala_3.jpg?photographer=Lector_d_Wiki"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Saldias",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
@@ -2089,8 +2121,10 @@
           "https://data.parroquia.app/bidasoa/media-1000022483-70f42228.webp"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Labaien",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
@@ -2114,8 +2148,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Echecarte_en_Oitz.jpg/250px-Echecarte_en_Oitz.jpg?photographer=JLVwiki"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Oiz",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
@@ -2137,8 +2173,12 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Donamaria_-_Donamaria_-_Tagzania_-_1780227971421.jpg/250px-Donamaria_-_Donamaria_-_Tagzania_-_1780227971421.jpg"
         ],
         "misasId": "",
+        "misasUri": "parroquia-santa-maria-del-juncal-donamaria",
         "name": "Donamaria",
         "sections": [],
+        "social": [
+          "948451736"
+        ],
         "tags": []
       },
       {
@@ -2154,8 +2194,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Urrotz_azulejo.jpg/250px-Urrotz_azulejo.jpg?photographer=Xabier_Ca%25C3%25B1as"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Urroz",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
@@ -2168,8 +2210,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Donamaria%2C_Malerreka_02.jpg/250px-Donamaria%2C_Malerreka_02.jpg"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Gaztelu",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
@@ -2179,8 +2223,13 @@
         "id": "72483e11-7864-4584-ad36-f7f9e337f3d3",
         "images": [],
         "misasId": "16617",
+        "misasUri": "residencia-de-ancianos-andra-mari-lesaka",
         "name": "Residencia Andra Mari (Lesaka)",
-        "sections": []
+        "sections": [],
+        "social": [
+          "948637154",
+          "andramari@lesaka.eus"
+        ]
       },
       {
         "address": "Zarandia Kalea, 22, 31770 Lesaka, Navarra",
@@ -2207,8 +2256,12 @@
           "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Antoiu_22.png/250px-Antoiu_22.png?photographer=Josi"
         ],
         "misasId": "8628",
+        "misasUri": "parroquia-de-san-martin-de-tours-lesaka",
         "name": "Lesaka",
-        "sections": []
+        "sections": [],
+        "social": [
+          "948637007"
+        ]
       },
       {
         "address": "Diseminado Bera, s/n, 31780 Bera, Navarra",
@@ -2217,8 +2270,10 @@
         "id": "30445ab2-db18-42c6-8dcd-6ab6a6ed0d95",
         "images": [],
         "misasId": "",
+        "misasUri": "capilla-de-nuestra-senora-de-los-dolores-dornaku-bera",
         "name": "Nuestra Señora los Dolores (Bera)",
-        "sections": []
+        "sections": [],
+        "social": []
       },
       {
         "address": "Calle Kanttonberri, 14, 31780, Bera, Navarra",
@@ -2227,8 +2282,13 @@
         "id": "17dc28af-49b0-45a1-8927-b28156aed907",
         "images": [],
         "misasId": "8731",
+        "misasUri": "residencia-de-ancianos-san-jose-bera",
         "name": "Residencia San José (Bera)",
-        "sections": []
+        "sections": [],
+        "social": [
+          "948630104",
+          "resibera@laresnavarra.org"
+        ]
       },
       {
         "address": "Calle Legia, 20, 31780, Bera, Navarra",
@@ -2239,6 +2299,7 @@
           "https://data.parroquia.app/bidasoa/media-media-1000025022-c3ba3fa6-ba59b5cd.webp"
         ],
         "misasId": "8730",
+        "misasUri": "capilla-del-colegio-sagrado-corazon-bera",
         "name": "Jesusen Bihotza (Bera)",
         "sections": [
           {
@@ -2256,6 +2317,11 @@
             "title": "Juntos llegamos a más",
             "type": "fundraising"
           }
+        ],
+        "social": [
+          "948630009",
+          "scorazonbera@planalfa.es",
+          "http://www.jesusenbihotza.com/es"
         ]
       },
       {
@@ -2273,8 +2339,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/f/fd/Vera_de_Bidasoa_-_Chapelle_Saint-Martin_de_Zalain_Auzoa_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=This+illustration+was+made+by+Peter+Potrowl.+Please+credit+this+with+%3A+%C2%A9+Peter+P"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Bera",
-        "sections": []
+        "sections": [],
+        "social": []
       },
       {
         "address": "Diseminado Ermita San Anton, 2077, 31770 Lesaka, Navarra",
@@ -2283,8 +2351,12 @@
         "id": "2b45c1e1-e5e2-447f-bf1c-00ddd3120463",
         "images": [],
         "misasId": "16616",
+        "misasUri": "ermita-de-san-anton-lesaka",
         "name": "San Antón Baseliza (Lesaka)",
-        "sections": []
+        "sections": [],
+        "social": [
+          "948637007"
+        ]
       },
       {
         "address": "Karrika Nagusia, 9, 31790 Arantza, Navarra",
@@ -2303,8 +2375,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/a/a2/Arantza_Nafarroa_detailetxoak_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Ksarasola"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Arantza",
-        "sections": []
+        "sections": [],
+        "social": []
       },
       {
         "address": "Karrika Nagusia, 8, 31790 Igantzi, Navarra",
@@ -2328,8 +2402,12 @@
           "https://upload.wikimedia.org/wikipedia/commons/e/ed/Putzubeltz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Mazkue004"
         ],
         "misasId": "",
+        "misasUri": "parroquia-santa-maria-del-cielo-arantza",
         "name": "Igantzi",
-        "sections": []
+        "sections": [],
+        "social": [
+          "948634030"
+        ]
       },
       {
         "address": "Plaza, C. Sta. Catalina, 24, 31792 Legasa, Navarra",
@@ -2343,8 +2421,10 @@
           "https://upload.wikimedia.org/wikipedia/commons/6/63/Lakoizketa_etxea_%28urrunetik%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Ekaitz+Santazilia"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Legasa",
-        "sections": []
+        "sections": [],
+        "social": []
       }
     ],
     "social": [
