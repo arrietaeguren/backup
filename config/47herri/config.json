@@ -761,6 +761,7 @@
           "duration": null,
           "id": "37a489e3-dc2f-4d2f-bfa7-b6180ffdbbfd",
           "image": "",
+          "images": [],
           "location": [
             "Lekunberri"
           ],
@@ -771,7 +772,7 @@
             "18:30"
           ],
           "title": "",
-          "type": "59bd1c60-8644-45b0-9f36-93ae90d4bd6d"
+          "type": "adoration"
         },
         {
           "celebrants": [],
@@ -780,6 +781,7 @@
           "duration": null,
           "id": "46920729-aefa-4b46-8584-64fab9543e40",
           "image": "",
+          "images": [],
           "location": "6914c0d4-1751-4afc-beb1-530b85b4d03b",
           "rrule": [
             "sa",
@@ -789,7 +791,7 @@
             "20:00"
           ],
           "title": "",
-          "type": "59bd1c60-8644-45b0-9f36-93ae90d4bd6d"
+          "type": "adoration"
         },
         {
           "celebrants": [],
@@ -799,6 +801,7 @@
           "except": [],
           "id": "evt-25790aa7-a7a4-45ba-89ea-280ab98e66ce",
           "image": "",
+          "images": [],
           "location": "9f66716d-9c97-4ae7-be2b-0b10a924772a",
           "rrule": [
             "sa",
@@ -808,7 +811,7 @@
             "20:00"
           ],
           "title": "",
-          "type": "59bd1c60-8644-45b0-9f36-93ae90d4bd6d"
+          "type": "adoration"
         },
         {
           "date": "2026-08-31",

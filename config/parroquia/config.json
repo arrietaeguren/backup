@@ -62,6 +62,8 @@
           "images": [],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [
             "never"
           ],
@@ -92,6 +94,8 @@
           "images": [],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -120,6 +124,8 @@
           "images": [],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -148,6 +154,8 @@
           "images": [],
           "location": "",
           "registration": false,
+          "registrationEnd": "",
+          "registrationMax": null,
           "rrule": [],
           "sections": [],
           "times": "",
@@ -229,8 +237,11 @@
         "protected": "Plantilla pueblos",
         "sections": [
           {
+            "eventsToShow": [],
+            "excludeSelected": false,
             "filter": "{{name}}",
             "id": "bf9949c0-4bac-4c24-a84e-c11d780c0bbb",
+            "nextMonth": false,
             "order": [],
             "orderColumna": "",
             "orderFila": "",
@@ -240,7 +251,8 @@
             "ordering": "",
             "tags": [],
             "title": "Nuestras celebraciones",
-            "type": "calendar"
+            "type": "calendar",
+            "when": "all"
           },
           {
             "filter": "",
@@ -254,6 +266,7 @@
             "id": "3470708e-5125-4584-afe5-162c0620a885",
             "image": "",
             "name": "{{name}}",
+            "places": [],
             "tags": [],
             "title": "Descubre {{name}}",
             "type": "map"
