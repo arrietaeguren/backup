@@ -3062,9 +3062,10 @@
     "description": "Nafarroako ipar-mendebaldeko hamar udalerrietako 47 parrokiek osatzen duten pastoral barruti katolikoa gara gu iruñako elizbarrutian.",
     "places": [
       {
-        "address": "",
+        "address": "Calle San Gregorio, 8, 31877 Albiasu, Navarra, España",
         "createPage": true,
         "geo": "43.00878, -1.93683",
+        "googlePlaceId": "ChIJaxM3dptQUA0RuyEKl50TuZg",
         "id": "63c0debb-3047-47bd-a2dc-bf3a5efc2207",
         "image": [],
         "images": [
@@ -3088,10 +3089,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/albiasu"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "afc78530-c952-4994-9f3d-24c986efb419",
@@ -3106,9 +3104,10 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Martín, 57, 31878 Aldatz, Navarra, España",
         "createPage": true,
         "geo": "43.00957, -1.85974",
+        "googlePlaceId": "ChIJ_3zRNY9XUA0RFwBVxZ3a0qM",
         "id": "60d2f1c5-556f-471c-85b3-0a6105b85c4a",
         "image": [],
         "images": [
@@ -3130,10 +3129,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/aldatz"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "f5767033-90fe-4c36-b08d-88440884d22a",
@@ -3151,6 +3147,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.99151, -1.89673",
+        "googlePlaceId": "ChIJz4KC4e5ZUA0RAqLS7JJuwpg",
         "id": "c26b69f9-8ce8-48aa-bf44-2562d5144d8f",
         "image": [],
         "images": [
@@ -3187,9 +3184,10 @@
         ]
       },
       {
-        "address": "",
+        "address": "Goiko Herria, 25, 31754 Arano, Navarra, España",
         "createPage": true,
         "geo": "43.19951, -1.89462",
+        "googlePlaceId": "ChIJ0fgicJ6rUQ0RzXQc-46LxLA",
         "id": "7ca74641-5e6d-4248-a80d-3d318905c0e2",
         "image": [],
         "images": [
@@ -3213,10 +3211,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/arano"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "da509f7d-59f4-4f29-9b91-b12e27741b37",
@@ -3234,6 +3229,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.08272, -1.95200",
+        "googlePlaceId": "ChIJma9wkk1TUA0Rmj7u8K5P_mk",
         "id": "6c3c53ba-58fe-4bec-9d10-bbf59db20fc5",
         "image": [],
         "images": [
@@ -3258,10 +3254,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/areso"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "916d70fa-b8f7-4553-8a8c-fbe64350664e",
@@ -3279,6 +3272,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.0374485, -1.8039478",
+        "googlePlaceId": "",
         "id": "7348f5db-9c98-4540-a10c-b436ba8d44ab",
         "image": [],
         "images": [
@@ -3301,10 +3295,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/arrarats"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "aefa9001-41dc-4d29-8475-2e67d17b7960",
@@ -3322,13 +3313,14 @@
         "address": "",
         "createPage": true,
         "geo": "43.03161, -1.98289",
+        "googlePlaceId": "",
         "id": "b434ccdb-f240-4990-a42a-2dc51e11c788",
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_004022_YouTube.webp"
         ],
         "misasId": "",
-        "misasUri": "",
+        "misasUri": "parroquia-de-san-miguel-arribe-arribe-atallu",
         "name": "Arribe",
         "sections": [
           {
@@ -3361,6 +3353,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.98189, -1.85630",
+        "googlePlaceId": "",
         "id": "7608abf6-9ccb-41b8-a1b9-1dc0eb78bf16",
         "image": [],
         "images": [
@@ -3400,6 +3393,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.97074, -1.87838",
+        "googlePlaceId": "ChIJQXQcJq9ZUA0RVks0TlASLGY",
         "id": "4b51ae63-b7ac-4ea3-a673-67e24efdc9d1",
         "image": [],
         "images": [
@@ -3439,6 +3433,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.04072, -1.98852",
+        "googlePlaceId": "ChIJZa6tCABPUA0RQCcelS6-q5E",
         "id": "0fac0dae-a727-4d8b-8620-e35770ff0193",
         "image": [],
         "images": [
@@ -3460,10 +3455,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948 510 080",
-          "https://47herri.eus/es/atallu"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "803b5a45-d922-43be-b260-6ace52a3fd95",
@@ -3481,6 +3473,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.03463, -2.01012",
+        "googlePlaceId": "ChIJQRxZ9bZPUA0RQnNjGs1nPwI",
         "id": "eb7f6e13-ccca-4ad1-9ee1-fcf1d05e6dca",
         "image": [],
         "images": [
@@ -3504,10 +3497,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/azkarate"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "2acdba37-a5ee-4a14-94b1-efe9749f1777",
@@ -3524,7 +3514,8 @@
       {
         "address": "",
         "createPage": true,
-        "geo": "43.02836, -1.93402",
+        "geo": "43.0286224900952, -1.9317844123115726",
+        "googlePlaceId": "ChIJEwQPn-lQUA0RjbGqm8Hok3s",
         "id": "46a0e5c6-5cf0-4e88-8d13-3e153bbfac4e",
         "image": [],
         "images": [
@@ -3546,10 +3537,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/azpirotz"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "b125c684-67bd-45bf-aef3-2fd560180e2e",
@@ -3567,6 +3555,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.98953, -1.92347",
+        "googlePlaceId": "ChIJOWscbRFaUA0RPr7Xf84OFvo",
         "id": "f802c58f-08f4-4bcf-b148-12e4a27bc0b4",
         "image": [],
         "images": [
@@ -3589,10 +3578,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/baraibar"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "e9c55be1-ed4f-445b-b787-0ab2ba851aec",
@@ -3610,6 +3596,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.980389, -1.822057",
+        "googlePlaceId": "ChIJ-1asrMT3UA0RG_TdTZZPsbw",
         "id": "c1d31cd5-4afd-4e7c-a6d1-be97a6ddaebc",
         "image": [],
         "images": [
@@ -3649,6 +3636,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.02656, -1.82590",
+        "googlePlaceId": "ChIJwx1GdHP4UA0RhqS3ay4763c",
         "id": "b145f105-4110-4e1f-b389-2788265a0101",
         "image": [],
         "images": [
@@ -3673,10 +3661,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/beruete"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "14748c38-cabe-4c1b-98a2-9df28b1b1d08",
@@ -3693,7 +3678,8 @@
       {
         "address": "",
         "createPage": true,
-        "geo": "43.02259, -1.97616",
+        "geo": "43.02603210250488, -1.980098587654859",
+        "googlePlaceId": "ChIJh3OQbyNQUA0RQNbtpgjA7xE",
         "id": "9f66716d-9c97-4ae7-be2b-0b10a924772a",
         "image": [],
         "images": [
@@ -3715,10 +3701,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/betelu"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "37190e7d-26a9-4ad3-980f-a7c2458c9543",
@@ -3736,6 +3719,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.9508406, -1.8054720",
+        "googlePlaceId": "ChIJKXzAmUP2UA0R9OK8oiBd9JI",
         "id": "830ded67-d26c-40a2-8ab6-72509c1f8f5a",
         "image": [],
         "images": [
@@ -3757,10 +3741,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/eraso"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "d69ccfac-1c67-425f-8b90-cbf5b503e318",
@@ -3778,6 +3759,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.9989472, -1.7669464",
+        "googlePlaceId": "ChIJ-akLpFv3UA0RLchkodoSioo",
         "id": "70aec0be-ce67-43dc-8329-117e47fe5188",
         "image": [],
         "images": [
@@ -3799,10 +3781,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/erbiti"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "d439a5c9-e877-41b7-9f61-ebf3a58547c9",
@@ -3820,6 +3799,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.00658, -1.96063",
+        "googlePlaceId": "ChIJV-I7I3dQUA0Re_YtfVjOYXw",
         "id": "d39774df-8359-4289-8525-002b1f40d58c",
         "image": [],
         "images": [
@@ -3842,10 +3822,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/errazkin"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "33b13658-c360-4648-93df-72de737a4277",
@@ -3863,6 +3840,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.96943, -1.79024",
+        "googlePlaceId": "",
         "id": "9023a5b9-ba11-410d-abac-df5b5838d06f",
         "image": [],
         "images": [
@@ -3884,10 +3862,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/etxaleku"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "10317050-ee04-442b-b8f0-5b518966f18a",
@@ -3905,6 +3880,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.011512645060094, -1.876527920426721",
+        "googlePlaceId": "ChIJFTQLOABXUA0RBUN5Fi-Ta9Y",
         "id": "15e40ab3-5f80-4f9a-bda0-167ab8beb5e0",
         "image": [],
         "images": [
@@ -3930,10 +3906,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/etxarri"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "fb999bed-887f-4fe8-a603-b74d071962fe",
@@ -3951,6 +3924,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.0208511, -2.0096471",
+        "googlePlaceId": "ChIJwXSu3TRPUA0R0PCNlrIlABE",
         "id": "7c638320-2ca3-4ae7-b9a4-faf0ceda4bb1",
         "image": [],
         "images": [
@@ -3972,10 +3946,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/gaintza"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "b77ad224-7658-4810-801b-25784c9f0a3c",
@@ -3993,6 +3964,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.99744, -1.77401",
+        "googlePlaceId": "ChIJic950833UA0RVantyKMJTBc",
         "id": "56f5a953-19ad-4f4b-8274-7e8ef7f48420",
         "image": [],
         "images": [
@@ -4014,10 +3986,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/gartzaron"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "1a427575-a515-4088-ab2e-7c493a4e3297",
@@ -4035,6 +4004,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.171157,-1.864682",
+        "googlePlaceId": "ChIJBRl6tNuqUQ0Rx4yIJwRRcXc",
         "id": "c7767cb6-8dc4-487c-b0df-781653b1b165",
         "image": [],
         "images": [
@@ -4057,10 +4027,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080 / 649548608",
-          "https://47herri.eus/es/goizueta"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "af2595bf-643c-418f-91fa-220211fcd7d2",
@@ -4078,6 +4045,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.9496774, -1.8359050",
+        "googlePlaceId": "ChIJBVVvgqxZUA0RJQp2SNUHN-k",
         "id": "c0916a5d-c8af-425d-8400-6a81dcc88cbb",
         "image": [],
         "images": [
@@ -4103,10 +4071,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/goldaratz"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "6fcfa0b8-e319-462d-a7c1-da9923740734",
@@ -4124,6 +4089,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.05145, -1.95463",
+        "googlePlaceId": "ChIJU_5RvHhRUA0RLfthC2L4CAg",
         "id": "66cba085-9a6a-4cd9-af42-deaa75045f63",
         "image": [],
         "images": [
@@ -4145,10 +4111,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/gorriti"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "90a97adb-aa9e-435e-a672-6147876639c9",
@@ -4166,6 +4129,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.0312209, -1.7858537",
+        "googlePlaceId": "ChIJQxgqGbH5UA0RwgY133s2ODI",
         "id": "098527eb-e9c8-468e-8719-6a65fabd831c",
         "image": [],
         "images": [
@@ -4189,10 +4153,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/igoa-y-aizarotz"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "afd22373-9b5c-40d3-a475-e1a7eca1b242",
@@ -4210,6 +4171,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.9871091, -1.8071447",
+        "googlePlaceId": "ChIJtUSWGUP3UA0RZ-go5OhYmiY",
         "id": "a36b2c1d-2ac6-4da2-ae8d-e946f9582dfa",
         "image": [],
         "images": [
@@ -4231,10 +4193,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/ihaben"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "e166be69-6667-4cac-9e57-5f6f5177032d",
@@ -4252,6 +4211,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.01714, -1.99244",
+        "googlePlaceId": "",
         "id": "e4b7d839-e15d-486d-b1c0-c6ddeb8f2925",
         "image": [],
         "images": [
@@ -4273,10 +4233,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/intza"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "c826f95c-d28a-4f3e-addb-6f15b3624969",
@@ -4291,9 +4248,10 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Fermin, 1, 31879 Iribas, Navarra, España",
         "createPage": true,
         "geo": "42.98863, -1.90418",
+        "googlePlaceId": "ChIJPQm65fNZUA0RhhDNK0M3H7M",
         "id": "2a93939d-8435-42d5-bfc7-841ffed671a8",
         "image": [],
         "images": [
@@ -4316,10 +4274,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/iribas"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "b4a93cb3-8fd2-414e-b2b4-6780c66f3fc6",
@@ -4337,6 +4292,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.99201, -1.83304",
+        "googlePlaceId": "ChIJBxCvVVBZUA0Rvu9TeZgp-k0",
         "id": "7cf60c35-775a-423e-950d-41f2a9a40e8f",
         "image": [],
         "images": [
@@ -4358,10 +4314,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/itsaso"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "2f412291-1888-4eaf-963a-d2e51788b31c",
@@ -4379,6 +4332,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.00132, -1.80225",
+        "googlePlaceId": "ChIJx6llsMj3UA0R-sSH_SbOVF8",
         "id": "ed11e015-b7f8-4348-a650-9efda9f4afb9",
         "image": [],
         "images": [
@@ -4403,10 +4357,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/jauntsarats"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "474875ed-0b6c-4f28-a9f5-3f4c36a19376",
@@ -4424,6 +4375,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.9544555, -1.8221520",
+        "googlePlaceId": "ChIJE0eWLCX2UA0R1YjWavrOyA4",
         "id": "d76008a0-ea2b-4065-95d9-8bb7978414b3",
         "image": [],
         "images": [
@@ -4445,10 +4397,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/latasa"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "1fb3db06-f587-4efb-ba90-f3374823f583",
@@ -4463,9 +4412,10 @@
         ]
       },
       {
-        "address": "",
+        "address": "C. San Miguel, 11, 31880 Leitza, Navarra",
         "createPage": true,
         "geo": "43.07797, -1.91260",
+        "googlePlaceId": "ChIJi2HyT1RRUA0RRzPBEi_3JQw",
         "id": "6914c0d4-1751-4afc-beb1-530b85b4d03b",
         "image": [],
         "images": [
@@ -4491,10 +4441,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/leitza"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "7130e4bb-d34e-4c6a-a86b-4f93ea3f9a09",
@@ -4509,9 +4456,10 @@
         ]
       },
       {
-        "address": "",
+        "address": "Alde Zaharra, s/n, 31870 Lekunberri, Navarra, España",
         "createPage": true,
         "geo": "43.00596, -1.89541",
+        "googlePlaceId": "ChIJA38I01hXUA0R4TH3NDDtCnw",
         "id": "befe17d4-2024-4618-8ff6-180cb5bdfe6b",
         "image": [],
         "images": [
@@ -4535,10 +4483,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/lekunberri"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "9d55ec58-0445-4df9-a77b-14eef5bde730",
@@ -4556,6 +4501,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.02752161087974, -1.9556844668677964",
+        "googlePlaceId": "",
         "id": "d594b052-45f9-4f6a-8d97-4b4de346a62b",
         "image": [],
         "images": [
@@ -4595,6 +4541,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.9378197, -1.8761211",
+        "googlePlaceId": "",
         "id": "449aeac8-d9a9-429b-b24f-406739aecb0b",
         "image": [],
         "images": [
@@ -4640,6 +4587,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.99143, -1.88167",
+        "googlePlaceId": "",
         "id": "a523af19-3539-48b1-9d3b-663dc5a0e128",
         "image": [],
         "images": [
@@ -4661,10 +4609,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/mugiro"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "2ff4aa12-ac29-4335-8887-0260d5587388",
@@ -4682,6 +4627,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.9359167, -1.7493240",
+        "googlePlaceId": "",
         "id": "bd1a0f8a-56eb-46a8-a6b0-6d73a4277170",
         "image": [],
         "images": [
@@ -4706,10 +4652,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/muskitz"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "233409b6-86d2-4127-8dc1-7888265846a7",
@@ -4727,6 +4670,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.9513991, -1.8715113",
+        "googlePlaceId": "",
         "id": "5c63ce74-bc0b-4280-a58b-20dde3f51790",
         "image": [],
         "images": [
@@ -4766,6 +4710,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.01357, -1.75797",
+        "googlePlaceId": "ChIJkcjMBg35UA0RE8eU0HUqqnA",
         "id": "12eb0302-50fc-430a-b925-9be51cfde233",
         "image": [],
         "images": [
@@ -4787,10 +4732,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/orokieta"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "e4de93a8-7c98-4e7c-9eb2-7952b7798f8a",
@@ -4808,6 +4750,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.95939, -1.78165",
+        "googlePlaceId": "ChIJW10Izlv3UA0RGAtUcp9eO3A",
         "id": "8673e580-852a-432f-b55d-e5f71ba04b55",
         "image": [],
         "images": [
@@ -4834,9 +4777,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "63cef1e0-c290-40c7-b9cb-965b8b2fafa1",
@@ -4854,6 +4795,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.97462, -1.82702",
+        "googlePlaceId": "ChIJCa-0A7L3UA0RupJwIVg2Ip0",
         "id": "915b2757-fa0b-49b0-974f-4123ba38af0f",
         "image": [],
         "images": [
@@ -4890,9 +4832,10 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle Santa Engracia, s/n",
         "createPage": true,
         "geo": "43.04080, -1.92649",
+        "googlePlaceId": "",
         "id": "271975b9-f58b-4537-905b-881e736a643a",
         "image": [],
         "images": [
@@ -4914,10 +4857,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/uitzi"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "8cc94ba1-890c-4205-8652-6a1d77aa8d4d",
@@ -4935,6 +4875,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.96591656499939, -1.8343340396631085",
+        "googlePlaceId": "",
         "id": "8777add9-a846-4f82-a822-6461648d9ad9",
         "image": [],
         "images": [
@@ -4956,10 +4897,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/urritza"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "36933ce8-f222-4978-a2af-db45089ef4aa",
@@ -4977,6 +4915,7 @@
         "address": "",
         "createPage": true,
         "geo": "43.025161072448476, -2.006752711945551",
+        "googlePlaceId": "ChIJUw-Nw6hPUA0RI1e4Q5E7PYw",
         "id": "7fb677b5-da32-4d1f-8784-99de26a01ff7",
         "image": [],
         "images": [
@@ -4998,10 +4937,7 @@
             "type": "video"
           }
         ],
-        "social": [
-          "948510080",
-          "https://47herri.eus/es/uztegi"
-        ],
+        "social": [],
         "tags": [
           {
             "id": "3810d20a-7ebd-4d92-ba4a-29100af5e48e",
@@ -5019,6 +4955,7 @@
         "address": "",
         "createPage": true,
         "geo": "42.945095304263454, -1.7836637892572154",
+        "googlePlaceId": "",
         "id": "47c51b04-9222-4e10-9434-c230a3f66146",
         "image": [],
         "images": [

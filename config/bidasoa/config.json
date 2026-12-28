@@ -1857,6 +1857,7 @@
         "address": "C. Jauregieta, 2, 31760 Etxalar, Navarra",
         "createPage": true,
         "geo": "43.23381155615313, -1.6372695666153412",
+        "googlePlaceId": "ChIJ6Qf_gH0cUQ0Rrc5MqM8wbzM",
         "id": "6603f74e-d9a6-4a2e-8b39-54e4e61adb24",
         "images": [
           "https://data.parroquia.app/bidasoa/media-1000021947-f4e1fc26.webp",
@@ -1888,15 +1889,14 @@
             "type": "fundraising"
           }
         ],
-        "social": [
-          "948635074"
-        ],
+        "social": [],
         "tags": []
       },
       {
         "address": "C. Asunción, 8, 31749 Ezkurra, Navarra",
         "createPage": true,
         "geo": "43.08528212348558, -1.8253777633662895",
+        "googlePlaceId": "ChIJT9Hu2fb_UA0RfIJP9D9Qt_U",
         "id": "2499be73-1f3a-47df-ab8d-3278f5bf7a52",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ezkurrako_Udala_1.jpg/250px-Ezkurrako_Udala_1.jpg?photographer=Lector_d_Wiki",
@@ -1916,6 +1916,7 @@
         "address": "C. Mayor, s/n, 31746 Zubieta, Navarra",
         "createPage": true,
         "geo": "43.12401418207012, -1.7419980945942872",
+        "googlePlaceId": "ChIJd7qnFTP9UA0R4q8GdjAcRr4",
         "id": "0e9230e6-312e-4b73-b4e5-72a8b4678b75",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Zubietako_joaldunak_iturendarren_bila.jpg/250px-Zubietako_joaldunak_iturendarren_bila.jpg?photographer=Birasuegi",
@@ -1943,6 +1944,7 @@
         "address": "Elizako Bidea, 16, 31745 Ituren, Navarra",
         "createPage": true,
         "geo": "43.1288633, -1.7073185",
+        "googlePlaceId": "ChIJy_ceAn_9UA0RrILS9etvXUU",
         "id": "7dab3334-53c4-49c8-80cf-3f8eaa5c07d1",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Marizeneko_zubia.jpg/250px-Marizeneko_zubia.jpg?photographer=Txapisotegi%26amp%3Baction%3Dedit%26amp%3Bredlink%3D1",
@@ -1956,15 +1958,14 @@
         "misasUri": "parroquia-de-san-martin-ituren",
         "name": "Ituren",
         "sections": [],
-        "social": [
-          "948451708"
-        ],
+        "social": [],
         "tags": []
       },
       {
         "address": "C. Mayor, 17, 31748 Eratsun, Navarra",
         "createPage": true,
         "geo": "43.0832607, -1.796793",
+        "googlePlaceId": "ChIJMyo2q9T4UA0RSEP1EFLpAJw",
         "id": "006081ce-a00c-4554-98cb-7bd40d0c13d4",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Eratsungo_Udala_1.jpg/250px-Eratsungo_Udala_1.jpg?photographer=Lector_d_Wiki",
@@ -1982,6 +1983,7 @@
         "address": "Uxarrea Auzoa, 97, 31750 Donamaria, Navarra",
         "createPage": true,
         "geo": "43.1122222, -1.6727059",
+        "googlePlaceId": "ChIJadFGsDPjUA0Rrz6nDzBGIUE",
         "id": "b4308ff5-ef9b-48a5-a668-db4780edaa2c",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/7/75/Donamaria%2C_Malerreka_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Theklan",
@@ -1998,6 +2000,7 @@
         "address": "Calle San Pedro, 17, 31744 Elgorriaga, Navarra",
         "createPage": true,
         "geo": "43.1384243, -1.687207",
+        "googlePlaceId": "ChIJtYc0tdP9UA0RLEc19FyTkVU",
         "id": "07e3751c-2c15-45a8-8fb6-c7cd0f9fb3f5",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Elgorriko_Udala_1.jpg/250px-Elgorriko_Udala_1.jpg?photographer=Lector_d_Wiki",
@@ -2011,15 +2014,14 @@
         "misasUri": "parroquia-de-san-pedro-elgorriaga",
         "name": "Elgorri",
         "sections": [],
-        "social": [
-          "948450255"
-        ],
+        "social": [],
         "tags": []
       },
       {
         "address": "Plaza del Frontón, 16, 31793 Narbarte, Navarra",
         "createPage": true,
         "geo": "43.1333377, -1.6277938",
+        "googlePlaceId": "ChIJh3VJRzHjUA0R2iEUXkcQ6PY",
         "id": "026c5627-8a62-4c1e-8623-9f085750d007",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Narbarte_%28Bertizarana%29_-_Narbarte_-_Tagzania_-_1785167484227.jpg/250px-Narbarte_%28Bertizarana%29_-_Narbarte_-_Tagzania_-_1785167484227.jpg",
@@ -2038,6 +2040,7 @@
         "address": "Donibane Karrika, 5, 31791 Sunbilla, Navarra",
         "createPage": true,
         "geo": "43.1640996, -1.6710173",
+        "googlePlaceId": "ChIJN1jgda7iUA0R-4knDQ65Swc",
         "id": "3b2959a8-4e0e-476b-afb7-5ee040dc951f",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Sunbilla_udaletxeko_bertsoa_eta_zubia.jpg/250px-Sunbilla_udaletxeko_bertsoa_eta_zubia.jpg?photographer=Ksarasola",
@@ -2057,15 +2060,14 @@
         "misasUri": "parroquia-de-san-juan-bautista-sunbilla",
         "name": "Sunbilla",
         "sections": [],
-        "social": [
-          "948450830"
-        ],
+        "social": [],
         "tags": []
       },
       {
         "address": "Calle Parroquia, 2, 31740 Doneztebe, Navarra",
         "createPage": true,
         "geo": "43.1314091, -1.6690844",
+        "googlePlaceId": "ChIJOQqNpNHiUA0RlV8qrzykP8g",
         "id": "27cb795e-8b34-4559-9731-88ccd3e34104",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/EZKILA-DORREA_-_San_Pedro_eliza.jpg/250px-EZKILA-DORREA_-_San_Pedro_eliza.jpg?photographer=Makeip",
@@ -2089,15 +2091,14 @@
         "misasUri": "parroquia-de-san-pedro-santesteban",
         "name": "Doneztebe",
         "sections": [],
-        "social": [
-          "948450228"
-        ],
+        "social": [],
         "tags": []
       },
       {
         "address": "Pl. San Juan, 8, 31747 Saldías, Navarra",
         "createPage": true,
-        "geo": "43.0888659, -1.7792157",
+        "geo": "43.088529896964005, -1.7809062030187977",
+        "googlePlaceId": "ChIJQ2kowq7_UA0RAknPuSRxj6M",
         "id": "2b589836-9e4e-46de-a4a4-9191c3261426",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Sunprinu.jpg/250px-Sunprinu.jpg",
@@ -2116,6 +2117,7 @@
         "address": "Udaletxeko Karrika, s/n, 31753 Beintza-Labaien, Navarra",
         "createPage": true,
         "geo": "43.0858232, -1.7504043",
+        "googlePlaceId": "ChIJhVm5zHD9UA0REHRUzW0hmmA",
         "id": "556ab091-756f-40e4-9220-7596c876e2ad",
         "images": [
           "https://data.parroquia.app/bidasoa/media-1000022483-70f42228.webp"
@@ -2131,6 +2133,7 @@
         "address": "C. Única, 55, 31751 Oitz, Navarra",
         "createPage": true,
         "geo": "43.109458, -1.6870201",
+        "googlePlaceId": "ChIJG0ijG8L9UA0RmSqAo0KjT1s",
         "id": "300f03e5-090d-410b-80a4-a6575dcdc67a",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Oiz_02.jpg/250px-Oiz_02.jpg?photographer=Basotxerri",
@@ -2158,6 +2161,7 @@
         "address": "Uxarrea Auzoa, 6, 31750 Donamaria, Navarra",
         "createPage": true,
         "geo": "43.111250, -1.673650",
+        "googlePlaceId": "ChIJjcHb_jLjUA0R-L4DLV9SZlI",
         "id": "ea0a3610-a8de-47eb-b042-de12844e3777",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Donamaria%2C_Malerreka_05.jpg/250px-Donamaria%2C_Malerreka_05.jpg?photographer=Theklan",
@@ -2176,15 +2180,14 @@
         "misasUri": "parroquia-santa-maria-del-juncal-donamaria",
         "name": "Donamaria",
         "sections": [],
-        "social": [
-          "948451736"
-        ],
+        "social": [],
         "tags": []
       },
       {
         "address": "C. Mayor, s/n, 31752 Urroz, Navarra",
         "createPage": true,
         "geo": "43.1001519, -1.7073351",
+        "googlePlaceId": "ChIJb6g7JPb9UA0RH7f_X3WQr8k",
         "id": "02b5a468-e102-4f9e-bf67-171c01d78e88",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Urroz_de_Santesteban_01.jpg/250px-Urroz_de_Santesteban_01.jpg?photographer=Basotxerri",
@@ -2204,6 +2207,7 @@
         "address": "Gaztelu Kalea, 58, 31750 Gaztelu, Navarra",
         "createPage": true,
         "geo": "43.12187538538239, -1.657042683203816",
+        "googlePlaceId": "ChIJve5RQuvjUA0Rvgxz9n3C0Mw",
         "id": "c47e83d8-b018-416c-b031-222471115ee2",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Donamaria%2C_Malerreka_03.jpg/250px-Donamaria%2C_Malerreka_03.jpg",
@@ -2220,21 +2224,20 @@
         "address": "Koskontako Bidea, 8, 31770, Lesaka, Navarra",
         "createPage": false,
         "geo": "43.249776, -1.700694",
+        "googlePlaceId": "ChIJy6ArBJoEUQ0R0cG9PobHyLo",
         "id": "72483e11-7864-4584-ad36-f7f9e337f3d3",
         "images": [],
         "misasId": "16617",
         "misasUri": "residencia-de-ancianos-andra-mari-lesaka",
         "name": "Residencia Andra Mari (Lesaka)",
         "sections": [],
-        "social": [
-          "948637154",
-          "andramari@lesaka.eus"
-        ]
+        "social": []
       },
       {
         "address": "Zarandia Kalea, 22, 31770 Lesaka, Navarra",
         "createPage": true,
         "geo": "43.246460, -1.701820",
+        "googlePlaceId": "ChIJ5T_izJsEUQ0RTWzQpFkxiuo",
         "id": "e3fd5522-5935-4c84-a0af-2a7099735927",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Iglesia_de_Lesaca%2C_Navarra._-_panoramio.jpg/250px-Iglesia_de_Lesaca%2C_Navarra._-_panoramio.jpg",
@@ -2259,14 +2262,13 @@
         "misasUri": "parroquia-de-san-martin-de-tours-lesaka",
         "name": "Lesaka",
         "sections": [],
-        "social": [
-          "948637007"
-        ]
+        "social": []
       },
       {
         "address": "Diseminado Bera, s/n, 31780 Bera, Navarra",
         "createPage": false,
         "geo": "43.275674, -1.652702",
+        "googlePlaceId": "",
         "id": "30445ab2-db18-42c6-8dcd-6ab6a6ed0d95",
         "images": [],
         "misasId": "",
@@ -2276,24 +2278,23 @@
         "social": []
       },
       {
-        "address": "Calle Kanttonberri, 14, 31780, Bera, Navarra",
+        "address": "Kanttonberri Karrika, 14, 31780 Bera, Navarra",
         "createPage": false,
         "geo": "43.281129, -1.683095",
+        "googlePlaceId": "ChIJq4PQASkFUQ0RlnajJ6khC94",
         "id": "17dc28af-49b0-45a1-8927-b28156aed907",
         "images": [],
         "misasId": "8731",
         "misasUri": "residencia-de-ancianos-san-jose-bera",
         "name": "Residencia San José (Bera)",
         "sections": [],
-        "social": [
-          "948630104",
-          "resibera@laresnavarra.org"
-        ]
+        "social": []
       },
       {
         "address": "Calle Legia, 20, 31780, Bera, Navarra",
         "createPage": true,
         "geo": "43.281666, -1.684460",
+        "googlePlaceId": "",
         "id": "1e6eabb6-8f3e-401e-ac9a-5b229a01844f",
         "images": [
           "https://data.parroquia.app/bidasoa/media-media-1000025022-c3ba3fa6-ba59b5cd.webp"
@@ -2318,16 +2319,13 @@
             "type": "fundraising"
           }
         ],
-        "social": [
-          "948630009",
-          "scorazonbera@planalfa.es",
-          "http://www.jesusenbihotza.com/es"
-        ]
+        "social": []
       },
       {
         "address": "Herriko Etxea Plaza, 8, 31780 Bera, Navarra",
         "createPage": true,
         "geo": "43.282150, -1.677550",
+        "googlePlaceId": "",
         "id": "1cdf8cd1-2b17-4a93-a926-5614827034ae",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/0/0f/Vera_de_Bidasoa_-_%C3%89glise_Saint-%C3%89tienne_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=This+illustration+was+made+by+Peter+Potrowl.+Please+credit+this+with+%3A+%C2%A9+Peter+P",
@@ -2348,20 +2346,20 @@
         "address": "Diseminado Ermita San Anton, 2077, 31770 Lesaka, Navarra",
         "createPage": false,
         "geo": "43.274391, -1.769521",
+        "googlePlaceId": "ChIJb4xItosGUQ0RB0tPpCRrXLQ",
         "id": "2b45c1e1-e5e2-447f-bf1c-00ddd3120463",
         "images": [],
         "misasId": "16616",
         "misasUri": "ermita-de-san-anton-lesaka",
         "name": "San Antón Baseliza (Lesaka)",
         "sections": [],
-        "social": [
-          "948637007"
-        ]
+        "social": []
       },
       {
         "address": "Karrika Nagusia, 9, 31790 Arantza, Navarra",
         "createPage": true,
-        "geo": "43.195920, -1.725480",
+        "geo": "43.195270711505486, -1.7264566808417514",
+        "googlePlaceId": "ChIJ05gN7MYDUQ0RWPSrdRTpNe4",
         "id": "34bad933-24a3-4b88-8c37-33fc1e739a49",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/0/0f/Arantza_-_Arantza_-_Tagzania_-_1775470403008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Jon+%28Tagzania+user+ID%3A+4105%29",
@@ -2384,6 +2382,7 @@
         "address": "Karrika Nagusia, 8, 31790 Igantzi, Navarra",
         "createPage": true,
         "geo": "43.225460, -1.700390",
+        "googlePlaceId": "ChIJeeiGsm4DUQ0RDPFz_9fKRqU",
         "id": "4eabfd9f-c787-4270-aa2b-cce251913e86",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/7/7b/Igantzi_-_Buildings_in_Igantzi_-_Tagzania_-_1791804724681.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Bordatxo+%28Tagzania+user+ID%3A+3131%29",
@@ -2405,14 +2404,13 @@
         "misasUri": "parroquia-santa-maria-del-cielo-arantza",
         "name": "Igantzi",
         "sections": [],
-        "social": [
-          "948634030"
-        ]
+        "social": []
       },
       {
         "address": "Plaza, C. Sta. Catalina, 24, 31792 Legasa, Navarra",
         "createPage": true,
         "geo": "43.12979853292431, -1.6449454861827375",
+        "googlePlaceId": "ChIJyThVcPviUA0RmWvjmkK3oLM",
         "id": "e3b56fc9-9286-43c9-b9d9-cc717a46db8c",
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/2/27/Legasa_%28Bertizarana%29_-_Legasa_-_Tagzania_-_1785168752716.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Xabier+%28Tagzania+user+ID%3A+5319%29",
@@ -2429,7 +2427,8 @@
     ],
     "social": [
       "https://youtube.com/@BidasokoParrokiak",
-      "bidasoa.parrokia@gmail.com"
+      "bidasoa.parrokia@gmail.com",
+      "621208210"
     ],
     "title": "Bidasoko Parrokiak"
   },
