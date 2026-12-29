@@ -507,6 +507,7 @@
         {
           "date": "2027-01-30",
           "description": "Teresa Iribarnegaray",
+          "eventbrite": true,
           "except": [],
           "id": "evt-4dd95b26-292f-4b0c-b68b-13d3ba4ed02d",
           "images": [
@@ -1342,6 +1343,7 @@
           "date": "",
           "description": "Descanse en paz",
           "duration": 45,
+          "eventbrite": false,
           "image": "/media/undefined",
           "images": [
             "https://images.unsplash.com/photo-1519817650390-64a93db51149?w=1600&q=80&fit=crop"
@@ -1376,6 +1378,7 @@
           "date": "",
           "description": "",
           "duration": 45,
+          "eventbrite": false,
           "image": "",
           "images": [
             "https://images.unsplash.com/photo-1520629716099-d147346eb224?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MTF8fGNhdGhvbGljJTIwQnJlYWR8ZW58MHx8fHwxNzg4NDQ4NzU0fDA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Debby%20Hudson"
@@ -1408,6 +1411,7 @@
           "date": "",
           "description": "",
           "duration": 45,
+          "eventbrite": false,
           "image": "",
           "images": [
             "https://upload.wikimedia.org/wikipedia/commons/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Rembrandt"
@@ -1442,6 +1446,7 @@
           "date": "",
           "description": "",
           "duration": 45,
+          "eventbrite": false,
           "image": "",
           "images": [
             "https://images.pexels.com/photos/30010819/pexels-photo-30010819.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940&photographer=Nico+Rueda&url=https%3A%2F%2Fwww.pexels.com%2Fphoto%2Fyoung-girl-s-first-communion-ceremony-30010819%2F"
@@ -1472,6 +1477,7 @@
           "customFields": [],
           "date": "",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://data.parroquia.app/bidasoa/media-Angelsatmamre-trinity-rublev-1410-a4854ef4.webp"
           ],
@@ -1511,6 +1517,7 @@
           "customFields": [],
           "date": "",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8Nnx8VHJhdmVsfGVufDB8fHx8MTc5MjAxNDA5OXww&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Dino%20Reichmuth"
           ],
@@ -1561,6 +1568,7 @@
           "customFields": [],
           "date": "",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://data.parroquia.app/bidasoa/media-caritas-2d7510f6.webp"
           ],
@@ -1588,6 +1596,7 @@
           "customFields": [],
           "date": "",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1600&q=80&fit=crop"
           ],
@@ -1615,6 +1624,7 @@
           "customFields": [],
           "date": "",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://images.unsplash.com/photo-1776362714114-080ce9162138?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8M3x8YWRvcmF0aW9ufGVufDB8fHx8MTc5MjI1MzA3N3ww&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Fernanda%20Batzibal"
           ],
@@ -1640,6 +1650,7 @@
           "customFields": [],
           "date": [],
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://images.unsplash.com/photo-1621621667797-e06afc217fb0?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MjJ8fENvdXBsZXxlbnwwfHx8fDE3OTMzNzQ3MjB8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Jonathan%20Borba"
           ],
@@ -1665,6 +1676,7 @@
           "customFields": [],
           "date": [],
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://images.pexels.com/photos/36634161/pexels-photo-36634161.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940&photographer=atelierbyvineeth+.+.+.&url=https%3A%2F%2Fwww.pexels.com%2Fphoto%2Fopen-prayer-book-in-irish-church-interior-36634161%2F"
           ],
@@ -1690,6 +1702,7 @@
           "customFields": [],
           "date": [],
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://images.unsplash.com/photo-1570585703502-1375b93e7a97?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MzB8fFRlZW5hZ2VyfGVufDB8fHx8MTc5MzY1NjkyNHww&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Alex%20Guillaume"
           ],
@@ -1715,6 +1728,7 @@
           "customFields": [],
           "date": "",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://images.pexels.com/photos/14745924/pexels-photo-14745924.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940&photographer=Georg+Manfred+Heinlein&url=https%3A%2F%2Fwww.pexels.com%2Fphoto%2Fwax-candles-and-decorations-14745924%2F"
           ],
@@ -1750,6 +1764,7 @@
           "customFields": [],
           "date": [],
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://data.parroquia.app/bidasoa/media-Poster-A3-Plan-Diocesano-Pastoral_EUSKERA-724x1024-1-001eba13.webp"
           ],
@@ -1792,6 +1807,7 @@
           "customFields": [],
           "date": [],
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
