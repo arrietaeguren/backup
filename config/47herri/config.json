@@ -2501,6 +2501,7 @@
           "date": "",
           "description": "Beti-betiko zoriona gure hileri emon, Jauna; betiko argi zabalean zure argiak argi daizan.",
           "duration": 45,
+          "eventbrite": false,
           "image": "https://data.parroquia.app/47herri/3-estela-lekunberri.webp",
           "images": [
             "https://data.parroquia.app/47herri/3-estela-lekunberri.webp"
@@ -2534,6 +2535,7 @@
           "date": "",
           "description": "",
           "duration": 45,
+          "eventbrite": false,
           "image": "https://data.parroquia.app/47herri/mass.webp",
           "images": [
             "https://data.parroquia.app/47herri/mass.webp"
@@ -2565,6 +2567,7 @@
           "date": "",
           "description": "",
           "duration": 45,
+          "eventbrite": false,
           "image": "https://images.unsplash.com/photo-1569845177077-2a37322a60c7?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8N3x8Y2F0aG9saWMlMjBDYXRlY2lzbXxlbnwwfHx8fDE3ODgxNTU1MjF8MA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Anuja%20Tilj",
           "images": [],
           "location": "",
@@ -2594,6 +2597,7 @@
           "date": "",
           "description": "",
           "duration": 60,
+          "eventbrite": false,
           "image": "",
           "images": [
             "https://images.unsplash.com/photo-1574786790595-94c66b8740fd?ixid=M3wxMDIyOTU1fDB8MXxzZWFyY2h8MXx8Y2F0aG9saWMlMjBBZG9yYXRpb258ZW58MHx8fHwxNzg4MTgwMTg2fDA&ixlib=rb-4.1.0&w=1600&q=80&fit=crop&auto=format&photographer=Jacob%20Bentzinger"
@@ -2621,6 +2625,7 @@
           "customFields": [],
           "date": "",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://data.parroquia.app/47herri/Screenshot_20250530_094045_Gallery.webp"
           ],
@@ -2648,6 +2653,7 @@
           "customFields": [],
           "date": "2026-01-06",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://data.parroquia.app/47herri/EPIFANIA3.webp"
           ],
@@ -2675,6 +2681,7 @@
           "customFields": [],
           "date": "2026-02-18",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://data.parroquia.app/47herri/634dd4f236d5e.webp"
           ],
@@ -2702,6 +2709,7 @@
           "customFields": [],
           "date": "2026-04-02",
           "description": "Última Cena",
+          "eventbrite": false,
           "images": [
             "https://data.parroquia.app/47herri/IMG-20250410-WA0023.webp"
           ],
@@ -2729,6 +2737,7 @@
           "customFields": [],
           "date": "2026-04-03",
           "description": "Crucifixión y muerte del Señor",
+          "eventbrite": false,
           "images": [
             "https://data.parroquia.app/47herri/viernesanto.webp"
           ],
@@ -2756,6 +2765,7 @@
           "customFields": [],
           "date": "2026-04-04",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://data.parroquia.app/47herri/vigilia.jpeg"
           ],
@@ -2783,6 +2793,7 @@
           "customFields": [],
           "date": "",
           "description": "",
+          "eventbrite": false,
           "images": [
             "https://data.parroquia.app/47herri/semea.webp"
           ],
@@ -2810,6 +2821,7 @@
           "customFields": [],
           "date": "2026-08-15",
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
@@ -2835,6 +2847,7 @@
           "customFields": [],
           "date": "2026-01-01",
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
@@ -2860,6 +2873,7 @@
           "customFields": [],
           "date": "2026-03-14",
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
@@ -2885,6 +2899,7 @@
           "customFields": [],
           "date": "2026-03-28",
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
@@ -2910,6 +2925,7 @@
           "customFields": [],
           "date": "2026-03-29",
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
@@ -2935,6 +2951,7 @@
           "customFields": [],
           "date": "2026-04-24",
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
@@ -2960,6 +2977,7 @@
           "customFields": [],
           "date": "2026-09-06",
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
@@ -2985,6 +3003,7 @@
           "customFields": [],
           "date": "",
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
@@ -3010,6 +3029,7 @@
           "customFields": [],
           "date": [],
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
@@ -3083,6 +3103,7 @@
       {
         "address": "Calle San Gregorio, 8, 31877 Albiasu, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de San Lorenzo",
         "geo": "43.00878, -1.93683",
         "googlePlaceId": "ChIJaxM3dptQUA0RuyEKl50TuZg",
         "id": "63c0debb-3047-47bd-a2dc-bf3a5efc2207",
@@ -3125,6 +3146,7 @@
       {
         "address": "Calle San Martín, 57, 31878 Aldatz, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de San Martín",
         "geo": "43.00957, -1.85974",
         "googlePlaceId": "ChIJ_3zRNY9XUA0RFwBVxZ3a0qM",
         "id": "60d2f1c5-556f-471c-85b3-0a6105b85c4a",
@@ -3163,8 +3185,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle Santos Juan y Pablo, 4",
         "createPage": true,
+        "fullName": "Parroquia de San Juan y San Pablo",
         "geo": "42.99151, -1.89673",
         "googlePlaceId": "ChIJz4KC4e5ZUA0RAqLS7JJuwpg",
         "id": "c26b69f9-8ce8-48aa-bf44-2562d5144d8f",
@@ -3205,6 +3228,7 @@
       {
         "address": "Goiko Herria, 25, 31754 Arano, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Martín",
         "geo": "43.19951, -1.89462",
         "googlePlaceId": "ChIJ0fgicJ6rUQ0RzXQc-46LxLA",
         "id": "7ca74641-5e6d-4248-a80d-3d318905c0e2",
@@ -3245,8 +3269,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Bo. Elgoyen, 51, 31876 Areso, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de La Asunción",
         "geo": "43.08272, -1.95200",
         "googlePlaceId": "ChIJma9wkk1TUA0Rmj7u8K5P_mk",
         "id": "6c3c53ba-58fe-4bec-9d10-bbf59db20fc5",
@@ -3288,10 +3313,11 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Pedro, 26, 31866 Arrarats, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Pedro",
         "geo": "43.0374485, -1.8039478",
-        "googlePlaceId": "",
+        "googlePlaceId": "ChIJrV1jKQD5UA0RVF4PaMgq_6M",
         "id": "7348f5db-9c98-4540-a10c-b436ba8d44ab",
         "image": [],
         "images": [
@@ -3331,6 +3357,7 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de San Miguel",
         "geo": "43.03161, -1.98289",
         "googlePlaceId": "",
         "id": "b434ccdb-f240-4990-a42a-2dc51e11c788",
@@ -3371,6 +3398,7 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "",
         "geo": "42.98189, -1.85630",
         "googlePlaceId": "",
         "id": "7608abf6-9ccb-41b8-a1b9-1dc0eb78bf16",
@@ -3379,7 +3407,7 @@
           "https://data.parroquia.app/47herri/Screenshot_20250330_000339_YouTube.webp"
         ],
         "misasId": "",
-        "misasUri": "",
+        "misasUri": "parroquia-de-san-cristobal-arruitz",
         "name": "Arruitz",
         "sections": [
           {
@@ -3409,8 +3437,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Pedro, 7, 31879 Astiz, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia Parroquial de San Pedro",
         "geo": "42.97074, -1.87838",
         "googlePlaceId": "ChIJQXQcJq9ZUA0RVks0TlASLGY",
         "id": "4b51ae63-b7ac-4ea3-a673-67e24efdc9d1",
@@ -3451,8 +3480,9 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de San Juan Bautista",
         "geo": "43.04072, -1.98852",
-        "googlePlaceId": "ChIJZa6tCABPUA0RQCcelS6-q5E",
+        "googlePlaceId": "ChIJbdO5TtVRUA0RQOjhdvBVU00",
         "id": "0fac0dae-a727-4d8b-8620-e35770ff0193",
         "image": [],
         "images": [
@@ -3489,8 +3519,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Barrio San Esteban, 22, 31891 Azcárate, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Esteban",
         "geo": "43.03463, -2.01012",
         "googlePlaceId": "ChIJQRxZ9bZPUA0RQnNjGs1nPwI",
         "id": "eb7f6e13-ccca-4ad1-9ee1-fcf1d05e6dca",
@@ -3531,8 +3562,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Esteban, 46, 31891 Azpirotz, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de San Esteban",
         "geo": "43.0286224900952, -1.9317844123115726",
         "googlePlaceId": "ChIJEwQPn-lQUA0RjbGqm8Hok3s",
         "id": "46a0e5c6-5cf0-4e88-8d13-3e153bbfac4e",
@@ -3571,8 +3603,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Miguel, 0, 31879 Baráibar, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Miguel",
         "geo": "42.98953, -1.92347",
         "googlePlaceId": "ChIJOWscbRFaUA0RPr7Xf84OFvo",
         "id": "f802c58f-08f4-4bcf-b148-12e4a27bc0b4",
@@ -3612,8 +3645,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Miguel, s/n, 31869 Beramendi, Navarra, España",
         "createPage": true,
+        "fullName": "",
         "geo": "42.980389, -1.822057",
         "googlePlaceId": "ChIJ-1asrMT3UA0RG_TdTZZPsbw",
         "id": "c1d31cd5-4afd-4e7c-a6d1-be97a6ddaebc",
@@ -3652,8 +3686,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Juan, 54, 31866 Beruete, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Juan Bautista",
         "geo": "43.02656, -1.82590",
         "googlePlaceId": "ChIJwx1GdHP4UA0RhqS3ay4763c",
         "id": "b145f105-4110-4e1f-b389-2788265a0101",
@@ -3695,8 +3730,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "C. San Pedro, 31890 Betelu, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Pedro",
         "geo": "43.02603210250488, -1.980098587654859",
         "googlePlaceId": "ChIJh3OQbyNQUA0RQNbtpgjA7xE",
         "id": "9f66716d-9c97-4ae7-be2b-0b10a924772a",
@@ -3735,8 +3771,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Miguel, 8, 31869 Eraso, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de San Miguel",
         "geo": "42.9508406, -1.8054720",
         "googlePlaceId": "ChIJKXzAmUP2UA0R9OK8oiBd9JI",
         "id": "830ded67-d26c-40a2-8ab6-72509c1f8f5a",
@@ -3775,8 +3812,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle la Natividad, 19, 31866 Erbiti, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de la Natividad",
         "geo": "42.9989472, -1.7669464",
         "googlePlaceId": "ChIJ-akLpFv3UA0RLchkodoSioo",
         "id": "70aec0be-ce67-43dc-8329-117e47fe5188",
@@ -3815,8 +3853,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle Transfiguración, 20, 31891 Errazquin, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de San Martín",
         "geo": "43.00658, -1.96063",
         "googlePlaceId": "ChIJV-I7I3dQUA0Re_YtfVjOYXw",
         "id": "d39774df-8359-4289-8525-002b1f40d58c",
@@ -3856,10 +3895,11 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Esteban, 42, 31869 Echalecu, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Esteban",
         "geo": "42.96943, -1.79024",
-        "googlePlaceId": "",
+        "googlePlaceId": "ChIJnTggafr3UA0RJGy5AC84WnU",
         "id": "9023a5b9-ba11-410d-abac-df5b5838d06f",
         "image": [],
         "images": [
@@ -3896,8 +3936,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle Sta. Cruz, 22, 31878 Etxarri, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de San Miguel",
         "geo": "43.011512645060094, -1.876527920426721",
         "googlePlaceId": "ChIJFTQLOABXUA0RBUN5Fi-Ta9Y",
         "id": "15e40ab3-5f80-4f9a-bda0-167ab8beb5e0",
@@ -3942,6 +3983,7 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de San Martín",
         "geo": "43.0208511, -2.0096471",
         "googlePlaceId": "ChIJwXSu3TRPUA0R0PCNlrIlABE",
         "id": "7c638320-2ca3-4ae7-b9a4-faf0ceda4bb1",
@@ -3982,6 +4024,7 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de la Asunción de Nuestra Señora",
         "geo": "42.99744, -1.77401",
         "googlePlaceId": "ChIJic950833UA0RVantyKMJTBc",
         "id": "56f5a953-19ad-4f4b-8274-7e8ef7f48420",
@@ -4022,6 +4065,7 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de la Asunción de Nuestra Señora",
         "geo": "43.171157,-1.864682",
         "googlePlaceId": "ChIJBRl6tNuqUQ0Rx4yIJwRRcXc",
         "id": "c7767cb6-8dc4-487c-b0df-781653b1b165",
@@ -4061,8 +4105,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle la Natividad, 31869 Goldaratz, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de la Natividad de Nuestra Señora",
         "geo": "42.9496774, -1.8359050",
         "googlePlaceId": "ChIJBVVvgqxZUA0RJQp2SNUHN-k",
         "id": "c0916a5d-c8af-425d-8400-6a81dcc88cbb",
@@ -4105,8 +4150,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Bartolome, 13, 31877 Gorriti, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de San Bartolomé",
         "geo": "43.05145, -1.95463",
         "googlePlaceId": "ChIJU_5RvHhRUA0RLfthC2L4CAg",
         "id": "66cba085-9a6a-4cd9-af42-deaa75045f63",
@@ -4145,8 +4191,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle la Natividad, 7, 31866 Igoa, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de la Asunción de Nuestra Señora",
         "geo": "43.0312209, -1.7858537",
         "googlePlaceId": "ChIJQxgqGbH5UA0RwgY133s2ODI",
         "id": "098527eb-e9c8-468e-8719-6a65fabd831c",
@@ -4187,8 +4234,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle la Natividad, 11, 31869 Ihaben, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de la Natividad de Ihaben",
         "geo": "42.9871091, -1.8071447",
         "googlePlaceId": "ChIJtUSWGUP3UA0RZ-go5OhYmiY",
         "id": "a36b2c1d-2ac6-4da2-ae8d-e946f9582dfa",
@@ -4229,8 +4277,9 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de Santiago",
         "geo": "43.01714, -1.99244",
-        "googlePlaceId": "",
+        "googlePlaceId": "ChIJr1iFHUNPUA0RplTLJIeCklw",
         "id": "e4b7d839-e15d-486d-b1c0-c6ddeb8f2925",
         "image": [],
         "images": [
@@ -4269,6 +4318,7 @@
       {
         "address": "Calle San Fermin, 1, 31879 Iribas, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Juan Bautista",
         "geo": "42.98863, -1.90418",
         "googlePlaceId": "ChIJPQm65fNZUA0RhhDNK0M3H7M",
         "id": "2a93939d-8435-42d5-bfc7-841ffed671a8",
@@ -4310,6 +4360,7 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de San Pedro",
         "geo": "42.99201, -1.83304",
         "googlePlaceId": "ChIJBxCvVVBZUA0Rvu9TeZgp-k0",
         "id": "7cf60c35-775a-423e-950d-41f2a9a40e8f",
@@ -4350,6 +4401,7 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de la Asunción de Nuestra Señora",
         "geo": "43.00132, -1.80225",
         "googlePlaceId": "ChIJx6llsMj3UA0R-sSH_SbOVF8",
         "id": "ed11e015-b7f8-4348-a650-9efda9f4afb9",
@@ -4391,8 +4443,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle Mintegi, 4, 31869 Latasa, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Esteban",
         "geo": "42.9544555, -1.8221520",
         "googlePlaceId": "ChIJE0eWLCX2UA0R1YjWavrOyA4",
         "id": "d76008a0-ea2b-4065-95d9-8bb7978414b3",
@@ -4433,6 +4486,7 @@
       {
         "address": "C. San Miguel, 11, 31880 Leitza, Navarra",
         "createPage": true,
+        "fullName": "Iglesia de San Miguel",
         "geo": "43.07797, -1.91260",
         "googlePlaceId": "ChIJi2HyT1RRUA0RRzPBEi_3JQw",
         "id": "6914c0d4-1751-4afc-beb1-530b85b4d03b",
@@ -4477,6 +4531,7 @@
       {
         "address": "Alde Zaharra, s/n, 31870 Lekunberri, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San juan Bautista",
         "geo": "43.00596, -1.89541",
         "googlePlaceId": "ChIJA38I01hXUA0R4TH3NDDtCnw",
         "id": "befe17d4-2024-4618-8ff6-180cb5bdfe6b",
@@ -4519,6 +4574,7 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "",
         "geo": "43.02752161087974, -1.9556844668677964",
         "googlePlaceId": "",
         "id": "d594b052-45f9-4f6a-8d97-4b4de346a62b",
@@ -4557,10 +4613,11 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Antón, 26, 31879 Madoz, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de San Antonio Abad",
         "geo": "42.9378197, -1.8761211",
-        "googlePlaceId": "",
+        "googlePlaceId": "ChIJj-zoxRZZUA0RaY6DC31XLwU",
         "id": "449aeac8-d9a9-429b-b24f-406739aecb0b",
         "image": [],
         "images": [
@@ -4605,8 +4662,9 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de San Pedro Apóstol",
         "geo": "42.99143, -1.88167",
-        "googlePlaceId": "",
+        "googlePlaceId": "ChIJw6qaRfpZUA0RH2dBs_r0rS4",
         "id": "a523af19-3539-48b1-9d3b-663dc5a0e128",
         "image": [],
         "images": [
@@ -4645,8 +4703,9 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de San Martín",
         "geo": "42.9359167, -1.7493240",
-        "googlePlaceId": "",
+        "googlePlaceId": "ChIJI_7JkfzxUA0RTLUF_3zVRDU",
         "id": "bd1a0f8a-56eb-46a8-a6b0-6d73a4277170",
         "image": [],
         "images": [
@@ -4686,10 +4745,11 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Lorenzo, 22, 31879 Odériz, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Lorenzo",
         "geo": "42.9513991, -1.8715113",
-        "googlePlaceId": "",
+        "googlePlaceId": "ChIJ3zWqcFdZUA0RCPWTanwH_zo",
         "id": "5c63ce74-bc0b-4280-a58b-20dde3f51790",
         "image": [],
         "images": [
@@ -4728,6 +4788,7 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Iglesia de San Tiburcio",
         "geo": "43.01357, -1.75797",
         "googlePlaceId": "ChIJkcjMBg35UA0RE8eU0HUqqnA",
         "id": "12eb0302-50fc-430a-b925-9be51cfde233",
@@ -4768,6 +4829,7 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "Parroquia de San Cristóbal",
         "geo": "42.95939, -1.78165",
         "googlePlaceId": "ChIJW10Izlv3UA0RGAtUcp9eO3A",
         "id": "8673e580-852a-432f-b55d-e5f71ba04b55",
@@ -4811,8 +4873,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle Virgen del Rosario, 3, 31869 Udabe, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia Nuestra Señora del rosario",
         "geo": "42.97462, -1.82702",
         "googlePlaceId": "ChIJCa-0A7L3UA0RupJwIVg2Ip0",
         "id": "915b2757-fa0b-49b0-974f-4123ba38af0f",
@@ -4853,6 +4916,7 @@
       {
         "address": "Calle Santa Engracia, s/n",
         "createPage": true,
+        "fullName": "Parroquia de Santa Engracia",
         "geo": "43.04080, -1.92649",
         "googlePlaceId": "",
         "id": "271975b9-f58b-4537-905b-881e736a643a",
@@ -4893,8 +4957,9 @@
       {
         "address": "",
         "createPage": true,
+        "fullName": "",
         "geo": "42.96591656499939, -1.8343340396631085",
-        "googlePlaceId": "",
+        "googlePlaceId": "ChIJQ4_JhFz3UA0R8SqWliCixOs",
         "id": "8777add9-a846-4f82-a822-6461648d9ad9",
         "image": [],
         "images": [
@@ -4931,8 +4996,9 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle Sta. María, 1, 31891 Uztegui, Navarra, España",
         "createPage": true,
+        "fullName": "Parroquia de la Asunción de Nuestra Señora",
         "geo": "43.025161072448476, -2.006752711945551",
         "googlePlaceId": "ChIJUw-Nw6hPUA0RI1e4Q5E7PYw",
         "id": "7fb677b5-da32-4d1f-8784-99de26a01ff7",
@@ -4971,10 +5037,11 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle Única, 13, 31869 Zarrantz, Navarra, España",
         "createPage": true,
+        "fullName": "Iglesia de San Miguel",
         "geo": "42.945095304263454, -1.7836637892572154",
-        "googlePlaceId": "",
+        "googlePlaceId": "ChIJx28MCe33UA0R0y6h5HecF24",
         "id": "47c51b04-9222-4e10-9434-c230a3f66146",
         "image": [],
         "images": [
