@@ -3107,6 +3107,7 @@
         "geo": "43.00878, -1.93683",
         "googlePlaceId": "ChIJaxM3dptQUA0RuyEKl50TuZg",
         "id": "63c0debb-3047-47bd-a2dc-bf3a5efc2207",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250329_234613_YouTube-1.webp",
@@ -3150,6 +3151,7 @@
         "geo": "43.00957, -1.85974",
         "googlePlaceId": "ChIJ_3zRNY9XUA0RFwBVxZ3a0qM",
         "id": "60d2f1c5-556f-471c-85b3-0a6105b85c4a",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250329_235624_YouTube.webp"
@@ -3191,6 +3193,7 @@
         "geo": "42.99151, -1.89673",
         "googlePlaceId": "ChIJz4KC4e5ZUA0RAqLS7JJuwpg",
         "id": "c26b69f9-8ce8-48aa-bf44-2562d5144d8f",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_003103_YouTube.webp"
@@ -3232,6 +3235,7 @@
         "geo": "43.19951, -1.89462",
         "googlePlaceId": "ChIJ0fgicJ6rUQ0RzXQc-46LxLA",
         "id": "7ca74641-5e6d-4248-a80d-3d318905c0e2",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/arano.webp",
@@ -3275,6 +3279,10 @@
         "geo": "43.08272, -1.95200",
         "googlePlaceId": "ChIJma9wkk1TUA0Rmj7u8K5P_mk",
         "id": "6c3c53ba-58fe-4bec-9d10-bbf59db20fc5",
+        "ignoredDiffs": [
+          "misas|name|15r1ugl",
+          "google|name|1lyjtk6"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/20250620_201941.webp",
@@ -3319,6 +3327,9 @@
         "geo": "43.0374485, -1.8039478",
         "googlePlaceId": "ChIJrV1jKQD5UA0RVF4PaMgq_6M",
         "id": "7348f5db-9c98-4540-a10c-b436ba8d44ab",
+        "ignoredDiffs": [
+          "google|name|1vo2chn"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_003359_YouTube.webp",
@@ -3361,6 +3372,7 @@
         "geo": "43.03161, -1.98289",
         "googlePlaceId": "",
         "id": "b434ccdb-f240-4990-a42a-2dc51e11c788",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_004022_YouTube.webp"
@@ -3402,6 +3414,7 @@
         "geo": "42.98189, -1.85630",
         "googlePlaceId": "",
         "id": "7608abf6-9ccb-41b8-a1b9-1dc0eb78bf16",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_000339_YouTube.webp"
@@ -3443,6 +3456,7 @@
         "geo": "42.97074, -1.87838",
         "googlePlaceId": "ChIJQXQcJq9ZUA0RVks0TlASLGY",
         "id": "4b51ae63-b7ac-4ea3-a673-67e24efdc9d1",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_004656_YouTube.webp"
@@ -3484,6 +3498,7 @@
         "geo": "43.04072, -1.98852",
         "googlePlaceId": "ChIJbdO5TtVRUA0RQOjhdvBVU00",
         "id": "0fac0dae-a727-4d8b-8620-e35770ff0193",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_005419_YouTube.webp"
@@ -3525,6 +3540,7 @@
         "geo": "43.03463, -2.01012",
         "googlePlaceId": "ChIJQRxZ9bZPUA0RQnNjGs1nPwI",
         "id": "eb7f6e13-ccca-4ad1-9ee1-fcf1d05e6dca",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/zarate-web-1.webp",
@@ -3568,6 +3584,7 @@
         "geo": "43.0286224900952, -1.9317844123115726",
         "googlePlaceId": "ChIJEwQPn-lQUA0RjbGqm8Hok3s",
         "id": "46a0e5c6-5cf0-4e88-8d13-3e153bbfac4e",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_010046_YouTube.webp"
@@ -3609,6 +3626,7 @@
         "geo": "42.98953, -1.92347",
         "googlePlaceId": "ChIJOWscbRFaUA0RPr7Xf84OFvo",
         "id": "f802c58f-08f4-4bcf-b148-12e4a27bc0b4",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250405_181925_YouTube.webp",
@@ -3647,10 +3665,11 @@
       {
         "address": "Calle San Miguel, s/n, 31869 Beramendi, Navarra, España",
         "createPage": true,
-        "fullName": "",
+        "fullName": "Iglesia de San Miguel",
         "geo": "42.980389, -1.822057",
         "googlePlaceId": "ChIJ-1asrMT3UA0RG_TdTZZPsbw",
         "id": "c1d31cd5-4afd-4e7c-a6d1-be97a6ddaebc",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/beramendi.webp"
@@ -3692,6 +3711,7 @@
         "geo": "43.02656, -1.82590",
         "googlePlaceId": "ChIJwx1GdHP4UA0RhqS3ay4763c",
         "id": "b145f105-4110-4e1f-b389-2788265a0101",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/640px-Beruete.webp",
@@ -3736,6 +3756,7 @@
         "geo": "43.02603210250488, -1.980098587654859",
         "googlePlaceId": "ChIJh3OQbyNQUA0RQNbtpgjA7xE",
         "id": "9f66716d-9c97-4ae7-be2b-0b10a924772a",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250324_223949_YouTube-1.webp"
@@ -3777,6 +3798,7 @@
         "geo": "42.9508406, -1.8054720",
         "googlePlaceId": "ChIJKXzAmUP2UA0R9OK8oiBd9JI",
         "id": "830ded67-d26c-40a2-8ab6-72509c1f8f5a",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_010441_YouTube.webp"
@@ -3818,6 +3840,7 @@
         "geo": "42.9989472, -1.7669464",
         "googlePlaceId": "ChIJ-akLpFv3UA0RLchkodoSioo",
         "id": "70aec0be-ce67-43dc-8329-117e47fe5188",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_091555_YouTube.webp"
@@ -3859,6 +3882,7 @@
         "geo": "43.00658, -1.96063",
         "googlePlaceId": "ChIJV-I7I3dQUA0Re_YtfVjOYXw",
         "id": "d39774df-8359-4289-8525-002b1f40d58c",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_092007_YouTube.webp",
@@ -3901,6 +3925,7 @@
         "geo": "42.96943, -1.79024",
         "googlePlaceId": "ChIJnTggafr3UA0RJGy5AC84WnU",
         "id": "9023a5b9-ba11-410d-abac-df5b5838d06f",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250323_235734_Gallery.webp"
@@ -3942,6 +3967,7 @@
         "geo": "43.011512645060094, -1.876527920426721",
         "googlePlaceId": "ChIJFTQLOABXUA0RBUN5Fi-Ta9Y",
         "id": "15e40ab3-5f80-4f9a-bda0-167ab8beb5e0",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_185413_Samsung Internet.webp",
@@ -3981,12 +4007,13 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Martín, 4, 31891 Gaínza, Navarra, España",
         "createPage": true,
         "fullName": "Parroquia de San Martín",
         "geo": "43.0208511, -2.0096471",
         "googlePlaceId": "ChIJwXSu3TRPUA0R0PCNlrIlABE",
         "id": "7c638320-2ca3-4ae7-b9a4-faf0ceda4bb1",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_185501_YouTube.webp"
@@ -4028,6 +4055,9 @@
         "geo": "42.99744, -1.77401",
         "googlePlaceId": "ChIJic950833UA0RVantyKMJTBc",
         "id": "56f5a953-19ad-4f4b-8274-7e8ef7f48420",
+        "ignoredDiffs": [
+          "google|name|1rbuthf"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_185731_YouTube.webp"
@@ -4069,6 +4099,9 @@
         "geo": "43.171157,-1.864682",
         "googlePlaceId": "ChIJBRl6tNuqUQ0Rx4yIJwRRcXc",
         "id": "c7767cb6-8dc4-487c-b0df-781653b1b165",
+        "ignoredDiffs": [
+          "google|name|1rbeibu"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/9c8ff55b1b3475c8cf767313ce6d7966.webp",
@@ -4111,6 +4144,9 @@
         "geo": "42.9496774, -1.8359050",
         "googlePlaceId": "ChIJBVVvgqxZUA0RJQp2SNUHN-k",
         "id": "c0916a5d-c8af-425d-8400-6a81dcc88cbb",
+        "ignoredDiffs": [
+          "google|name|kqr62s"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_185836_YouTube.webp",
@@ -4156,6 +4192,9 @@
         "geo": "43.05145, -1.95463",
         "googlePlaceId": "ChIJU_5RvHhRUA0RLfthC2L4CAg",
         "id": "66cba085-9a6a-4cd9-af42-deaa75045f63",
+        "ignoredDiffs": [
+          "google|name|1n9fmtv"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Iglesia de Gorriti copiar.webp"
@@ -4197,6 +4236,9 @@
         "geo": "43.0312209, -1.7858537",
         "googlePlaceId": "ChIJQxgqGbH5UA0RwgY133s2ODI",
         "id": "098527eb-e9c8-468e-8719-6a65fabd831c",
+        "ignoredDiffs": [
+          "google|name|uesqh5"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_190717_YouTube.webp",
@@ -4240,6 +4282,7 @@
         "geo": "42.9871091, -1.8071447",
         "googlePlaceId": "ChIJtUSWGUP3UA0RZ-go5OhYmiY",
         "id": "a36b2c1d-2ac6-4da2-ae8d-e946f9582dfa",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_190821_YouTube.webp"
@@ -4281,6 +4324,7 @@
         "geo": "43.01714, -1.99244",
         "googlePlaceId": "ChIJr1iFHUNPUA0RplTLJIeCklw",
         "id": "e4b7d839-e15d-486d-b1c0-c6ddeb8f2925",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_190929_YouTube.webp"
@@ -4322,6 +4366,7 @@
         "geo": "42.98863, -1.90418",
         "googlePlaceId": "ChIJPQm65fNZUA0RhhDNK0M3H7M",
         "id": "2a93939d-8435-42d5-bfc7-841ffed671a8",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250405_182010_YouTube.webp",
@@ -4364,6 +4409,7 @@
         "geo": "42.99201, -1.83304",
         "googlePlaceId": "ChIJBxCvVVBZUA0Rvu9TeZgp-k0",
         "id": "7cf60c35-775a-423e-950d-41f2a9a40e8f",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_191241_YouTube.webp"
@@ -4405,6 +4451,9 @@
         "geo": "43.00132, -1.80225",
         "googlePlaceId": "ChIJx6llsMj3UA0R-sSH_SbOVF8",
         "id": "ed11e015-b7f8-4348-a650-9efda9f4afb9",
+        "ignoredDiffs": [
+          "google|name|ohpqjt"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_193829_YouTube.webp",
@@ -4449,6 +4498,7 @@
         "geo": "42.9544555, -1.8221520",
         "googlePlaceId": "ChIJE0eWLCX2UA0R1YjWavrOyA4",
         "id": "d76008a0-ea2b-4065-95d9-8bb7978414b3",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_193953_YouTube.webp"
@@ -4490,6 +4540,7 @@
         "geo": "43.07797, -1.91260",
         "googlePlaceId": "ChIJi2HyT1RRUA0RRzPBEi_3JQw",
         "id": "6914c0d4-1751-4afc-beb1-530b85b4d03b",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/f1.webp",
@@ -4535,6 +4586,7 @@
         "geo": "43.00596, -1.89541",
         "googlePlaceId": "ChIJA38I01hXUA0R4TH3NDDtCnw",
         "id": "befe17d4-2024-4618-8ff6-180cb5bdfe6b",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/1/14/San_Joan_Bataiatzailearen_eliza_%28Lekunberri%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original&photographer=Utolotu",
@@ -4578,6 +4630,7 @@
         "geo": "43.02752161087974, -1.9556844668677964",
         "googlePlaceId": "",
         "id": "d594b052-45f9-4f6a-8d97-4b4de346a62b",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_194842_YouTube.webp"
@@ -4619,6 +4672,9 @@
         "geo": "42.9378197, -1.8761211",
         "googlePlaceId": "ChIJj-zoxRZZUA0RaY6DC31XLwU",
         "id": "449aeac8-d9a9-429b-b24f-406739aecb0b",
+        "ignoredDiffs": [
+          "google|name|24nchl"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_195047_YouTube.webp",
@@ -4660,12 +4716,15 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Francisco, 10, 31878 Muguiro, Navarra, España",
         "createPage": true,
         "fullName": "Parroquia de San Pedro Apóstol",
         "geo": "42.99143, -1.88167",
         "googlePlaceId": "ChIJw6qaRfpZUA0RH2dBs_r0rS4",
         "id": "a523af19-3539-48b1-9d3b-663dc5a0e128",
+        "ignoredDiffs": [
+          "google|name|1ycsqiw"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250405_182111_YouTube.webp"
@@ -4701,12 +4760,13 @@
         ]
       },
       {
-        "address": "",
+        "address": "Calle San Martín, 20, 31867 Muskitz, Navarra, España",
         "createPage": true,
         "fullName": "Parroquia de San Martín",
         "geo": "42.9359167, -1.7493240",
         "googlePlaceId": "ChIJI_7JkfzxUA0RTLUF_3zVRDU",
         "id": "bd1a0f8a-56eb-46a8-a6b0-6d73a4277170",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_195129_YouTube.webp",
@@ -4751,6 +4811,7 @@
         "geo": "42.9513991, -1.8715113",
         "googlePlaceId": "ChIJ3zWqcFdZUA0RCPWTanwH_zo",
         "id": "5c63ce74-bc0b-4280-a58b-20dde3f51790",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_201915_YouTube.webp"
@@ -4792,6 +4853,9 @@
         "geo": "43.01357, -1.75797",
         "googlePlaceId": "ChIJkcjMBg35UA0RE8eU0HUqqnA",
         "id": "12eb0302-50fc-430a-b925-9be51cfde233",
+        "ignoredDiffs": [
+          "google|name|oufkgo"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_202037_YouTube.webp"
@@ -4830,9 +4894,10 @@
         "address": "",
         "createPage": true,
         "fullName": "Parroquia de San Cristóbal",
-        "geo": "42.95939, -1.78165",
+        "geo": "42.95870, -1.7790043",
         "googlePlaceId": "ChIJW10Izlv3UA0RGAtUcp9eO3A",
         "id": "8673e580-852a-432f-b55d-e5f71ba04b55",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/375115502.webp",
@@ -4879,6 +4944,7 @@
         "geo": "42.97462, -1.82702",
         "googlePlaceId": "ChIJCa-0A7L3UA0RupJwIVg2Ip0",
         "id": "915b2757-fa0b-49b0-974f-4123ba38af0f",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_202150_YouTube.webp"
@@ -4920,6 +4986,7 @@
         "geo": "43.04080, -1.92649",
         "googlePlaceId": "",
         "id": "271975b9-f58b-4537-905b-881e736a643a",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_091051_YouTube.webp"
@@ -4957,10 +5024,11 @@
       {
         "address": "",
         "createPage": true,
-        "fullName": "",
+        "fullName": "Iglesia de San Juan Bautista",
         "geo": "42.96591656499939, -1.8343340396631085",
         "googlePlaceId": "ChIJQ4_JhFz3UA0R8SqWliCixOs",
         "id": "8777add9-a846-4f82-a822-6461648d9ad9",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_205912_YouTube-1.webp"
@@ -5002,6 +5070,9 @@
         "geo": "43.025161072448476, -2.006752711945551",
         "googlePlaceId": "ChIJUw-Nw6hPUA0RI1e4Q5E7PYw",
         "id": "7fb677b5-da32-4d1f-8784-99de26a01ff7",
+        "ignoredDiffs": [
+          "google|name|1eek457"
+        ],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/Screenshot_20250330_202431_YouTube.webp"
@@ -5043,6 +5114,7 @@
         "geo": "42.945095304263454, -1.7836637892572154",
         "googlePlaceId": "ChIJx28MCe33UA0R0y6h5HecF24",
         "id": "47c51b04-9222-4e10-9434-c230a3f66146",
+        "ignoredDiffs": [],
         "image": [],
         "images": [
           "https://data.parroquia.app/47herri/20250425_105840.webp",

@@ -1971,7 +1971,7 @@
         "address": "Elizako Bidea, 16, 31745 Ituren, Navarra",
         "createPage": true,
         "fullName": "Parroquia de San Martín",
-        "geo": "43.1288633, -1.7073185",
+        "geo": "43.1310937, -1.7146744",
         "googlePlaceId": "ChIJa23AiAf9UA0Rq7s6Bz-vkXI",
         "id": "7dab3334-53c4-49c8-80cf-3f8eaa5c07d1",
         "ignoredDiffs": [],
@@ -1991,13 +1991,15 @@
         "tags": []
       },
       {
-        "address": "C. Mayor, 17, 31748 Eratsun, Navarra",
+        "address": "C. Mayor, 17, 31748 Eratsun, Navarra, España",
         "createPage": true,
         "fullName": "Parroquia de San Estanislao",
         "geo": "43.0832607, -1.796793",
         "googlePlaceId": "ChIJMyo2q9T4UA0RSEP1EFLpAJw",
         "id": "006081ce-a00c-4554-98cb-7bd40d0c13d4",
-        "ignoredDiffs": [],
+        "ignoredDiffs": [
+          "google|address|1cbff3"
+        ],
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Eratsungo_Udala_1.jpg/250px-Eratsungo_Udala_1.jpg?photographer=Lector_d_Wiki",
           "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Eratsungo_Udala_2.jpg/250px-Eratsungo_Udala_2.jpg?photographer=Lector_d_Wiki",
@@ -2032,8 +2034,8 @@
       {
         "address": "Calle San Pedro, 17, 31744 Elgorriaga, Navarra",
         "createPage": true,
-        "fullName": "",
-        "geo": "43.1384243, -1.687207",
+        "fullName": "Parroquia de San Pedro",
+        "geo": "43.1390820, -1.6861909",
         "googlePlaceId": "ChIJtYc0tdP9UA0RLEc19FyTkVU",
         "id": "07e3751c-2c15-45a8-8fb6-c7cd0f9fb3f5",
         "ignoredDiffs": [],
@@ -2162,7 +2164,7 @@
         "address": "Udaletxeko Karrika, s/n, 31753 Beintza-Labaien, Navarra",
         "createPage": true,
         "fullName": "Iglesia de San Pedro",
-        "geo": "43.0858232, -1.7504043",
+        "geo": "43.0875231, -1.7428679",
         "googlePlaceId": "ChIJhVm5zHD9UA0REHRUzW0hmmA",
         "id": "556ab091-756f-40e4-9220-7596c876e2ad",
         "ignoredDiffs": [],
@@ -2347,7 +2349,9 @@
         "geo": "43.281129, -1.683095",
         "googlePlaceId": "ChIJq4PQASkFUQ0RlnajJ6khC94",
         "id": "17dc28af-49b0-45a1-8927-b28156aed907",
-        "ignoredDiffs": [],
+        "ignoredDiffs": [
+          "google|name|1izsscl"
+        ],
         "images": [],
         "misasId": "8731",
         "misasUri": "residencia-de-ancianos-san-jose-bera",
@@ -2362,7 +2366,9 @@
         "geo": "43.281666, -1.684460",
         "googlePlaceId": "ChIJ6VdRNzQFUQ0RKnmtp3dBIKs",
         "id": "1e6eabb6-8f3e-401e-ac9a-5b229a01844f",
-        "ignoredDiffs": [],
+        "ignoredDiffs": [
+          "google|name|13qw2d3"
+        ],
         "images": [
           "https://data.parroquia.app/bidasoa/media-media-1000025022-c3ba3fa6-ba59b5cd.webp"
         ],
@@ -2392,7 +2398,7 @@
         "address": "Altzate Karrika, 10, 31780 Bera, Navarra, España",
         "createPage": true,
         "fullName": "Iglesia de San Antonio de Padua",
-        "geo": "43.282150, -1.677550",
+        "geo": "43.281423, -1.6803087",
         "googlePlaceId": "ChIJlbIoBAAFUQ0RH2sLspH8i_U",
         "id": "1cdf8cd1-2b17-4a93-a926-5614827034ae",
         "ignoredDiffs": [],
