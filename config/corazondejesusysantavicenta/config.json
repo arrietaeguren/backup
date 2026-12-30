@@ -538,6 +538,7 @@
           "date": "",
           "description": "Descanse en paz",
           "duration": 45,
+          "eventbrite": false,
           "image": "/media/undefined",
           "images": [],
           "location": "",
@@ -569,6 +570,7 @@
           "date": "",
           "description": "",
           "duration": 45,
+          "eventbrite": false,
           "image": "",
           "images": [],
           "location": "",
@@ -598,6 +600,7 @@
           "date": "2026-09-20",
           "description": "",
           "duration": null,
+          "eventbrite": false,
           "image": "",
           "images": [],
           "location": "e6f8ddfe-5be6-48d3-b417-2104848faaa6",
@@ -623,6 +626,7 @@
           "customFields": [],
           "date": "",
           "description": "",
+          "eventbrite": false,
           "images": [],
           "location": [],
           "registration": false,
@@ -690,8 +694,11 @@
       {
         "address": "Calle Serafín Olave, 21, 31007 Pamplona, Navarra",
         "createPage": true,
+        "fullName": "",
         "geo": "42.8060904, -1.6517644",
+        "googlePlaceId": "",
         "id": "e6f8ddfe-5be6-48d3-b417-2104848faaa6",
+        "ignoredDiffs": [],
         "images": [
           "https://data.parroquia.app/corazondejesusysantavicenta/media-image--8--c3c5ffbe.webp"
         ],
@@ -701,8 +708,6 @@
         "sections": [],
         "social": [
           "948266608",
-          "upcorazonvicenta@gmail.com",
-          "https://www.facebook.com/parroquiacorazondejesus",
           "https://www.youtube.com/channel/UCnpnbKFvW3tqO9urE7MX72Q"
         ],
         "tags": []
@@ -710,8 +715,11 @@
       {
         "address": "Avenida Sancho el Fuerte, 71, 31007 Pamplona, Navarra",
         "createPage": true,
+        "fullName": "",
         "geo": "42.8098218, -1.6566207",
+        "googlePlaceId": "",
         "id": "d9f0c76e-d1f9-4ddb-8c54-0cf068643c4a",
+        "ignoredDiffs": [],
         "images": [
           "https://data.parroquia.app/corazondejesusysantavicenta/media-WhatsApp-Image-2026-10-10-at-13-01-26-40e03f52.webp"
         ],
@@ -721,7 +729,6 @@
         "sections": [],
         "social": [
           "948254997",
-          "upcorazonvicenta@gmail.com",
           "https://www.youtube.com/channel/UCnpnbKFvW3tqO9urE7MX72Q"
         ],
         "tags": []
