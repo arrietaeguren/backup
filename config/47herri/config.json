@@ -2475,6 +2475,44 @@
           "times": "17:00",
           "title": "Felisa García Vergara",
           "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2027-01-02"
+          ],
+          "description": "",
+          "id": "evt-eebfc762-f389-47c8-b687-6c409eb4ba92",
+          "images": "",
+          "location": [
+            "6914c0d4-1751-4afc-beb1-530b85b4d03b"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "17:00",
+          "title": "Joxepa Arribillaga Perurena",
+          "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": [
+            "2027-01-02"
+          ],
+          "description": "",
+          "id": "evt-875677dc-a80b-4be3-b050-5bdf68e6ffa0",
+          "images": "",
+          "location": [
+            "6914c0d4-1751-4afc-beb1-530b85b4d03b"
+          ],
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "17:00",
+          "title": "Joxepa Arribillaga Perurena",
+          "type": "funeral"
         }
       ],
       "urls": [
