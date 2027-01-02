@@ -717,6 +717,21 @@
           "times": "",
           "title": "",
           "type": "funeral"
+        },
+        {
+          "customFields": [],
+          "date": "",
+          "description": "",
+          "id": "evt-cb715fed-909b-49d8-9e37-faa806f0fce8",
+          "images": "",
+          "location": "",
+          "registrationEnd": "",
+          "registrationMax": null,
+          "rrule": "",
+          "sections": [],
+          "times": "",
+          "title": "",
+          "type": "catechism"
         }
       ],
       "urls": []
@@ -734,6 +749,7 @@
           "date": "",
           "description": "Descanse en paz",
           "duration": 45,
+          "eventbrite": false,
           "image": "/media/undefined",
           "images": [],
           "location": "",
@@ -765,6 +781,7 @@
           "date": "",
           "description": "",
           "duration": 45,
+          "eventbrite": false,
           "image": "",
           "images": [],
           "location": "",
@@ -794,6 +811,7 @@
           "date": "",
           "description": "",
           "duration": 45,
+          "eventbrite": false,
           "image": "",
           "images": [],
           "location": "",
@@ -823,6 +841,7 @@
           "date": "",
           "description": "",
           "duration": 45,
+          "eventbrite": false,
           "image": "",
           "images": [],
           "location": "",
@@ -852,6 +871,7 @@
           "date": "",
           "description": "",
           "duration": null,
+          "eventbrite": false,
           "image": "",
           "images": [],
           "location": "",
@@ -896,13 +916,17 @@
       {
         "address": "Calle de la iglesia, 10, 28223, Pozuelo de Alarcón, Madrid",
         "createPage": true,
+        "fullName": "",
         "geo": "40.435883, -3.815893",
+        "googlePlaceId": "",
         "id": "f836fcbd-a1aa-4b32-8221-745463a97e4a",
+        "ignoredDiffs": [],
         "images": [
           "https://misas.org/images/photo-1314-thumb.jpg",
           "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/2011-espanha-madrid-0024_%2836271661444%29.jpg/250px-2011-espanha-madrid-0024_%2836271661444%29.jpg"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "la Asunción Nuestra Señora",
         "sections": [
           {
@@ -913,69 +937,94 @@
             "type": "text"
           }
         ],
+        "social": [],
         "tags": []
       },
       {
         "address": "Calle Parroquia, 2, 31740 Santesteban / Doneztebe, Navarra",
         "createPage": true,
+        "fullName": "",
         "geo": "43.13179, -1.66966",
+        "googlePlaceId": "",
         "id": "73f6289d-71b3-4f11-8097-b08e2f83132e",
+        "ignoredDiffs": [],
         "images": [
           "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/San_Pedro_eliza_-_Doneztebe.jpg/3840px-San_Pedro_eliza_-_Doneztebe.jpg"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "San Pedro (Doneztebe)",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
         "address": "Calle Mayor, 1, 28001 Madrid",
         "createPage": true,
+        "fullName": "",
         "geo": "40.4168, -3.7038",
+        "googlePlaceId": "",
         "id": "3a4371a6-1845-469e-9ede-841535950c2d",
+        "ignoredDiffs": [],
         "images": [
           "https://images.unsplash.com/photo-1544464116-46970b73f7f2?auto=format&fit=crop&w=1600&q=80"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Parroquia Nuestra Señora de la Paz",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
         "address": "Avenida de los Pinos, 14, 28029 Madrid",
         "createPage": true,
+        "fullName": "",
         "geo": "40.462, -3.689",
+        "googlePlaceId": "",
         "id": "4c98205d-979d-4c89-ae8f-fc7081800404",
+        "ignoredDiffs": [],
         "images": [
           "https://images.unsplash.com/photo-1520629716099-d147346eb224?auto=format&fit=crop&w=1600&q=80"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "San Juan Bautista",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
         "address": "Plaza de la Iglesia, 5, 28040 Madrid",
         "createPage": true,
+        "fullName": "",
         "geo": "40.445, -3.712",
+        "googlePlaceId": "",
         "id": "773c5bed-ccf6-4309-b785-b5e619dbe92f",
+        "ignoredDiffs": [],
         "images": [
           "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=1600&q=80"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "Santa María del Pilar",
         "sections": [],
+        "social": [],
         "tags": []
       },
       {
         "address": "Calle de Toledo, 24, 28005 Madrid",
         "createPage": true,
+        "fullName": "",
         "geo": "40.411, -3.709",
+        "googlePlaceId": "",
         "id": "4d5bb90f-c059-4d7f-9035-cf8889faa9ba",
+        "ignoredDiffs": [],
         "images": [
           "https://images.unsplash.com/photo-1517164850305-99a3e65bb47e?auto=format&fit=crop&w=1600&q=80"
         ],
         "misasId": "",
+        "misasUri": "",
         "name": "San Isidro El Real",
         "sections": [
           {
@@ -986,6 +1035,7 @@
             "type": "text"
           }
         ],
+        "social": [],
         "tags": []
       }
     ],
